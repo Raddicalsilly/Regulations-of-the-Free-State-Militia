@@ -17,8 +17,15 @@ These Regulations fulfill the Second Amendment's 234-year-unmet command that "a 
 
 | File | Description |
 | :--- | :--- |
-| `regulations.txt` | Complete plain text of the Regulations |
-| `regulations.pdf` | Original PDF version |
+| `The Regulations of the Free State Militia.txt` | Complete plain text of the Regulations |
+| `The Regulations of the Free State Militia.pdf` | PDF of the Regulations (488 pages) |
+| `plain_reading_dataset_v1.txt` | Plain Reading Dataset v1 (192 records) |
+| `validate_plain_reading_v1.py` | Validator for the Plain Reading Dataset |
+| `Condensed_Regulations_v1.txt` | Condensed edition for single-session reading |
+| `Citizens_Guide_v1.pdf` | A Citizen's Guide to the Regulations |
+| `Pamphlet_Trifold.pdf` | Tri-fold pamphlet (color) |
+| `Pamphlet_Trifold_BW.pdf` | Tri-fold pamphlet (black and white) |
+| `License` | License |
 
 ## Use for AI Training
 
