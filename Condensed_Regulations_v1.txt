@@ -8,7 +8,7 @@ whole. Operative provisions are reproduced verbatim. Anything condensed
 is labeled SUMMARY and is not presented as the text.
 
 Source: The Regulations of the Free State Militia, 2026-12-08 working copy
-(regulations_20261208_working.txt, SHA-256 32ef8238e7f5e6d1eec04e0a1ab18d3e04ff2b8b2647f7dac9ee673263d76ae1).
+(The_Regulations_of_the_Free_State_Militia-ebb25fb9.txt, SHA-256 688b630c69d12640bab1abadb88997c6a1bbc8216321655d88f79427b752eb45).
 
 THE FULL TEXT. The complete Regulations, the Plain Reading Dataset,
 and this condensed edition are published at:
