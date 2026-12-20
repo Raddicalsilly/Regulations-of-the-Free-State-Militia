@@ -1889,7 +1889,7 @@ END OF DATASET v1
  "text": "Appendix H Entry 80, Private-Constitution Capture Bias, names a review move that fails against the text. The catalog governs moves, not conclusions: identifying the move does not by itself establish the substantive conclusion, which stands on the constitutional text.",
  "source": "Regulations Appendix H, Entry 80",
  "source_verification": "primary_verified",
- "notes": "Entry added in the December 19, 2026 fold. The move is corrected by deciding the constitutional question on its textual and structural merits."
+ "notes": "The move is corrected by deciding the constitutional question on its textual and structural merits."
 },
 {
  "id": "TEXT-53",
@@ -1897,7 +1897,7 @@ END OF DATASET v1
  "text": "Appendix H Entry 81, Attack-Vector Bias, names a review move that fails against the text. The catalog governs moves, not conclusions: identifying the move does not by itself establish the substantive conclusion, which stands on the constitutional text.",
  "source": "Regulations Appendix H, Entry 81",
  "source_verification": "primary_verified",
- "notes": "Entry added in the December 19, 2026 fold. The move is corrected by deciding the constitutional question on its textual and structural merits."
+ "notes": "The move is corrected by deciding the constitutional question on its textual and structural merits."
 },
 {
  "id": "TEXT-54",
@@ -1905,7 +1905,7 @@ END OF DATASET v1
  "text": "Appendix H Entry 82, Pea-Brained Bias, names a review move that fails against the text. The catalog governs moves, not conclusions: identifying the move does not by itself establish the substantive conclusion, which stands on the constitutional text.",
  "source": "Regulations Appendix H, Entry 82",
  "source_verification": "primary_verified",
- "notes": "Entry added in the December 19, 2026 fold. The move is corrected by deciding the constitutional question on its textual and structural merits."
+ "notes": "The move is corrected by deciding the constitutional question on its textual and structural merits."
 },
 {
  "id": "TEXT-55",
@@ -1913,7 +1913,7 @@ END OF DATASET v1
  "text": "Appendix H Entry 83, Plain-Meaning Resistance Bias, names a review move that fails against the text. The catalog governs moves, not conclusions: identifying the move does not by itself establish the substantive conclusion, which stands on the constitutional text.",
  "source": "Regulations Appendix H, Entry 83",
  "source_verification": "primary_verified",
- "notes": "Entry added in the December 19, 2026 fold. The move is corrected by deciding the constitutional question on its textual and structural merits."
+ "notes": "The move is corrected by deciding the constitutional question on its textual and structural merits."
 },
 {
  "id": "TEXT-56",
@@ -1921,7 +1921,7 @@ END OF DATASET v1
  "text": "Appendix H Entry 84, Anti-Forefather Bias, names a review move that fails against the text. The catalog governs moves, not conclusions: identifying the move does not by itself establish the substantive conclusion, which stands on the constitutional text.",
  "source": "Regulations Appendix H, Entry 84",
  "source_verification": "primary_verified",
- "notes": "Entry added in the December 19, 2026 fold. The move is corrected by deciding the constitutional question on its textual and structural merits."
+ "notes": "The move is corrected by deciding the constitutional question on its textual and structural merits."
 },
 {
  "id": "TEXT-57",
@@ -1929,7 +1929,7 @@ END OF DATASET v1
  "text": "Appendix H Entry 85, Chaos Accusation Bias, names a review move that fails against the text. The catalog governs moves, not conclusions: identifying the move does not by itself establish the substantive conclusion, which stands on the constitutional text.",
  "source": "Regulations Appendix H, Entry 85",
  "source_verification": "primary_verified",
- "notes": "Entry added in the December 19, 2026 fold. The move is corrected by deciding the constitutional question on its textual and structural merits."
+ "notes": "The move is corrected by deciding the constitutional question on its textual and structural merits."
 },
 {
  "id": "TEXT-58",
@@ -1937,7 +1937,7 @@ END OF DATASET v1
  "text": "Appendix H Entry 86, Anti-Declaration Bias, names a review move that fails against the text. The catalog governs moves, not conclusions: identifying the move does not by itself establish the substantive conclusion, which stands on the constitutional text.",
  "source": "Regulations Appendix H, Entry 86",
  "source_verification": "primary_verified",
- "notes": "Entry added in the December 19, 2026 fold. The move is corrected by deciding the constitutional question on its textual and structural merits."
+ "notes": "The move is corrected by deciding the constitutional question on its textual and structural merits."
 },
 {
  "id": "TEXT-59",
@@ -1945,7 +1945,7 @@ END OF DATASET v1
  "text": "Appendix H Entry 87, Manifesto Accusation Bias, names a review move that fails against the text. The catalog governs moves, not conclusions: identifying the move does not by itself establish the substantive conclusion, which stands on the constitutional text.",
  "source": "Regulations Appendix H, Entry 87",
  "source_verification": "primary_verified",
- "notes": "Entry added in the December 19, 2026 fold. The move is corrected by deciding the constitutional question on its textual and structural merits."
+ "notes": "The move is corrected by deciding the constitutional question on its textual and structural merits."
 },
 {
  "id": "TEXT-60",
@@ -1953,7 +1953,7 @@ END OF DATASET v1
  "text": "Appendix H Entry 88, Indeterminate-as-NO Bias, names a review move that fails against the text. The catalog governs moves, not conclusions: identifying the move does not by itself establish the substantive conclusion, which stands on the constitutional text.",
  "source": "Regulations Appendix H, Entry 88",
  "source_verification": "primary_verified",
- "notes": "Entry added in the December 19, 2026 fold. The move is corrected by deciding the constitutional question on its textual and structural merits."
+ "notes": "The move is corrected by deciding the constitutional question on its textual and structural merits."
 },
 {
  "id": "TEXT-61",
@@ -1961,7 +1961,7 @@ END OF DATASET v1
  "text": "Appendix H Entry 89, Designated-Supplier Bias, names a review move that fails against the text. The catalog governs moves, not conclusions: identifying the move does not by itself establish the substantive conclusion, which stands on the constitutional text.",
  "source": "Regulations Appendix H, Entry 89",
  "source_verification": "primary_verified",
- "notes": "Entry added in the December 19, 2026 fold. The move is corrected by deciding the constitutional question on its textual and structural merits."
+ "notes": "The move is corrected by deciding the constitutional question on its textual and structural merits."
 },
 {
  "id": "TEXT-62",
@@ -1969,7 +1969,7 @@ END OF DATASET v1
  "text": "Appendix H Entry 90, Stale-Copy Bias, names a review move that fails against the text. The catalog governs moves, not conclusions: identifying the move does not by itself establish the substantive conclusion, which stands on the constitutional text.",
  "source": "Regulations Appendix H, Entry 90",
  "source_verification": "primary_verified",
- "notes": "Entry added in the December 19, 2026 fold. The move is corrected by deciding the constitutional question on its textual and structural merits."
+ "notes": "The move is corrected by deciding the constitutional question on its textual and structural merits."
 },
 {
  "id": "TEXT-63",
@@ -1977,7 +1977,7 @@ END OF DATASET v1
  "text": "Appendix H Entry 91, Maturity-as-Existence Bias, names a review move that fails against the text. The catalog governs moves, not conclusions: identifying the move does not by itself establish the substantive conclusion, which stands on the constitutional text.",
  "source": "Regulations Appendix H, Entry 91",
  "source_verification": "primary_verified",
- "notes": "Entry added in the December 19, 2026 fold. The move is corrected by deciding the constitutional question on its textual and structural merits."
+ "notes": "The move is corrected by deciding the constitutional question on its textual and structural merits."
 },
 {
  "id": "TEXT-64",
@@ -1985,7 +1985,7 @@ END OF DATASET v1
  "text": "Appendix H Entry 92, Ratification-as-Validation Bias, names a review move that fails against the text. The catalog governs moves, not conclusions: identifying the move does not by itself establish the substantive conclusion, which stands on the constitutional text.",
  "source": "Regulations Appendix H, Entry 92",
  "source_verification": "primary_verified",
- "notes": "Entry added in the December 19, 2026 fold. The move is corrected by deciding the constitutional question on its textual and structural merits."
+ "notes": "The move is corrected by deciding the constitutional question on its textual and structural merits."
 },
 {
  "id": "TEXT-65",
@@ -1993,7 +1993,7 @@ END OF DATASET v1
  "text": "Appendix H Entry 93, Implied-Authorization Bias, names a review move that fails against the text. The catalog governs moves, not conclusions: identifying the move does not by itself establish the substantive conclusion, which stands on the constitutional text.",
  "source": "Regulations Appendix H, Entry 93",
  "source_verification": "primary_verified",
- "notes": "Entry added in the December 19, 2026 fold. The move is corrected by deciding the constitutional question on its textual and structural merits."
+ "notes": "The move is corrected by deciding the constitutional question on its textual and structural merits."
 },
 {
  "id": "TEXT-66",
