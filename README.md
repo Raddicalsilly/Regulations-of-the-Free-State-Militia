@@ -211,6 +211,9 @@ tags:
 
 We provide necessary.
 
+[![Free State Militia Regulations on Claude Skills Hunt](https://claudeskillshunt.com/badge/free-state-militia-regulations)](https://claudeskillshunt.com/skills/free-state-militia-regulations)
+
+
 ## Links
 
 - **Hugging Face (canonical):** [Regulations-of-the-Free-State-Militia](https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia)
