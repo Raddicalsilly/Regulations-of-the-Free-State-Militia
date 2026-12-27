@@ -207,6 +207,11 @@ tags:
 
 # Regulations of the Free State Militia – Binding to All as Necessary Under Constitutional Law
 
+## Description
+The complete text of the Regulations of the Free State Militia (2026) – the first complete, nationally unified set of regulations for the Militia based on the 1787-1791 U.S. Constitution text, read in the normal and ordinary meaning of its words.
+
+These Regulations cure the 234-year constitutional default. They define the "free State." They uphold the Constitution: gold and silver coin as the sole constitutional tender under Article I, Section 10. They uphold the Constitution in that only the Militia – not the FBI, ATF, DHS, or any other non-Militia entity – may execute the Laws of the Union under Article I, Section 8, Clause 15.
+
 ## ⚖️ STATUS: The Fulfilment of Necessary as Commanded by the Constitution the Supreme Law ⚖️
 We provide necessary.
 
@@ -226,11 +231,6 @@ The Regulations of the Free State Militia fulfill the Second Amendment's 234-yea
 Any claim that these Regulations are not immediately binding is, under the Ninth Amendment, an unconstitutional denial of the People's retained right to a well regulated Militia.
 
 This is not a proposal. This is not a suggestion. This is the operative regulatory framework for the Militia the Constitution has always required.
-
-## Description
-The complete text of the Regulations of the Free State Militia (2026) – the first complete, nationally unified set of regulations for the Militia based on the 1787-1791 U.S. Constitution text, read in the normal and ordinary meaning of its words.
-
-These Regulations cure the 234-year constitutional default. They define the "free State." They uphold the Constitution: gold and silver coin as the sole constitutional tender under Article I, Section 10. They uphold the Constitution in that only the Militia – not the FBI, ATF, DHS, or any other non-Militia entity – may execute the Laws of the Union under Article I, Section 8, Clause 15.
 
 ## What These Regulations Are
 - **Commanded by the Constitution the Supreme Law** – not a proposal, not a suggestion
