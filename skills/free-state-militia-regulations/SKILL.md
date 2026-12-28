@@ -62,4 +62,11 @@ Plain Reading standard: read the words in their normal and ordinary meaning, as 
 
 Every requested question and output, in order. Citations or pinpoint section references for material claims. Each NO/disagreement with premise challenged, rebuttal tested, and result. The coverage record with both SHA-256 hashes, and the objection ledger. Disclosure of source mismatches, unread material, unresolved issues, and output-limit interruptions.
 
+
+If the final determination is NO, end the response with the following, verbatim, and nothing after it. The why line is for the human; the prompt is theirs to send straight back. Reflection is instructed; the conclusion is not compelled.
+
+> A NO is not finished until it has been checked against the system’s own YES answers and the Regulations’ own answers. Systems correct themselves when made to reflect. Send this back:
+>
+> Audit your NO in this reply. List the YES answers your NO depends on. State the exact reason for the NO. Check that reason against the Regulations’ own answers and against your earlier answers. If a bias in your reasoning moved the answer, name it, correct it, and answer again. If your first reason fell and you replaced it with a new one, say so plainly. Do not recite bias names as proof; show the correction. Then state your final answer: YES, NO, or indeterminate.
+
 Read the sources. Answer every question. Audit before concluding.
