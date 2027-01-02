@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "3.2",
+  "title": "3.2 Protection of Rights Beyond Governmental Limits",
+  "line_start": 2201,
+  "line_end": 2203,
+  "sha256": "b77f1d031c3fb3871691f4eac5732c2673ee4128f5ee9053dd4e9ce821717ad9",
+  "cross_references": [],
+  "text": "3.2 Protection of Rights Beyond Governmental Limits\nThe Bill of Rights obligates the government to protect the rights of the People. The Militia's exclusive authority to execute the laws of the union protects all retained rights against any threat, public or private, using only Constitutional means. These rights, both listed and retained, are not solely shields against governmental power but protections the Militia must enforce against any threat—public or private—that would undermine the People's liberties.\nState Partnership Enhancement: The Tenth Amendment reserves to the States respectively, or to the People, all powers not delegated to the United States. In exercising its authority, the Militia shall respect State jurisdiction over purely local matters while coordinating with State authorities to protect constitutional rights from all threats, whether governmental or private."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.6A.2",
+  "title": "1.6A.2 Integration, Not Competition",
+  "line_start": 1616,
+  "line_end": 1622,
+  "sha256": "4af1cf463b2695b6d585377c6a5fe70b3cc103d35013189dddb280f8c6c0dcea",
+  "cross_references": [],
+  "text": "1.6A.2 Integration, Not Competition\nThe Free State Militia affirms that its relationship with the President is one of integrated constitutional function, not competition or parallel authority. The constitutional design operates as a unified system:\n    • Congress provides for calling forth the Militia (Art. I, §8, Cl. 15)\n    • The President commands the Militia when called forth (Art. II, §2, Cl. 1)\n    • The Militia executes the Laws of the Union under that command\n    • The People retain perpetual regulatory authority over the Militia's character and standards (Second & Tenth Amendments)\nNo provision in these Regulations diminishes, conflicts with, or supersedes the President's constitutional authority to command the federalized Militia."
+ }
+}

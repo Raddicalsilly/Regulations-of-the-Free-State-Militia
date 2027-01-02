@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "3.1",
+  "title": "3.1 Constitutional Basis and Purpose",
+  "line_start": 2197,
+  "line_end": 2200,
+  "sha256": "dcab486719e316607f3d22d2f3a0e666854ca43eb5ed2534fd16417569c55864",
+  "cross_references": [],
+  "text": "3.1 Constitutional Basis and Purpose\n\nThe Bill of Rights, as set forth in the first Ten Amendments to the United States Constitution, establishes the essential liberties of the People, securing them against all threats to the free state. These amendments—including the right to free speech (First Amendment), the right to keep and bear arms, with the Second Amendment while declaring the Militia as the sole necessary force to secure these rights against all threats (Second Amendment), and the right to life, liberty, and property (Fifth Amendment)—serve as affirmative protections vital to the Constitutional order. The Second Amendment declares the Militia \"Necessary to the Security of a Free State,\" thereby affirming its duty to uphold these guarantees. The preamble of the Constitution mandates the government to \"establish Justice\" and \"insure domestic Tranquility,\" objectives that require safeguarding the People’s rights from all sources of infringement, not merely governmental action. This purpose aligns with the Militia’s role in preserving the free state as a lawful order under the Constitution."
+ }
+}

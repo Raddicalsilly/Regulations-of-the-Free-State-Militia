@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.6B.1",
+  "title": "1.6B.1 Constitutional Framework",
+  "line_start": 1636,
+  "line_end": 1643,
+  "sha256": "017bf4f209176f9bd6f6b1dc707db5814e77d15dd39cccdc45b37a7a97c02efb",
+  "cross_references": [],
+  "text": "1.6B.1 Constitutional Framework\nThe Constitution establishes a deliberate division of war powers:\n(a) Congress possesses the exclusive power \"To declare War\" (Article I, Section 8, Clause 11). This power is legislative, collective, and representative—requiring the consent of both Houses. No other entity may initiate offensive war.\n(b) The President, as Commander in Chief of the Army and Navy and of the Militia when called into federal service (Article II, Section 2, Clause 1), directs military operations once war is authorized. This power is executive, unitary, and operational.\n(c) The Militia is the entity designated to execute the Laws of the Union, suppress insurrections, and repel invasions (Article I, Section 8, Clause 15). When called forth for war under a proper congressional declaration, the Militia may be federalized and organized as land forces (Section 4.9)."
+ }
+}

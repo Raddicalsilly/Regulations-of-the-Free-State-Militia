@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.11.2",
+  "title": "1.11.2 Application to the Militia Power",
+  "line_start": 2110,
+  "line_end": 2111,
+  "sha256": "7fade2a676c7ff1b5b57670d89ccab86dedc532188a3866d9d6e45c0733c193b",
+  "cross_references": [],
+  "text": "1.11.2 Application to the Militia Power\nArticle I, Section 8, Clause 15 of the Constitution expressly delegates to the Congress the power to call forth the Militia for the purposes of executing the Laws of the Union, suppressing Insurrections, and repelling Invasions. The express designation of \"the Militia\" for these duties, by operation of expressio unius, excludes the delegation of this same power to call forth any other entity for these purposes. No power to call forth a standing federal police, a marshal service, or any other non-militia body for general law execution is textually delegated. Thus, the power to provide for calling forth the Militia is, by its precise terms, also and necessarily a denial of a power to provide for calling forth any other body for the enumerated purposes."
+ }
+}

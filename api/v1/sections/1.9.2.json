@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.9.2",
+  "title": "1.9.2 Rules of Construction",
+  "line_start": 1722,
+  "line_end": 1736,
+  "sha256": "fa4bdff93000be4e3831f6a1e7b6c6c06d168c428e37eabf301064e1acbf7845",
+  "cross_references": [],
+  "text": "1.9.2 Rules of Construction\n\n    • (a) Common Language Only: \n        ◦ Words hold their public meaning from the ratification era, not modern or elite reinterpretations.\n    • (b) Authoritative Sources:\n        ◦ Samuel Johnson’s Dictionary (1755) for definitions;\n        ◦ State ratification debates (e.g., Virginia, Pennsylvania) and contemporaneous writings reflecting public understanding for context;\n        ◦ Honorary mention - United States v. Sprague (1931) for its affirmation of the Constitution’s ordinary meaning to voters;“The Constitution was written to be understood by the voters; its words and phrases were used in their normal and ordinary… meaning.”\n        ◦ The Federalist Papers particularly where they align with public sentiment.\n    • (c) Fixed Meanings:\n        ◦ “Commerce” = trade between states;\n        ◦ “Militia\" = the People, the whole body capable of bearing arms, regulated under the People's reserved power (Second Amendment; Tenth Amendment); Clause 16 reserves to the States only the appointment of officers and training according to the discipline Congress prescribes, not the regulation of the Militia; \n        ◦ “Bear Arms” = carry weapons without restriction for militia readiness;\n        ◦ “Necessary and Proper” = essential and consistent with enumerated powers (Art. I, §8, Cl. 18);\n        ◦ “Due Process” = fair hearing under common law (Fifth Amendment)."
+ }
+}

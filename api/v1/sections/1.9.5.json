@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.9.5",
+  "title": "1.9.5: The Pursuance Test – Determining Supreme Law",
+  "line_start": 1756,
+  "line_end": 1761,
+  "sha256": "709322de61d52058469565f8282b33c1a6855bd7ec9cf2d35748d1f75a417026",
+  "cross_references": [],
+  "text": "1.9.5: The Pursuance Test – Determining Supreme Law\nPursuant to Article VI, Clause 2, and the doctrine of ordinary meaning (United States v. Sprague, 1931), the Militia shall apply the following test to determine if a federal law, regulation, or action qualifies as supreme Law of the Land:\n1. Identification of Explicit Grant: The law must execute a power explicitly and specifically granted in the Constitution's operative text (1787-1791). The source of power must be a single, unambiguous clause.\n2. Direct Execution Analysis: The law must constitute a direct execution of that explicitly granted power. It may not create new, subsidiary powers or authorities not named in the clause itself.\n3. Rejection of Implied Replacement: If the Constitution explicitly designates a specific method or entity for a task (e.g., \"the Militia\" in Article I, §8, Cl. 15), no law may create an alternative method or entity under the guise of executing a different power. The explicit text governs.\n4. Nullity of Non-Pursuant Acts: Any law, agency action, or judicial ruling that fails this test is, by definition, not \"made in Pursuance\" of the Constitution. It is null and void ab initio and confers no authority. The Militia's duty to execute the \"Laws of the Union\" does not extend to such acts, and its duty to secure the free state requires their nullification."
+ }
+}

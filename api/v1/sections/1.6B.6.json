@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.6B.6",
+  "title": "1.6B.6 Repelling Sudden Invasions – A Narrow Exception",
+  "line_start": 1670,
+  "line_end": 1676,
+  "sha256": "2a876ee3b9d2a6f170ec4b2363cccbeb114f0f23d5fdb96c7f1ae9f4209b1152",
+  "cross_references": [],
+  "text": "1.6B.6 Repelling Sudden Invasions – A Narrow Exception\nThe Constitution does not require the President to await congressional declaration before repelling a sudden invasion. The Militia recognizes this narrow exception:\n(a) When the United States is invaded, and immediate action is required to repel the invasion, the President may, as Commander in Chief under Article II, Section 2, order the Militia to repel the invasion without awaiting congressional action; Congress shall promptly issue the call forth under its sole authority pursuant to Article I, Section 8, Clause 15. \n(b) The President shall report the engagement to Congress immediately, and Congress shall have the opportunity to ratify, modify, or terminate the engagement by its Clause 15 call. \n\n(c) If Congress does not ratify the engagement within 60 days, the Militia shall withdraw, and any continued engagement shall be deemed unconstitutional."
+ }
+}

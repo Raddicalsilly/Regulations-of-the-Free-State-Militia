@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.9.4",
+  "title": "1.9.4 Militia Enforcement Duty",
+  "line_start": 1749,
+  "line_end": 1755,
+  "sha256": "fe3f394645f2e2c1186affe3eca3c085bff4656dbdf117477a59a68a0ecfdb62",
+  "cross_references": [
+   "1.9.6"
+  ],
+  "text": "1.9.4 Militia Enforcement Duty\n\nThe Militia shall:\n    • (a) Nullify on sight any act relying on post-1791 doctrines subject to §1.9.6 collective scrutiny for coordinated nullification, which does not delay the binding authority of these Regulations or the immediate duty to defend;\n    • (b) Detain officials enforcing such acts as enemies of the free state (Section 13), with due process per the Fifth Amendment;\n    • (c) Restore constitutional governance per 1787–1791 standards.\nArticle VI, Clause 2 limits federal laws to those pursuant to the Constitution, rejecting claims that the Necessary and Proper Clause justifies non-militia agencies. Such agencies, exceeding enumerated powers, are null under the Supremacy clause and subject to Militia nullification per the Tenth Amendment."
+ }
+}

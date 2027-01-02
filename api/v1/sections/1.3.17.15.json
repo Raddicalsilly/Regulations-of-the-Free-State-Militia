@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.3.17.15",
+  "title": "1.3.17.15 Heller Does Not Address the Militia’s Clause 15 Duties.",
+  "line_start": 1415,
+  "line_end": 1417,
+  "sha256": "4fcfc196226090685c1a572b2ad82d6f053a2e99b9520b8209462404f99d65a5",
+  "cross_references": [
+   "1.3.17.13"
+  ],
+  "text": "1.3.17.15 Heller Does Not Address the Militia’s Clause 15 Duties.\n Heller’s account of the militia is preservative, not operative. The opinion addresses why the right was codified — “to prevent elimination of the militia” [554 U.S. at 599] — who the militia comprises — “the body of all citizens capable of military service” [id. at 596–97] — and what “well regulated” implies — “nothing more than the imposition of proper discipline and training” [id. at 597]. It does not address what the militia does. The Constitution assigns the militia three duties. Article I, Section 8, Clause 15 empowers Congress “to provide for calling forth the Militia to execute the Laws of the Union, suppress Insurrections and repel Invasions.” These are the enumerated purposes for which the constitutional entity exists to be called. A militia that is never called forth to execute the laws, suppress insurrections, or repel invasions is not performing the functions the Constitution assigns it — whatever else it may be. Heller says nothing about these duties. The opinion does not mention them. It does not ask who performs them. It does not ask whether the entity Clause 15 designates performs them. It does not ask by what constitutional authority any other entity performs them instead. The case had no occasion to reach these questions; it concerned a handgun ban and the individual right. But the silence determines what Heller can and cannot settle. Heller’s holding secures the individual right. Heller’s dicta describe the militia as an entity to be preserved against disarmament. Neither the holding nor the dicta addresses the militia as an entity with assigned constitutional duties — duties the text states and the current arrangement does not assign to the designated entity. The point is narrow and is stated at the level the record supports. The Regulations do not claim Heller decided the duties question wrongly. The Regulations observe that Heller did not decide it at all. A decision that preserves the militia against elimination but never reaches the militia’s operative duties leaves the duties question exactly where the text left it: in Clause 15, assigning three functions to an entity the arrangement has not constituted for their performance. (See §1.3.17.13.) The broader judicial and historical record concerning the individual right to arms, the identity and constitutional position of the Militia, popular sovereignty, and the limits of governmental authority is collected in Appendix H.\nPrefatory clause, non-dispensable not self-executing. The clause \"being necessary to the security of a free State\" is not surplusage. It states the constitutional reason for the operative right and identifies the required condition — a well regulated Militia — as necessary. A constitutionally stated reason for a protected right cannot be treated as dispensable without disparaging the right it grounds. The clause's non-dispensable meaning supports, and does not by itself complete, the chain from declared necessity to operative fulfillment. Its force is realized only through the further steps: \"well regulated\" requiring regulatory content; the content-power reserved to the People; initiation lawful during default; this faithful supplied content answered the command and cured the default. "
+ }
+}

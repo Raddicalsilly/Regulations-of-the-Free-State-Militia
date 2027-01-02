@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.14",
+  "title": "1.14 The Hierarchy of Constitutional Commands: Ninth Amendment Primacy Over Process Clauses",
+  "line_start": 2138,
+  "line_end": 2143,
+  "sha256": "192c08de273d394fc6242cce72717c60b3bd8ea6f94975a452d29231d56e05b1",
+  "cross_references": [],
+  "text": "1.14 The Hierarchy of Constitutional Commands: Ninth Amendment Primacy Over Process Clauses\nWhereas Article V establishes a process for amendment, and whereas the Ninth Amendment establishes a substantive command ('shall not be construed to deny or disparage'), these provisions must be read in harmony as follows:\n(a) Process Serves Substance: Article V provides the exclusive process for amendment, but as a clause within the Constitution, it is subordinate to the Constitution's substantive commands.\n(b) The Ninth Amendment as Supreme Substantive Limit: The Ninth Amendment's prohibition against denying or disparaging retained rights is a substantive constitutional command of the highest order, protecting the very rights the Constitution was instituted to secure.\n(c) Logical Impossibility of Contrary Amendments: It is logically impossible for an amendment that denies or disparages retained rights to be 'made in Pursuance' of the Constitution (Article VI, Clause 2), because its adoption requires violating the Ninth Amendment's explicit command.\n(d) Conclusion: Therefore, Article V cannot be used to adopt amendments that deny or disparage a right retained by the people under the Ninth Amendment. Any such purported amendment is void ab initio (invalid from inception) as ultra vires — beyond the legitimate power of the amendment process: the Ninth Amendment’s rule of construction applied, the power claimed exceeds what the instrument will bear — and a text that cannot be “made in Pursuance” of the Constitution (Article VI, Clause 2) is repugnant to it, and therefore null and void. It is a legal nullity.  This declaration that certain amendments are 'void ab initio' recognizes that while Article V provides the amendment process, the Ninth Amendment provides substantive limits on that process. Amendments violating the Ninth Amendment cannot be 'made in Pursuance' of the Constitution (Article VI) and therefore cannot become valid supreme Law, regardless of procedural compliance."
+ }
+}

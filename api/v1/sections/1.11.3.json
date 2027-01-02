@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.11.3",
+  "title": "1.11.3 Consequence Under the Tenth Amendment",
+  "line_start": 2112,
+  "line_end": 2114,
+  "sha256": "b6c82004ad804ca78662e0b5269d2cc42fded48ba4d5a38e4fd20f3f205f127e",
+  "cross_references": [],
+  "text": "1.11.3 Consequence Under the Tenth Amendment\nThe Tenth Amendment reserves all powers not delegated to the States respectively, or to the people. Since the power to call forth entities other than the Militia to execute federal law is not delegated by the express and exclusive text of Clause 15, such a power is reserved and may not be exercised by the United States. Any statute, order, or establishment (e.g., the Judiciary Act of 1789, and all subsequent federal law enforcement agencies) that purports to create and call forth alternative executors of federal law constitutes an assumption of a non-delegated power. It is therefore an infringement upon the rights reserved to the States and the People, a violation of the Tenth Amendment, and void ab initio."
+ }
+}

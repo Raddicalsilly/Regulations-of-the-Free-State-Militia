@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.6A.5",
+  "title": "1.6A.5 Distinction Between Office and Occupant",
+  "line_start": 1627,
+  "line_end": 1632,
+  "sha256": "21235b284f92a9ac1883b18919a0b80f0fad8c550b97f135f08ff61680ddc50d",
+  "cross_references": [],
+  "text": "1.6A.5 Distinction Between Office and Occupant\nNothing in this section shall be construed to require obedience to a President who, having received actual notice of these Regulations and the constitutional violations identified herein, knowingly and willfully continues to:\n(a) Enforce or perpetuate fiat tender in any form in violation of Article I, Section 10;\n(b) Command or direct non-Militia federal enforcement agencies operating without Article I, Section 8, Clause 15 authority;\n(c) Issue orders that would require the Militia to violate the Bill of Rights or other explicit constitutional commands.\nIn such circumstances, the President acts as an oath-breaker (as defined in Section 13.2.1) and forfeits the authority to command. The Militia's duty is to the Constitution and the office, not to any occupant who has abandoned both. This paragraph implements the principle that no official, including the President, is above the Constitution."
+ }
+}
