@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.6B.7",
+  "title": "1.6B.7 Restoration of Constitutional War Powers",
+  "line_start": 1677,
+  "line_end": 1681,
+  "sha256": "c670876f3d4affe64acb9d68165d54d10afa8174be7f91346282ec636e93b219",
+  "cross_references": [],
+  "text": "1.6B.7 Restoration of Constitutional War Powers\nThe Militia's ultimate purpose is to secure the free State—a condition where the Constitution governs supreme. The restoration of constitutional war powers is therefore integral to the Militia's mission:\n(a) The Militia shall educate the People on the constitutional division of war powers and the history of its erosion.\n(b) The Militia shall advocate for the repeal of any statute or practice that has unconstitutionally transferred war‑making authority from Congress to the executive.\n(c) When a constitutionally reconstituted Congress exists, the Militia shall stand ready to be called forth for lawful wars properly declared under Article I, Section 8, Clause 11, and for all other lawful purposes under Clause 15."
+ }
+}

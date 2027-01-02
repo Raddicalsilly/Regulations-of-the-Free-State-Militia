@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.9.1A",
+  "title": "1.9.1A — Consistency of Using Heller",
+  "line_start": 1712,
+  "line_end": 1718,
+  "sha256": "3d8d3cc403bf0fdaa849ee3c902a82e81ad3d79a2e3fbb1f1ee0a45eaee13a97",
+  "cross_references": [],
+  "text": "1.9.1A — Consistency of Using Heller\nOn the consistency of using Heller. Heller is post-ratification judicial construction, not law. Its holdings and glosses are evidence of the era's drift from the enacted text, not of the text's meaning. The Regulations cite Heller for three purposes only:\n    • (1) to disclose the Court's reading and where the plain-text reading differs;\n    • (2) to note the gap between the purpose the Court itself names and recognizes (554 U.S. at 577, 599) and the operative condition its holding leaves in place;\n    • (3) to use the Court's narrowing gloss on \"well regulated\" (554 U.S. at 597) as the floor the factual arrangement fails.\nThe Regulations do not cite Heller as authority for the framework's reading. Where the framework's reading and the Court's holding diverge, the framework's reading is grounded in the enacted text and the drafting history and the Court's construction is noted as drift.\nThe Regulations do not rely on Heller to establish their reading. Heller is disclosed as evidence and is used only to identify the competing judicial construction, expose the consequences of that construction, and test the present arrangement against even Heller's own minimum gloss. The affirmative case remains grounded in the text, the drafting history, structural inference, and the documented condition of the Militia."
+ }
+}

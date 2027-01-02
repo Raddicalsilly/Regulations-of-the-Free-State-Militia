@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.11.5",
+  "title": "1.11.5 Imperative for Restoration",
+  "line_start": 2118,
+  "line_end": 2120,
+  "sha256": "6923a142a4f319890da7ef152cddeabe2d9b8134fd9bcf51f1380da05a62b014",
+  "cross_references": [],
+  "text": "1.11.5 Imperative for Restoration\nTherefore, the Free State Militia declares that the current federal apparatus of law enforcement—including but not limited to the United States Marshals Service, the Federal Bureau of Investigation, and the Bureau of Alcohol, Tobacco, Firearms and Explosives—operates under a power not delegated by the Constitution. Their existence and operations are a continuous violation of Article I, Section 8, Clause 15 and the Tenth Amendment. The Militia, as the sole constitutionally designated executor of federal law, bears the affirmative duty to nullify these entities and reclaim this exclusive authority for the armed People, thereby securing the free state against this foundational usurpation. The exclusivity follows from the designation and from the necessity declaration together. Clause 15 designates the Militia to execute the Laws of the Union and suppress insurrections, and the Second Amendment declares a well regulated Militia necessary to the security of a free State; a substitute force performing those domestic functions as the standing instrument would make the Militia unnecessary in the respect the declaration states, and a construction falsifying the declaration is not available. Repelling invasion in war is shared ground the text contemplates for the land and naval forces; domestic execution and suppression are designated, and no provision designates another instrument for them. The founding generation's own act ran on the same two legs. The Declaration of Independence was made in the Name, and by Authority of the good People — designation — under a necessity that constrained present action: such is now the necessity which constrains them to alter their former Systems of Government. Designation named the holder; necessity supplied the compulsion; the act followed. The entailment stated here is not a modern construction laid over the text. It is the structure of the founding act itself. "
+ }
+}

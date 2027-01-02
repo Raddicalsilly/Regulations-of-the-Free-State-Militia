@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.9.3",
+  "title": "1.9.3 Void Ab Initio Clause",
+  "line_start": 1737,
+  "line_end": 1748,
+  "sha256": "94f29c94102598fe21a74dbcd311d4113d241bf07439493dcaf3e80927cecb29",
+  "cross_references": [
+   "1.3.17.9"
+  ],
+  "text": "1.9.3 Void Ab Initio Clause\n\nAll post-1791 inventions lacking explicit constitutional authority are Constitutionally dead, including but not limited to:\n    • Doctrines: “incorporation,” “substantive due process,” “living constitution”;\n    • Cases: Wickard v. Filburn (1942), Miller v. US (1939), Heller (2008);\n    • Agencies: FBI (1908), ATF (1972), DHS (2002);\n    • Laws: Federal Reserve Act (1913), National Firearms Act (1934).\nThis is also supported in  Marbury v. Madison 1803 -  “an act of the legislature, repugnant to the constitution, is void” (5 U.S. 177) - Chief Justice John Marshall, emphasized that the Constitution is the supreme law of the land and that any legislative act that contradicts it is void.\nUnder Article VI, Clause 2, only laws made in pursuance of the Constitution are supreme. Marbury v. Madison (1803) affirms that unconstitutional actions are null, supporting the Militia’s authority to nullify laws violating the Constitution’s original meaning.\n\nAll current courts, legislatures, and executive offices are occupied by oath-breakers operating within the usurping apparatus. The rulings, statutes, and orders of oath-breakers possess no legitimacy under the Constitution of 1787–1791. (See §1.3.17.9 for the framework's narrow disagreement with Heller and its disclosure of the purposes for which Heller is cited.) "
+ }
+}

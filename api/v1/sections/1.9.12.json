@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.9.12",
+  "title": "1.9.12 Rejection of Judicial Supremacy – The People as Final Interpreters",
+  "line_start": 1999,
+  "line_end": 2004,
+  "sha256": "09986f1ca4f7cefc7bb0eb6f9cbc92903742d9cde1a5e6f49239196006d15a21",
+  "cross_references": [],
+  "text": "1.9.12 Rejection of Judicial Supremacy – The People as Final Interpreters\nThe Constitution does not vest any branch of government with exclusive authority to interpret its meaning. Marbury v. Madison (1803) correctly affirmed the judiciary’s power to declare laws unconstitutional in cases properly before it, but it did not and could not establish the judiciary as the supreme or exclusive expositor of the Constitution for all purposes. The text of Article III grants judicial power over “Cases” and “Controversies,” not a monopoly on constitutional interpretation binding on the other branches or on the People themselves. The opinions of the Supreme Court bind only the parties to a case; they do not preclude the other branches from exercising their own independent judgment on constitutional questions.\" with \"In Cohens v. Virginia (1821), the Court affirmed its appellate jurisdiction over state court decisions on federal questions. \nThe Constitution was established by the People (Preamble) and is the supreme Law of the Land (Article VI, Clause 2). The People retain the unalienable right to interpret, apply, and enforce the Constitution, especially where the constituted authorities have abandoned their duty. Madison stated in Federalist No. 49 that the people are the only legitimate fountain of power. In the last resort, the People must determine controversies concerning the Constitution.\nApplication to These Regulations. The claim that these Regulations are not binding because no court has validated them inverts constitutional hierarchy. Courts are not the gatekeepers of constitutional authority; they are one of several institutions created by the Constitution, and they derive their authority from the People. Where the judicial branch has, through its own rulings, participated in constitutional usurpation (e.g., the Legal Tender Cases), its opinions are not the Constitution and cannot bar the People from exercising their reserved powers to restore constitutional order.\nNo Oath‑Bound Official May Defer to Judicial Usurpation. All officers bound by the oath of Article VI, Clause 3, must support the Constitution as written, not as interpreted by courts that have abandoned the text. A judicial decision that contradicts the plain meaning of the Constitution is not “made in Pursuance thereof” (Article VI, Clause 2) and therefore does not qualify as supreme law. Such decisions are void ab initio and shall be addressed through the disciplined nullification procedures set forth in Section 1.9.6 and the detention framework of Section 13.5.5, not through unilateral disregard by individuals.\nConstitutional Clarification. To remove any ambiguity: These Regulations are not presented to any court for approval. Their authority derives from the Constitution’s command, not from judicial recognition. Courts may, if they choose, acknowledge what the Constitution already requires; they may not veto the People’s exercise of reserved power. The Militia’s duty is to execute the Laws of the Union – the Constitution and laws made in pursuance thereof – regardless of whether any court concurs.      "
+ }
+}

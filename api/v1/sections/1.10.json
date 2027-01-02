@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.10",
+  "title": "1.10: Commands Are Not Qualified by Convenience",
+  "line_start": 2103,
+  "line_end": 2106,
+  "sha256": "50201401ef34cfd0fad31aca9d89a1e28a724ce7bfc8a4b0df08ec38824a646a",
+  "cross_references": [],
+  "text": "1.10: Commands Are Not Qualified by Convenience\nThe Constitution does not ask whether obedience will be convenient, orderly, or minimally disruptive. It commands. Article I, Section 10 prohibits anything but gold and silver coin as tender. The Second Amendment declares a well regulated Militia necessary. The Ninth Amendment prohibits constructions that deny retained rights. These commands do not contain disruption exceptions.\nThe fact that implementation causes economic disruption is not an argument against implementation. It is an indictment of the 234 years of unconstitutional extraction that made disruption necessary. The People have already borne the disruption of their wealth being systematically stolen. Their FRN savings are void ab initio, but the restitution from the seized assets of the unconstitutional system — distributed equally to all citizens per Section 8.5.9(f) — makes them whole. The disruption belongs to the oath-breakers (as defined in Section 13.2.1), not to the People.\nWorkability in constitutional terms means obedience to the text. Preservation of the unconstitutional status quo is not workability — it is continued violation. The restitution mechanism ensures that workability includes justice for the victims, distributed equally regardless of when each citizen awakens to the constitutional truth. The phased enforcement structure of Section 4.8.1 and the transition timeline of Appendix B reflect the Militia's practical capacity constraints, not any constitutional permission to delay obedience. The command is immediate. The implementation is sequenced by necessity, not by permission. See Section 8.5.13A for the impossibility of gradual monetary phase-out once constitutional knowledge is present, and Section 8.5.13C for the distinction between legal voidness and enforcement phasing."
+ }
+}

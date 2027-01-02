@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.9.8",
+  "title": "1.9.8 The Enumeration Principle as Limit on Implied Powers",
+  "line_start": 1795,
+  "line_end": 1801,
+  "sha256": "79e3e77a5f3a466f1132065ee395cd966bcb32357640ed0731280a2152196d6c",
+  "cross_references": [],
+  "text": "1.9.8 The Enumeration Principle as Limit on Implied Powers\nThe Constitution's structure of enumerating powers Article I, §8 establishes that Congress possesses only those powers listed. The Necessary and Proper Clause 18 cannot create new powers, only effectuate enumerated ones.\nTherefore:\n1. Clause 18 cannot authorize what Clauses 1-17 prohibit\n2. Clause 18 cannot create enforcement mechanisms that circumvent explicit designations (e.g., non-Militia enforcement under Clause 15)\n3. Clause 18 cannot expand the scope of enumerated powers beyond their original public meaning"
+ }
+}

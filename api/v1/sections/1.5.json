@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.5",
+  "title": "1.5 Unified and Inclusive Framework",
+  "line_start": 1568,
+  "line_end": 1569,
+  "sha256": "9331229789799873f249acd95b3bbe4fcf1b106a44d7dd338f72d58984f7cdbc",
+  "cross_references": [],
+  "text": "1.5 Unified and Inclusive Framework\nThe militia operates as one entity under the People’s regulations, exclusively enforcing Union laws, under Article I, Section 8, Clause 15. All units follow this framework for Union laws. All State actions regarding the militia—including officer appointments and training—shall faithfully execute the unified regulations established by the People. No state may create local regulations or rules that modify, contradict, or fragment the national framework under which all militia fall. Membership is open to all lawful U.S. citizens who are physically and mentally capable of performing militia duties, ensuring broad inclusion consistent with the Bill of Rights, without restrictions based on age, race, gender, or other characteristics unless they impair serviceability, serviceability is always first priority."
+ }
+}

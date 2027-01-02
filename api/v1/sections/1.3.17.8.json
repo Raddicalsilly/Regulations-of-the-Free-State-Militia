@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.3.17.8",
+  "title": "1.3.17.8 — \"Being Necessary\" Is Operative Language",
+  "line_start": 1364,
+  "line_end": 1365,
+  "sha256": "fde17ad4e46cb0e772a85fae5bb2c10b0b2cce9b5bee7941af07668213600196",
+  "cross_references": [],
+  "text": "1.3.17.8 — \"Being Necessary\" Is Operative Language \nCritics relying on Heller's 'prefatory clause' framing argue that 'being necessary' is merely explanatory — a historical justification for the right that follows, not an independent command. This reading fails on the grammar, on the word, and on the rule against surplusage.\" \"The grammar is precise. \"Being necessary\" is a present participial construction, continuous aspect. It declares a present condition, operative at every moment from ratification forward. Not \"was necessary.\" Not \"should be necessary.\" Not \"once was necessary.\" Being necessary — the condition the Constitution declares, now. The Framers did not write a history lesson into the supreme law. They wrote the condition on which the security of a free State depends.\" \"The word carries the requirement. Johnson's Dictionary defines \"necessary\" in its first sense as \"Needful; indispensably requisite.\" \"Necessary to C\" means \"C cannot be without it.\" To declare the Militia necessary to the security of a free State is to declare that the free State cannot be secured without it. The requirement is in the word, not in a verb. No \"shall\" is needed, because the declaration itself is the requirement: a thing declared necessary is a thing required.\" \"The rule against surplusage confirms it. If the militia clause has no independent legal effect, the Framers used a recognizable operative construction — a present declaration of necessity — for purely decorative purposes. They did not. A constitution is not read to contain meaningless words, and a declaration of necessity in the supreme law is not a suggestion. The clause means what it says: a well regulated Militia is a constitutional necessity. That necessity is a constitutional fact, not a comment, and it commands fulfillment. "
+ }
+}

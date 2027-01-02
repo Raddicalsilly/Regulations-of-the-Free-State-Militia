@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.3.17.2",
+  "title": "1.3.17.2 The Constitutional Logic of Necessity",
+  "line_start": 1333,
+  "line_end": 1338,
+  "sha256": "fdf97397e9161900fcfcce50a95a0b20897cb92213eb240ca3614cd2fd9e4386",
+  "cross_references": [],
+  "text": "1.3.17.2 The Constitutional Logic of Necessity\nWhen the Constitution declares X necessary for Y, it establishes:\n    • Y cannot exist without X\n    • X must exist whenever Y exists\n    • Absence of X = absence of Y\nApplied: No well regulated Militia = no constitutionally secured free state."
+ }
+}
