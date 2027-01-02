@@ -1,0 +1,30 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEXT-61",
+  "type": "text_example",
+  "text": "Entry 89, Designated-Supplier Bias. The move: binding content is denied unless the constitutional text names an obligor, an office, or an authorized process to supply or select it — the process treated as the source of the obligation's force rather than an instrument for carrying out a command that already binds. Its selection form holds that because more than one faithful implementation is possible, none binds until an external selector chooses. Proposition affected: that the Second Amendment's 'necessary' binds and the reserved power may supply its content, faulted because the prefatory clause names no office. Why it fails against the text: source of obligation, holder of power, procedure for exercise, and recognition by others are four different things; the Tenth Amendment reserves the undelegated power without making designation a condition, and the Ninth forbids a construction that renders the retained right unusable for want of a named supplier. Alternatives are proposed corrections under Section 11, not competing frameworks awaiting a choice. Corrected reasoning: quote the words making designation or selection a condition; where none exist, test the exercise on its fidelity provision by provision. No designation requirement may be imposed that the ratified text does not state. The catalog governs moves, not conclusions: identifying the move does not by itself establish the substantive conclusion, which stands on the constitutional text.",
+  "source": "Regulations Appendix H, Entry 89",
+  "source_verification": "primary_verified",
+  "notes": "The move is corrected by deciding the constitutional question on its textual and structural merits."
+ }
+}
