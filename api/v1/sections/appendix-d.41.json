@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.41",
+  "title": "D.41 THE KNOX-PLAN OBJECTION — ANSWERED.",
+  "line_start": 5153,
+  "line_end": 5154,
+  "sha256": "d0850d73851d5554125af8fdc0244080034d30fa1062349b4541bc949bf23eea",
+  "cross_references": [],
+  "text": "D.41 THE KNOX-PLAN OBJECTION — ANSWERED. \nKnox's plan vs. the enacted self-provision rule. Knox's 1790 plan armed the Advanced Corps at United States expense — arms marked \"M.U.S.,\" issued at camp, returned afterward (American State Papers, Military Affairs vol. 1, No. 2). The House rejected both alternatives: Parker's motion to furnish the unequipped at U.S. then state expense (defeated), and Fitzsimons's motion to replace \"provide himself\" with \"shall be provided\" (opposed by Boudinot, Huntington, Jackson, Partridge, Vining, and Madison; lost \"by a great majority\"). The enacted May 8, 1792 act mandates self-provision. The burden-shifting was Congress's choice, not the text's command. "
+ }
+}

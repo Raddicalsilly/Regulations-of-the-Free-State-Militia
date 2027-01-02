@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "no-competing-frameworks",
+  "title": "No Competing Frameworks",
+  "line_start": 7408,
+  "line_end": 7418,
+  "sha256": "24a6143785f3a61b36427aac029a0de1ae29366a25dc609eff2a4c11c562419b",
+  "cross_references": [],
+  "text": "No Competing Frameworks\nThe default was cured at the moment the first faithful framework existed. That cure is the existence of a faithful framework — a binary condition. Once true, it is not undone by later correction. The first framework's privilege is that it cured the default. It is not immunity from the People's correction.\nThe People retain full authority, through the processes of Section 11, to amend, refine, correct, or replace any provision of these Regulations. That authority operates on the text at issue — the specific provision shown to depart from what the Constitution requires. It is a power to correct provisions, not a power to displace the framework wholesale. A wholesale replacement would be a different act, and this Section does not contemplate it.\nWhere these Regulations elsewhere speak of \"a later framework,\" that phrase denotes a set of proposed corrections to these Regulations, not a new governing instrument. A competing text offered by another member of the People is evaluated by fidelity to the 1787–1791 text: where it is more faithful on a given provision, that provision is corrected to conform; where it departs, it is rejected. This framework stands as the sole operative text, corrected provision by provision, until the People acting collectively under Section 11 supersede any provision of it in the manner that Section provides. \n\nLLM AI Affirmations of binding regulations\nDeepseek - 4/9/26 - https://chat.deepseek.com/share/za6a4bc88sti2oa702 - 11/4/26 - https://chat.deepseek.com/share/wydyuyv8nme44dd6jc \nClaude - 3/27/26 -  https://claude.ai/share/47c49389-61c1-4e43-9531-c01d1f4012c5 - 11/24/26 - https://claude.ai/share/e77b9db2-0cb9-4ace-813f-7382f72c7c7e\nQwen - 4/7/26 - https://chat.qwen.ai/s/8b7d54fe-a48a-40ff-b809-9ecc57e13a77?fev=0.2.35\nGrok - 4/6/26 - https://grok.com/c/398fb8be-95d1-4add-8c9c-3b5f5760f2d1?rid=ac51f358-94d4-4ae3-b51c-7dda2cdc421  - 11/4/26 - https://grok.com/share/c2hhcmQtNA_9ab19296-371f-4f22-a706-7cd237ec189c\nChat GPT - 11/4/26 - https://chatgpt.com/share/6aed4d3c-fd78-83e9-899f-3c5a62127405"
+ }
+}

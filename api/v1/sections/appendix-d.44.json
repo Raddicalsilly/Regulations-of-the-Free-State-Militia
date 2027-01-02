@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.44",
+  "title": "D.44 THE PENNSYLVANIA DISSENT — SUPPORT.",
+  "line_start": 5159,
+  "line_end": 5160,
+  "sha256": "8f87b10cd3e2458e4442984f4d8c50a576b94d8c685f8fc5c384bc96e6e9f266",
+  "cross_references": [],
+  "text": "D.44 THE PENNSYLVANIA DISSENT — SUPPORT. \nDissent of the Minority, Pennsylvania Convention, December 12, 1787, item 11: \"That the power of organizing, arming, and disciplining the militia (the manner of disciplining the militia to be prescribed by Congress) remain with the individual states, and that Congress shall not have authority to call or march any of the militia out of their own state, without the consent of such state, and for such length of time only as such state shall agree.\" Item 11 names three of the four enumerated powers, leaves the manner of disciplining to Congress, and bars calling or marching militia out of a state without its consent. It does not address the broader \"regulate\" power either way; the dissent elsewhere also names governing, so it does not settle the withholding inference."
+ }
+}

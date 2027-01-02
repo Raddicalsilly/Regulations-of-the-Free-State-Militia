@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.37",
+  "title": "D.37 THE MELANCTON SMITH NARROW-CONSTRUCTION — SUPPORT.",
+  "line_start": 5145,
+  "line_end": 5146,
+  "sha256": "54626c3b938faa703b858136ffbc54d8b5479db1315a4877f861d1c35223b810",
+  "cross_references": [],
+  "text": "D.37 THE MELANCTON SMITH NARROW-CONSTRUCTION — SUPPORT. \nMelancton Smith, New York ratifying convention, July 2, 1788 (verified): \"the power to organize, arm, and discipline the militia, shall not be construed to extend further than to prescribe the mode of arming and disciplining the same\" — a ratifier's narrow construction of the federal power, offered with \"little or no debate,\" alongside requirements of state-executive consent for out-of-state march and state legislative consent for out-of-state service beyond six weeks. Direct ratification-era support for reading the federal grant as limited to prescribing modes. "
+ }
+}

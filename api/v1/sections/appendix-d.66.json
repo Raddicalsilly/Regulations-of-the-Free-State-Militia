@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.66",
+  "title": "D.66 — JACKSON’S TWO NULLIFICATIONS: THE BANK WAR AS PRECEDENT FOR THE DUTY",
+  "line_start": 5248,
+  "line_end": 5254,
+  "sha256": "e1639b86834e721fc8279cecb5fbd9e66d6b44e7a71d8ede6984131a3deeac8f",
+  "cross_references": [
+   "1.3.7"
+  ],
+  "text": "D.66 — JACKSON’S TWO NULLIFICATIONS: THE BANK WAR AS PRECEDENT FOR THE DUTY \nThe objection. Andrew Jackson — the great strict-constructionist President — denounced nullification as \"incompatible with the existence of the Union\" (Proclamation to the People of South Carolina, December 10, 1832) and declared \"disunion, by armed force, is TREASON.\" If Jackson himself called nullification treason, these Regulations’ nullification doctrine stands condemned by the very President whose Bank War they admire. \nAnswered. Jackson practiced two different nullifications, and the objection confuses them. \nJackson’s first nullification — denounced. South Carolina claimed a state’s unilateral veto over constitutional federal law (the tariff). Jackson answered that the Constitution \"forms a government, not a league,\" and that to call secession \"a constitutional right, is confounding the meaning of terms.\" These Regulations agree: no state, and no person, may nullify constitutional law. \"The laws of the United States must be executed. I have no discretionary power on the subject\" — true of laws; void acts are not laws (repugnancy doctrine, §1.3.7). \nJackson’s second nullification — practiced. The same President, in the Bank Veto Message (July 10, 1832), declared the Bank’s powers \"unauthorized by the Constitution, subversive of the rights of the States,\" held each of its features unconstitutional under the Necessary and Proper Clause, and killed the institution: veto, removal of the deposits (1833), charter dead (1836). He asserted the departmental duty in terms these Regulations adopt: \"The Congress, the Executive, and the Court must each for itself be guided by its own opinion of the Constitution. Each public officer who takes an oath to support the Constitution swears that he will support it as he understands it, and not as it is understood by others... The opinion of the judges has no more authority over Congress than the opinion of Congress has over the judges, and on that point the President is independent of both.\" He rejected McCulloch as binding: \"Mere precedent is a dangerous source of authority, and should not be regarded as deciding questions of constitutional power except where the acquiescence of the people and the States can be considered as well settled.\" He stated the monetary premise these Regulations enforce: coined and regulated money is \"the only currency known to the Constitution\" — reaffirmed in his Farewell Address (1837): the Constitution \"unquestionably intended to secure to the people a circulating medium of gold and silver,\" and paper money is \"an engine to undermine your free institutions.\" \nThe regulations' nullification is Jackson’s second kind, not his first: refusal to sustain an unconstitutional institution, not veto of constitutional law. Jackson is not the source of this authority — the 1787—1791 text is — but his execution of it provides the clearest historical precedent for the departmental duty these Regulations codify. The reviewer who waves the 1832 proclamation must swallow the 1832 veto with it — and the veto is the one that did the nullifying. \nThe reversal. Jackson’s victory was temporary, and the temporary character is the evidence. The thing he killed returned: national banking (1863—64), the Federal Reserve (1913), and now tens of trillions in fiat-denominated obligation — the Bank War’s stakes raised orders of magnitude beyond the $28 million bank Jackson called \"more formidable and dangerous than the naval and military power of the enemy.\" A constitutional victory the apparatus reverses within a generation does not prove the objection failed; it proves the usurpation is iterative — it routes around every defeat and returns larger. Nullification now is not novel defiance. It is the resumption of Jackson’s own constitutional duty, at the scale the reversal demands. His success was temporary; the duty did not expire with him. It compounded. "
+ }
+}

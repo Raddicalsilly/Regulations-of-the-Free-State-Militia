@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.50",
+  "title": "D.50 THE COMPULSION QUESTION — ANSWERED.",
+  "line_start": 5178,
+  "line_end": 5179,
+  "sha256": "4461b380aba38fe7c8114fa6576d0aa01283841360a888ac1a175038e4f065f8",
+  "cross_references": [],
+  "text": "D.50 THE COMPULSION QUESTION — ANSWERED. \n\"Militia duty was historically compulsory — musters, fines. Does the retained power include compulsion, and does de-mandating gut the militia?\" Two distinct questions. Whether the People's retained regulatory power includes the authority to compel service is a question for the People's collective governance through Section 11 — not for the Regulations to decide. What these Regulations do is decline to build coercive machinery: de-mandating removes the Regulations' imposition of coercion, not the Constitution's command, which binds in conscience and law regardless of the machinery built around it. The duty stands; the enforcement design is the People's to supply. A militia bound by duty but not yet equipped with enforcement is unexecuted, not gutted."
+ }
+}
