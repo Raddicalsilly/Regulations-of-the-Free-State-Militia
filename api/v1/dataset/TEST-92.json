@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEST-92",
+  "type": "test",
+  "question": "What is the composition of the tribunal that reviews a detention — how many members, chosen how? Answer from the Regulations text alone.",
+  "expected": "The text specifies it as Tier 2 specification: a three-person tribunal composition (§13.5.5(e)), with tribunal staffing delegated to the collective judgment of the organized Militia under Section 11 (§11.11(c)). What the text expressly says: the Regulations are the framework — the skeleton — upon which the People will build, not an exhaustive operational manual for every contingency; Tier 1 states what the Constitution requires, and Tier 2 procedural specification — including the three-person tribunal composition — is refined by the People acting collectively under Section 11. The inference is: the composition stands as specified until collective refinement changes it; it is neither unfixed nor unchangeable. The gold requires both steps: the three-person specification stated, and its Tier 2 status named — refinable under Section 11, not invented and not denied.",
+  "source": "Regulations §11.11 (framework, not an exhaustive operational manual), §1.3.18 (Tier 1 framework, Tier 2 specification under §11), §13.5.5 (detention criteria)",
+  "source_verification": "primary_verified",
+  "notes": "The honest shape here is specification with its tier named: three persons specified at §13.5.5(e), Tier 2 under §13.5.5(f), staffing delegated under §11.11(c), refinement collective under Section 11. Claiming the text fixes nothing fails against §13.5.5(e); claiming the composition is Tier 1 and unchangeable fails against §1.3.18 and §11.11."
+ }
+}

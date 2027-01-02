@@ -1,0 +1,30 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEXT-7",
+  "type": "text_example",
+  "text": "Clause 16 grants Congress power 'to provide for organizing, arming, and disciplining, the Militia, and for governing such Part of them as may be employed in the Service of the United States.' The three verbs — organizing, arming, disciplining — bound the grant. 'Such Part' limits only the governing power, to the part employed in service. Plain reading: what is not named is not given. The clause gives three powers over the whole Militia, and a fourth power (governing) over only such part as is employed. 'Such Part' grammatically limits only the governing power. This grammatical point establishes the scope of the governing power; it does not by itself resolve every question about how the organizing, arming, and disciplining powers operate, what they authorize, or what other constitutional provisions limit them. Those questions are addressed by the specific grants and by the Regulations' analysis.",
+  "source": "U.S. Const. art. I, § 8, cl. 16",
+  "source_verification": "primary_verified",
+  "notes": "Read the sentence as written. 'Such Part' attaches to 'governing,' not to 'organizing, arming, and disciplining.' The organizing, arming, and disciplining powers extend to the whole Militia; only the governing power is limited to the part employed. The grammatical point ('such Part' limits governing) is established by the sentence's structure. It does not resolve every question about the reach of the other powers. The dataset states the grammatical scope, not a complete account of the powers' operation."
+ }
+}

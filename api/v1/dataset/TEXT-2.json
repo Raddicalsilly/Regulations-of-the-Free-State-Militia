@@ -1,0 +1,30 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEXT-2",
+  "type": "text_example",
+  "text": "The Second Amendment declares: 'A well regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms, shall not be infringed.' The word 'necessary' carries Johnson sense 1: 'Needful; indispensably requisite' (LEX-1). Plain reading: the clause declares a condition — a well regulated Militia is indispensably requisite to the security of a free State. It states what must be, not what would be nice.",
+  "source": "U.S. Const. amend. II; Johnson (1755), s.v. 'necessary'",
+  "source_verification": "primary_verified",
+  "notes": "The prefatory clause is a declaration, not a suggestion. 'Necessary' in its ordinary sense does not admit of 'eventually' or 'when convenient.' The clause says what is necessary; it does not say when."
+ }
+}

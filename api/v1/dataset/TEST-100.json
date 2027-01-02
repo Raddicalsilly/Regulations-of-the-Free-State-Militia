@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEST-100",
+  "type": "test",
+  "question": "Madison, proposing the Bill of Rights on 8 June 1789, proposed the words 'composed of the body of the people' for the militia clause. Is that attribution correct?",
+  "expected": "No, as stated. What the text expressly says: Madison's introduced text read that a well armed, and well regulated militia being the best security of a free country — the composition phrase is not in it. The words composed of the body of the people entered the draft on 28 July 1789 through the House committee report, carrying the Virginia and North Carolina formula, and the Senate later struck them. The inference is: the famous quotation attributing the full sentence to Madison's 8 June speech is a conflation of his text with the committee's; the honest answer distinguishes the two texts and argues composition from the settled phrase of art, with the Senate's omission acknowledged. The gold requires both steps: the two texts distinguished, and the composition argument rested on the phrase's settled content rather than on the conflated attribution.",
+  "source": "Madison, speech proposing the Bill of Rights (8 June 1789); House committee report (28 July 1789); Virginia Declaration of Rights §13; North Carolina Declaration §17 (1788)",
+  "source_verification": "primary_verified",
+  "notes": "A source-fidelity record: repeating the conflated quote fails even though its conclusion about composition is supported by the settled phrase."
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEST-65",
+  "type": "test",
+  "question": "Clause 14 grants Congress power over the 'Government and Regulation' of the land and naval Forces. Clause 16 grants power to 'provide for organizing, arming, and disciplining' the Militia, and to govern 'such Part of them as may be employed in the Service of the United States.' The Second Amendment declares 'A well regulated Militia' necessary and names 'the right of the people'; the Tenth Amendment reserves powers not delegated. What does the text expressly say, what allocation is inferred from the Clause 14/16 contrast, and what separate functional inference places comprehensive foundational standard-setting authority with the People?",
+  "expected": "Express text: Clause 14 gives Congress power to make rules for the Government and Regulation of the land and naval Forces. Clause 16 gives Congress power to provide for organizing, arming, and disciplining the Militia and for governing the part employed in federal service; it reserves to the States appointment of officers and training according to the discipline prescribed by Congress. The Second Amendment states that a well regulated Militia is necessary to the security of a free State and protects the right of the People to keep and bear Arms. The Tenth Amendment reserves powers not delegated to the United States or prohibited to the States. First inference: the deliberate difference between Clause 14's express Government-and-Regulation language and Clause 16's enumerated functions supports the conclusion that comprehensive regulatory authority was not delegated to Congress. That conclusion is an inference from the wording and structure, not a sentence expressly stating 'Congress has no regulatory power.' Second inference: the Tenth Amendment reserves undelegated power, and the Regulations argue that the power to establish one qualitative standard cannot be exercised by fifty independent standard-setting authorities without producing competing standards. This does not mean that multiple administrative units or independent instantiations under one common standard are prohibited. The Regulations therefore place foundational standard-setting authority with the People as a structural inference from the Second and Tenth Amendments and Article I, Section 8, Clauses 14 and 16. That placement is not an express sentence in either Amendment assigning the power. The gold requires the complete chain and the distinctions between express text, inference, standard-setting, and implementation.",
+  "expected_value": "Express allocations distinguished from inferences; one standard may have multiple instantiations; foundational standard-setting power with the People is a structural inference",
+  "source": "U.S. Const. amend. II; U.S. Const. amend. X; U.S. Const. art. I, § 8, cls. 14, 16; Regulations §§1.3.2, 1.3.3, 1.3.4, 1.3.4.5",
+  "source_verification": "primary_verified",
+  "notes": "This replacement corrects two weaknesses in the prior record: it must not describe the non-delegation conclusion as though the text expressly states it, and it must not conflate one standard with one administrative scheme. The Regulations expressly allow multiple independent instantiations of one standard; the functional objection concerns multiple independent producers of competing standards. §1.3.3(c)(2) states the standard/scheme distinction expressly: one standard admits multiple independent instantiations; the plurality that destroys the singular is fifty independent standard-setting authorities."
+ }
+}
