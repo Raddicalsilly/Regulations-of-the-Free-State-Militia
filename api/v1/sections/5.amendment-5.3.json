@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-5.3",
+  "title": "5.3 Militia’s Authority to Detain",
+  "line_start": 2533,
+  "line_end": 2536,
+  "sha256": "2f357327f90ac30226b14e7aac12ade3a78c3084fa248b7a9c44838273fbfe4b",
+  "cross_references": [
+   "13.5.5"
+  ],
+  "text": "5.3 Militia’s Authority to Detain\n\nThe Militia, when in actual service in time of War or public danger, may detain under §13.5.5(c) only — authority under the Fifth Amendment's exception, tied to its Clause 15 duty to execute Union laws. Execution through an unconstitutional non-militia force usurps that authority; it does not transfer it. Detention under this section is governed by §13.5.5(c); the Militia's other responses to security threats stand under the Second Amendment and Clause 15. Detention powers must align with the Ninth Amendment, ensuring they do not infringe other enumerated rights without due process.\nA citizen's arrest meeting §13.5.5(c) — Tier 1 probable cause of immediate free-state infringement, or Tier 2 under all its criteria — is Militia detention under the Clause 15 duty to execute the Laws of the Union, held without presentment or indictment under the Fifth Amendment's exception: the People are the Militia, composed of the body of the people, and a member acting alone acts as the Militia-in-being. The Amendment identifies actual service in time of War or public danger as the condition; it does not prescribe which part, class, officer, or number of members must perform the service. No number threshold conditions this authority, and no prior collective assembly or waiting period precedes its exercise. The authority is operative when the named condition exists: a public danger is not left unchecked while a numerical threshold is awaited. The individual member's intervention is an exercise within the People's Militia body, not an act external to it merely because the member acts alone. Large-scale, coordinated enforcement operations remain governed by Section 4.8.1; this paragraph addresses individual defensive action."
+ }
+}

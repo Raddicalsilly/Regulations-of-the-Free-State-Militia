@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-9.4",
+  "title": "9.4 Militia’s Enforcement Authority",
+  "line_start": 2728,
+  "line_end": 2730,
+  "sha256": "094edfa7292dc9ff8ed2169d6b96a8da08e72f5db638eddcb97993b96ee486bd",
+  "cross_references": [],
+  "text": "9.4 Militia’s Enforcement Authority\n\nThe Free State Militia enforces the Ninth Amendment pursuant to Article I, Section 8, Clause 15 and the Second Amendment’s defense of the free state. Our duty is to ensure that no entity—Federal, States, or individuals—employs existing or newly enumerated \"certain rights\" to deny or disparage other \"certain rights,\" including unlisted rights retained by the People and powers reserved under the Tenth Amendment. The Militia upholds all rights retained by the People as absolutely certain and inviolable, whether enumerated in the Constitution or retained as rights inherent to individual liberty, together with the powers reserved under the Tenth Amendment. No regulation or action shall infringe upon these rights, ensuring that the certainty of their protection is beyond dispute."
+ }
+}

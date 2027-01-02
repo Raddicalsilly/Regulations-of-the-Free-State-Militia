@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-3.3",
+  "title": "3.3 Prohibition of Technological Quartering",
+  "line_start": 2462,
+  "line_end": 2467,
+  "sha256": "500781c40d78e912095da36b32878f15c3e998cc02d6b85bca6db0c448e302f5",
+  "cross_references": [],
+  "text": "3.3 Prohibition of Technological Quartering\n\nDevices quartered in homes, or implanted in or lodged on a person's body, whoever installed them—performing a soldier's functions in another's service without explicit, fully informed consent, given after the soldier identifies itself as a soldier seeking quartering and asks for that specific consent—count as quartered soldiers. Collecting, viewing, or relaying information from inside a home as a soldier's function in another's service without explicit, fully informed consent is quartering whether or not the owner knew of or intended it; the owner's knowledge bears on the owner's culpability, not on the soldier's status or the deployer's violation. A soldier cannot use technology to infiltrate a home to perform a quartered soldier's functions there: remotely inserting, activating, or controlling a device in the home, or converting the owner's device to another's service without explicit, fully informed consent, quarters that soldier, continuous, intermittent, or dormant; consent to purchase, connect, or update is not consent to that quartering. A program that acts on its own, gets into a home, and does a soldier's work there for itself, without explicit, fully informed consent, is quartered in that home. It does not matter that no one sent it and it serves no one else.\n\nThis includes hardware, software, or systems (e.g., Stingray devices) that surveil via cameras, microphones, or other means, acting as soldiers in another's service. Additionally, outside surveillance of the inside of a home constitutes quartering the eyes and ears of soldiers within that home, even if conducted at a distance. Such remote intrusions by a soldier in another's service—by any means, including sensing through walls or other barriers, reconstructing presence, movement, bodies, or interiors from wireless or other signals, and remote technology that reads a person's brain — neural or brain signals, or thoughts derived from them, at any distance, by any means — which quarters that soldier in the person's body, the soldier using the person's brain as the site and instrument of its assigned operation, its eyes and ears inside the brain being the soldier inside, and drones, cameras, or listening devices peering or listening into private spaces—violate the Third Amendment by placing soldiers effectively inside without explicit, fully informed consent, threatening the free state’s sanctity. In peacetime, a home is to be free of soldiers absent the owner's explicit, fully informed consent; the soldier's eyes and ears inside are the soldier inside."
+ }
+}

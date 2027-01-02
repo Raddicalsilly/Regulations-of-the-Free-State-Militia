@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-5.8",
+  "title": "5.8 Right to Private Property",
+  "line_start": 2558,
+  "line_end": 2561,
+  "sha256": "aba40df6a25b8cf700c09e360d57ba4437ae8898d94cff40a4f18e78571a61d0",
+  "cross_references": [],
+  "text": "5.8 Right to Private Property\n\nThe right to private property, including wealth, is an enumerated Fifth Amendment right. It must not be construed to deny or disparage other enumerated rights retained by the People, per the Ninth Amendment. Monopolization of natural resources or use of wealth to corrupt the Republican processes infringes this balance, warranting Militia action to secure the free state during service. Private property seizure being a Law of the Union is executed by the Militia. "
+ }
+}

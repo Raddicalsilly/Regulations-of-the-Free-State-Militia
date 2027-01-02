@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-9.8",
+  "title": "9.8 Examples of Militia Enforcement",
+  "line_start": 2753,
+  "line_end": 2759,
+  "sha256": "c6a72685d780506f2d9be86e5b7af452ae74312c89959f40e4d8392a00844b9a",
+  "cross_references": [],
+  "text": "9.8 Examples of Militia Enforcement\n\nPractical examples include:\n    • Stopping campaigns that use free speech to undermine \"certain rights\" like gun ownership or religious freedom.\n    • Blocking laws that leverage newly enumerated rights (e.g., voting protections) to disparage reserved rights like privacy or travel.\n    • Ensuring the enumerated right to bear arms does not deny other \"certain rights,\" such as reserved personal autonomy, speech, property rights, life etc. Self defense with arms is allowed. \n    • Verifying that new amendments respect all \"certain rights,\" including those reserved under the Tenth."
+ }
+}

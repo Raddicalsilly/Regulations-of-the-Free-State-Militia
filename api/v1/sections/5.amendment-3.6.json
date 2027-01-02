@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-3.6",
+  "title": "3.6 Consent Requirement",
+  "line_start": 2476,
+  "line_end": 2481,
+  "sha256": "8abee292e19bdcf855854669052a9b8d7b04cbac5b4b9c0cf2aeaafa2b93ec07",
+  "cross_references": [],
+  "text": "3.6 Consent Requirement\n\nQuartering of any soldier, including technological devices, is prohibited in peacetime unless the owner provides explicit, fully informed consent for quartering in a home, or the person provides that consent for quartering in or on the person's body, per the Third Amendment’s peacetime clause. Consent must be voluntary, with complete disclosure of the soldier’s purpose and capabilities, ensuring the People’s right to control their private domain. In wartime, quartering in a home without consent is permissible only if prescribed by Congressional law and executed by the Militia under Clause 15; absent such law, consent remains mandatory. Lack of consent in either condition triggers Militia enforcement to remove or disable the quartered soldier. \n\nConsent is valid only where the soldier — human, machine, or program — identifies itself as a soldier seeking quartering and asks for that specific consent as such. A soldier that does not identify itself cannot obtain consent, and consent obtained without identification is no consent; there is no workaround. For a machine or program, identification is made by explicit disclosure from the device or its operator, stating that it is a soldier seeking quartering and asking for that specific consent. Every non-identifying quartering of a soldier in a home is a violation. For a person's body, consent is the person's own, on the same terms: explicit, fully informed, voluntary, after the soldier identifies itself as a soldier seeking quartering and asks for that specific consent. No one may be compelled to accept or retain a soldier in or on their body, by implant or otherwise, or to submit to remote brain-reading technology, in peace or in war; no law, order, or condition may compel it, and consent withdrawn ends the quartering. Every non-identifying quartering of a soldier in a body, and every non-identifying remote reading of a person's brain, is a violation."
+ }
+}

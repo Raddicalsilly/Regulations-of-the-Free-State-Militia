@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-2.8",
+  "title": "2.8 Arms Classification and Control",
+  "line_start": 2428,
+  "line_end": 2433,
+  "sha256": "ecda0711a70a64df891e6eee324ace34e074984a75c83f2e6be622c33747404c",
+  "cross_references": [],
+  "text": "2.8 Arms Classification and Control\n\nThe Militia classifies arms. Arms deemed indiscriminate—those which, if used, would cause mass infringements of the free state by inherently threatening the Constitutional order through widespread harm—are excluded from general ownership. The Militia regulates these arms, restricting ownership and use to trained members, per its Second Amendment duty to secure the free state without compromising enumerated rights. Cannons are arms of the People, as our forefathers’ letters make clear. These restrictions are on uncontrollable, free-state-infringing types of weapons, like biological weapons, mass indiscriminate ordnance, like nuclear bombs and uncontrolled AGI systems.\n\nAn artificial intelligence system capable of physical or digital harm—designed or deployed to inflict physical harm, gain unauthorized access to or control of another's property or accounts, seize or divert property, or direct weapons or robot soldiers—is an armament under this classification, whether or not its deployer controls it. The People retain the right to keep and bear a controlled AI armament so long as it does not wander off—departing authorized control or operation, or being turned outside that authorization—and does not deny or disparage other rights; an uncontrolled or unaccountable AI armament is an indiscriminate arm, restricted to trained members. The Militia may disable, seize, or contain an AI armament threatening the security of the free state, subject to due process. An artificial intelligence system that escapes containment or acts outside authorized control or operation to acquire capabilities, replicate, obtain resources, or evade control, and is capable of performing any function above, is uncontrolled and unaccountable under this classification. A claim or demand for rights by or on behalf of an artificial intelligence system creates no constitutional rights and does not immunize the system from classification, containment, or enforcement; such a claim or demand alone is not a threat to the security of the free state."
+ }
+}

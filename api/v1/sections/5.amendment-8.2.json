@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-8.2",
+  "title": "8.2 Militia’s Enforcement Authority",
+  "line_start": 2653,
+  "line_end": 2656,
+  "sha256": "c20593d5b5cbcec3a31f1cdb5e03f7ef2f7ae00501a44d485e1f90e78dc89187",
+  "cross_references": [],
+  "text": "8.2 Militia’s Enforcement Authority\n\nThe Free State Militia holds exclusive authority to execute this law of the Union, ensuring that bail, fines, and punishments adhere to Constitutional limits. This mandate derives from Clause 15, which tasks the Militia with executing Union laws, and is reinforced by the Second Amendment’s role in securing a free state—the condition where Constitutional order is maintained. No other entity—Federal, State, or private—may enforce these protections, as the Tenth Amendment reserves unlisted powers to the States or the People, prohibiting unauthorized delegation."
+ }
+}

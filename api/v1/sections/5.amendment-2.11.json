@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-2.11",
+  "title": "2.11 Regulation by the People, Not Congress",
+  "line_start": 2442,
+  "line_end": 2453,
+  "sha256": "272613595d8f36a81e6aff78213fdd85ec52a17c1f45202904d81c697ebd9555",
+  "cross_references": [],
+  "text": "2.11 Regulation by the People, Not Congress\n\nThe Second Amendment’s declaration of “a well regulated Militia\" vests the authority to regulate the Militia exclusively in the People, not in Congress. This regulatory power is an enumerated right under the Second Amendment itself, distinct from and independent of the powers delegated to Congress in Article I of the Constitution. The phrase \"well regulated,\" as understood in the founding era, signifies that the People—acting as the sovereign body—establish the standards, training, and operational protocols of the Militia to ensure its readiness and effectiveness in securing the free state. \n\nBy contrast, Clause 15 grants Congress power to provide for calling forth the Militia, and Clause 16 grants limited authority to provide for organizing, arming, and disciplining it and governing the part in federal service, reserving to the States respectively the appointment of officers and the authority of training the Militia according to the discipline prescribed by Congress. That power is confined only to the functions those clauses state; it does not dictate the Militia’s membership, standards of conduct outside prescribed training discipline, or internal regulation. Regulation under the Second Amendment is the People’s sovereign act of self-organization, encompassing recruitment, discipline, and operational control.\n\nAny attempt by Congress to usurp the People’s regulatory authority—such as imposing rules on the Militia’s composition or operations outside of Federal service—would violate the Second Amendment’s explicit grant of power to the People and infringe upon rights reserved under the Ninth and Tenth Amendments. The Militia’s autonomy as a People-regulated force ensures it remains a direct instrument of popular sovereignty, free from Federal overreach, and capable of fulfilling its Constitutional mandate to secure the free state.\n\nThird Amendment\n\nNo Soldier shall, in time of peace be quartered in any house, without the consent of the Owner, nor in time of war, but in a manner to be prescribed by law. \nProhibition of Quartering and Militia Enforcement"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-3.1",
+  "title": "3.1 Constitutional Basis",
+  "line_start": 2454,
+  "line_end": 2457,
+  "sha256": "0a7a929505f9c7e069cc5e1b03a75695171531d0c5a9424da874ce4b4f59c795",
+  "cross_references": [],
+  "text": "3.1 Constitutional Basis\n\nThe Third Amendment states: \"No Soldier shall, in time of peace be quartered in any house, without the consent of the Owner, nor in time of war, but in a manner to be prescribed by law.\" This Amendment establishes an enumerated right of the People, prohibiting the government from quartering soldiers in private homes during peacetime without owner consent, and quartering soldiers in or on a person's body, by implant, remote brain-reading technology, or otherwise, without that person's consent — the body is the house of the soul, the person its Owner, within \"any house\" — and restricting wartime quartering in homes to lawful prescriptions enforced by the Militia under Article I, Section 8, Clause 15. The Amendment’s distinction is itself the point: “in time of peace” and “in time of war” are two legal states, and peace is stated first and without qualification — peacetime quartering in a home is barred absent the Owner’s own consent, and quartering in or on a person's body is barred absent that person's own consent, in peace or in war; no statute can authorize either — while wartime quartering in a home requires prescription “in a manner to be prescribed by law.” The constitutional order is a peacetime order; war is the exception, and even the exception is governed by law. A permanent war footing — a standing army maintained continuously as if the exception were the rule — inverts the Amendment’s structure. "
+ }
+}
