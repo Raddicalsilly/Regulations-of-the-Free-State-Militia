@@ -1,0 +1,36 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.1",
+  "title": "1.1 Establishment and Role",
+  "line_start": 114,
+  "line_end": 129,
+  "sha256": "87ab136d97b19299a445357c72956bf6f1039919e0ef38494e193779c2ddbe29",
+  "cross_references": [
+   "12.1",
+   "13.1",
+   "2.2",
+   "4.2"
+  ],
+  "text": "1.1 Establishment and Role\nThe Free State Militia exists as the sole Constitutional entity to secure the free state, where the U.S. Constitution governs supreme, individual liberties are protected, and government actions remain within delegated powers. Article I, Section 8, Clause 15 explicitly authorizes Congress to call forth only the Militia to execute the Laws of the Union—including laws enacted under Clauses 12 and 13, namely raising armies and maintaining a navy—suppress insurrections, and repel invasions. The Second Amendment deems the Militia the only ‘necessary’ force for the security of a free state, mandating its exclusive role in executing these laws under unified regulation. The People of the United States hold the exclusive right to establish a single, consistent system of militia organization, standards, and discipline across all states, as required by the Second Amendment's 'a well regulated Militia' and the imperative of national unity for the free state's defense. The exclusives in this section are the text's, stated plainly. Clause 15 names the Militia — and no other body — to execute the Laws of the Union, suppress Insurrections, and repel Invasions; the Second Amendment's necessity declaration names the Militia alone. “Sole” and “only” add nothing to those texts; they decline to subtract from them. \n\n    • Article VI, Clause 2 – Supremacy Clause: “This Constitution, and the Laws of the United States which shall be made in Pursuance thereof; and all Treaties made, or which shall be made, under the Authority of the United States, shall be the supreme Law of the Land; and the Judges in every State shall be bound thereby, any Thing in the Constitution or Laws of any State to the Contrary notwithstanding.”The supremacy clause establishes the U.S. Constitution as the highest authority in the nation, ensuring that all federal laws and treaties, when made in accordance with the Constitution, override conflicting state laws. This clause forms the legal foundation for defining the \"free state\" as a condition where the Constitution’s authority is upheld, individual liberties are protected, and government remains within its delegated powers.\n\n    •  Definition - Laws of the Union: The \"Laws of the Union\" consist of the U.S. Constitution, the Bill of Rights, and federal statutes enacted by Congress strictly under its enumerated powers in Article I, Section 8. These laws consist solely of the U.S. Constitution, the Bill of Rights, and federal statutes enacted by Congress strictly under its enumerated powers in Article I, Section 8 as a constitutional republic, these laws are supreme only when made in pursuance of the Constitution (Article VI, Clause 2). They exclude any post-adoption expansions, such as federal agencies or laws not directly tied to enumerated powers (e.g., the Federal Reserve Act), which lack constitutional authorization and infringe upon the rights and powers reserved to the states and the People under the Ninth and Tenth Amendments. \n\n    • Exclusive Enforcement Mandate: The execution and enforcement of the Laws of the Union, as herein defined, is a sovereign power vested by the Constitution exclusively in the body of the People. Article I, Section 8, Clause 15 delegates to Congress the single, specific mechanism for the lawful execution of these Laws: calling forth the Militia. No other clause in the Constitution delegates to Congress, the President, or any department a power to call forth, create, or employ any other entity—standing, ad hoc, administrative, or otherwise—for the purpose of executing the general Laws of the Union. Any assumption of such a power is a non-delegated usurpation reserved to the States or the People by the Tenth Amendment.\n\n    • Definition - Free State: A free state is the condition of a political society — the United States, or an individual State thereof — instituted and secured by the United States Constitution. The condition consists in five elements, each derived from the constitutional text: \n    1. Republican Government is Guaranteed: The government derives its powers from the consent of the governed, exercised through representative structures ordained by the Constitution (Preamble; Article IV, Section 4: \"The United States shall guarantee to every State in this Union a Republican Form of Government\").\n    2. The Constitution is Operatively Supreme: The Constitution, and Laws and Treaties made in Pursuance thereof, constitute the supreme Law of the Land, binding the Judges and governments in every State (Article VI, Clause 2).\n    3. Government is Limited to Delegated Powers: The general government possesses only those powers vested by the Constitution, with all other powers reserved to the States respectively, or to the people (Tenth Amendment).\n    4. Certain Rights are Retained and Secured: The exercise of delegated powers shall not infringe upon the enumeration of certain rights in the Constitution, nor deny or disparage other rights retained by the people (Ninth Amendment; Bill of Rights as a whole).\n    5. Security is Maintained Against Force: It is secured against destruction by foreign invasion or domestic violence, and is defended by the body of the people capable of  serving, organized as the militia (Second Amendment; Article I, Section 8, Clause 15; Article IV, Section 4).\nThese five elements are the content of the condition. Where these Regulations elsewhere define the free state (§2.2; §4.2; §12.1; §13.1; Appendix A; Appendix C.19 Rule 7), those definitions restate these elements; they do not add to or subtract from them.  The term \"a free State,\" with the indefinite article, denotes a political society in that condition — the United States, or an individual State thereof, so long as it satisfies the condition. "
+ }
+}

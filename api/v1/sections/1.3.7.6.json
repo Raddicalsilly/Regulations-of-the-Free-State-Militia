@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.3.7.6",
+  "title": "1.3.7.6 Comparison to Other Constitutional Powers",
+  "line_start": 756,
+  "line_end": 789,
+  "sha256": "f2150343704edde05dc5214e06158939df95d3f5131aaecfa19489a9f0fcbd7b",
+  "cross_references": [],
+  "text": "1.3.7.6 Comparison to Other Constitutional Powers\nTo clarify the binding nature of the People's reserved regulatory power, consider parallel exercises of constitutional authority:\n(a) Congressional Power to Declare War:\n    • Constitutional Source: Article I, Section 8, Clause 11 (delegated power)\n    • Binding Status: Immediate upon declaration by Congress\n    • Recognition Requirement: None—declaration binds without State approval or public referendum\n    • Enforcement: Armed forces execute the declaration pursuant to constitutional command\n(b) Congressional Power to Coin Money:\n    • Constitutional Source: Article I, Section 8, Clause 5, limited to gold and silver coin, with no granted power to create paper tender — that power was not delegated to Congress and is prohibited to the States by Article I, Section 10\n    • Binding Status: Immediate upon exercise within constitutional limits\n    • Recognition Requirement: None—constitutional exercise binds all persons\n    • Current Reality: Federal Reserve fiat tender is issued in exercise of a power that exists nowhere in the constitutional structure and is therefore void ab initio, demonstrating that enforcement of an unconstitutional system does not create binding law\n    • Historical demonstration. Jackson’s veto held that coined and regulated money is \"the only currency known to the Constitution,\" and his Farewell Address (1837) reaffirmed that the Constitution \"unquestionably intended to secure to the people a circulating medium of gold and silver,\" warning that paper money is \"an engine to undermine your free institutions.\" A President thus stated, in official acts, the monetary premise these sections enforce. Jackson is evidence, not authority — the text of Article I, Sections 8 and 10 is the authority. See D.66. \n(c) State Power Over Criminal Law:\n    • Constitutional Source: Tenth Amendment (police power reserved to States)\n    • Binding Status: Immediate upon enactment by State legislature\n    • Recognition Requirement: None—States exercise reserved powers without federal approval\n    • Principle: Reserved constitutional powers create binding law through their exercise\n(d) The People's Power to Regulate the Militia:\n    • Constitutional Source: Tenth Amendment (regulatory power reserved to People, as not delegated per Section 1.3.4) combined with Second Amendment (constitutional declaration of the well-regulated condition) \n    • Binding Status: Immediate upon promulgation by the People through these Regulations\n    • Recognition Requirement: None—the People exercise reserved powers without governmental approval\n    • Principle: Identical to State reserved powers—sovereign exercise of constitutional authority creates binding law\n(e) The People's Power to Regulate the Militia - Logical Parity:\nConstitutional Source: Tenth Amendment (regulatory power reserved to People, as not delegated per Section 1.3.4) combined with Second Amendment (constitutional declaration of the well-regulated condition) \nLogical Proof:\n    1. If a power is not delegated to the United States, it is reserved (10th Amendment).\n    2. The comprehensive power to 'regulate' the Militia was not delegated to Congress (Art. I, §8: Cl. 14 has 'regulate,' Cl. 16 omits it). - 2A. The text places the word where the power lives: as to the Militia, the Constitution speaks of regulation in one place only — the Second Amendment's \"well regulated Militia,\" inside the right of the People. Every grant of \"regulate\" or \"Regulation\" to Congress names another subject; none names the Militia. The power to regulate the Militia therefore appears in the People's amendment and nowhere else. \n    3. This power is not prohibited to the States, but cannot be exercised by States individually without destroying the singular 'well regulated Militia' (the Second Amendment's 'A' declaring one qualitative standard, which fifty independent standard-setting authorities cannot produce).\n    4. Therefore, by elimination, this power is reserved to the People collectively.\n    5. Reserved powers create binding law when exercised (parallel to State reserved powers).\n    6. These Regulations are that exercise.\nConclusion: Binding status follows by logical necessity from the constitutional structure.\nThe constitutional principle is consistent across all examples: whether power is delegated to the federal government, reserved to the States, or reserved to the People, the valid exercise of constitutional power creates binding law immediately. The source of the power determines its legitimacy; recognition by other constitutional actors is irrelevant to binding status."
+ }
+}

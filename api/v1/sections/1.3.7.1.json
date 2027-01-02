@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.3.7.1",
+  "title": "1.3.7.1 Constitutional Foundation of Binding Power",
+  "line_start": 691,
+  "line_end": 700,
+  "sha256": "627036f81f97e6875bc1e69f82e1ab58a054cc91e9ac069f8f87bc8e04a2ab5a",
+  "cross_references": [],
+  "text": "1.3.7.1 Constitutional Foundation of Binding Power\nThe binding authority of these Regulations operates against all oath-breakers and the usurping apparatus they control. No entity within the usurping apparatus possesses any authority to judge, diminish, or deny the exercise of the People’s reserved power.\nThese Regulations possess binding legal authority upon promulgation by the People, derived from the following constitutional sources:\n(a) The People's Sovereignty: All governmental power originates from the People (Preamble: \"We the People...do ordain and establish this Constitution\"). The People, as the ultimate sovereign, possess inherent authority superior to any governmental entity they created. This sovereignty is neither granted by the Constitution nor dependent upon governmental recognition—it precedes and establishes constitutional government itself.\n(b) Tenth Amendment Reserved Power: The comprehensive power to \"regulate\" the Militia—deliberately and conspicuously omitted from Congressional authority in Article I, Section 8, Clause 16 (while expressly granted for the land and naval forces in Clause 14)—is reserved to the People pursuant to the Tenth Amendment: \"The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people.\" This omission is not accidental but constitutionally dispositive, as established in Section 1.3.4.\n(c) Second Amendment Constitutional Mandate: The Constitution declares that \"A well regulated Militia\" is \"necessary to the security of a free State.\" This declaration imposes an affirmative constitutional obligation. The necessity is mandatory, not discretionary. For 234 years, this requirement remained unfulfilled. These Regulations cure that constitutional default and fulfill the explicit textual command.\n(d) Article VI Supremacy Clause: \"This Constitution, and the Laws of the United States which shall be made in Pursuance thereof...shall be the supreme Law of the Land.\" When the People exercise powers reserved under the Tenth Amendment to fulfill a mandate established by the Second Amendment, they act in Pursuance of the Constitution. Such actions constitute supreme law by the plain operation of Article VI, Clause 2.\n(e) Ninth Amendment Guarantee of Immediate Effect: The Ninth Amendment guarantees that the people's retained rights—including the right to a well regulated Militia—shall not be denied or disparaged. The following is these Regulations’ inference from that text: Any delay in the effectiveness of these Regulations would constitute a denial of that right during the period of delay. Therefore, the Ninth Amendment affirmatively requires that these Regulations be recognized as fully binding from the moment they come into existence, as they are the fulfillment of the constitutional necessity.\n\n(f) Ratification by Ordination: The People's Pre-Authorization: The Regulations of the Free State Militia are not a new compact requiring separate ratification; they are the faithful execution of a command already collectively ratified by the People. Under Article VII of the Constitution, \"The Ratification of the Conventions of nine States, shall be sufficient for the Establishment of this Constitution between the States so ratifying the Same.\" This collective act of the People ordained the Constitution as supreme law, including the Second Amendment's declaration that \"A well regulated Militia, being necessary to the security of a free State.\" The phrase \"being necessary\" is a present-tense, continuous imperative embedded in the ratified text—demanding immediate and perpetual existence. By ratifying the Constitution, the People collectively pre-authorized and demanded the fulfillment of this necessity. Any faithful regulations that satisfy this command are thus ratified by extension, as they give effect to what the People already ordained. Requiring additional ratification would construct the command as optional or deferrable, which the Ninth Amendment prohibits: \"The enumeration in the Constitution, of certain rights, shall not be construed to deny or disparage others retained by the people.\" To construe the ratified command as unfulfilled pending further process denies the retained right to the security of a free State during that interim—a disparagement the People did not consent to in their original ratification. These Regulations, as the first faithful exercise of the reserved power under the Tenth Amendment, are therefore binding as an extension of the People's collective will expressed in 1787–1791. The ordination is the ratification; the fulfillment is obedience to it. No further collective act is needed beyond adoption by those who recognize the command's supremacy."
+ }
+}

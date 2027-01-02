@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.3.6.0",
+  "title": "1.3.6.0 The Constitutional Logic Chain",
+  "line_start": 453,
+  "line_end": 463,
+  "sha256": "80434d21ec4c2a84b088c63aa86eca29bf61b7f329ee6f0b81313d44428c09f0",
+  "cross_references": [],
+  "text": "1.3.6.0 The Constitutional Logic Chain \n    • Step 1: The Constitution says: \"A well regulated Militia, being necessary\"\n    • Step 2: For 234 years: No such Militia has existed \n    • Step 3: Therefore: Constitutional requirement unfulfilled for 234 years \n    • Step 4: Power to regulate is reserved to the People (10th Amendment, per Section 1.3.4) \n    • Step 5: The People have not exercised this power collectively for 234 years \n    • Step 6: In constitutional emergency: Individual exercise becomes necessary \n    • Step 7: First faithful exercise cures the default \n    • Step 8: These Regulations are that first faithful exercise \n    • Step 9: Therefore: Default cured, requirement satisfied, Regulations binding \nEach step follows necessarily from the previous. The logic is deductive and certain. "
+ }
+}

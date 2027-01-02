@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.3.7.18",
+  "title": "1.3.7.18: The Compliance Fallacy - Revolutionary vs. Obedient Framing",
+  "line_start": 1040,
+  "line_end": 1053,
+  "sha256": "1c288859462111b1a9a8ffab4817cc10e6e2c495ba53d5a79e5402b69e670146",
+  "cross_references": [],
+  "text": "1.3.7.18: The Compliance Fallacy - Revolutionary vs. Obedient Framing\nMany will incorrectly characterize these Regulations as \"revolutionary,\" \"rebellious,\" or \"insurrectionary.\" This is a fundamental categorical error. The truth is inverted:\n(a) The Constitutional Violation Was the Revolution: For 234 years, operating without the \"well regulated Militia\" declared necessary by the Second Amendment constituted continuous revolution against the Constitution's text. Each day without regulations was a day of constitutional insurrection through neglect.\n(b) These Regulations Are Obedience: Creating these Regulations represents compliance with the 234-year-old constitutional command. This is not assuming new authority; this is obeying existing authority that was universally ignored.\n(c) Mathematical Obedience:\n    • 1791 Constitution: \"Militia must be well regulated\" = COMMAND\n    • 1791-2024: No regulations = DISOBEDIENCE \n    • 2024 Regulations created = OBEDIENCE \nThe entity that was revolutionary was the 234-year status quo of constitutional neglect. These Regulations end that revolution by restoring constitutional compliance.\n(d) The Seatbelt Analogy:\n    • The Constitution is the car manufacturer's manual that says: \"Seatbelt must be fastened for vehicle operation.\"\n    • For 234 years, everyone drove without fastening it.\n    • These Regulations represent fastening the seatbelt.\n    • This isn't hijacking the car; this is following the manual that was ignored for 234 years."
+ }
+}

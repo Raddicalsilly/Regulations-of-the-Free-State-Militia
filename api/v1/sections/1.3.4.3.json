@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.3.4.3",
+  "title": "1.3.4.3  The Clock Principle:",
+  "line_start": 334,
+  "line_end": 335,
+  "sha256": "5b33545de195031068b8242cfdf9528b02e5dd594c8a8a284c8b79f1df742767",
+  "cross_references": [],
+  "text": "1.3.4.3  The Clock Principle: \nEvery Well-Regulated Mechanism Executes Written Rules A \"well regulated\" clock is not evidence that regulation can be informal. Every gear in a clock is a written rule made physical — the tooth count, the pitch, the gear ratio, the tolerance, the escapement geometry. Those rules were specified in writing before the gear was cut, in the design, in the drawings, in the tolerances. The gear does not regulate itself by custom. It executes a rule written down in advance by the one who specified it. Remove the specifications, and you do not get a well-regulated clock. You get a pile of brass. A national militia of millions requires written rules more than any clock does, because people are not brass. Brass holds the tolerance it was cut to. People wander, improvise, disagree, forget, and improvise again. Without written rules there is no uniformity, no inspection, no correction, no way to know whether the thing is in good order. There is no \"well.\" The Second Amendment's phrase is \"well regulated,\" not \"well disciplined\" or \"well trained.\" The distinction is deliberate. The clause demands a condition — properly ordered, governed by rule and method — and the condition cannot exist at national scale without the written content that produces it. That content is what these Regulations supply. "
+ }
+}

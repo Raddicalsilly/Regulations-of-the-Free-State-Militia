@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.3.12",
+  "title": "1.3.12: Mathematical Certainty of Authority",
+  "line_start": 1183,
+  "line_end": 1191,
+  "sha256": "29eea19de5fc07451f75b3f4218d2ef1cd0dbfee455bca521f8ea85f1dd2d38e",
+  "cross_references": [],
+  "text": "1.3.12: Mathematical Certainty of Authority\nConstitutional authority follows deductive proof:\nP1: The Second Amendment declares a well regulated Militia \"necessary\" (mandatory requirement).\nP2: This requirement has been unfulfilled for 234 years.\nP3: The power to \"regulate\" the Militia is not delegated to Congress (Clause 14 expressly grants \"Regulation\" for land/naval forces; Clause 16 omits it for Militia).\nP4: Therefore this power is reserved to the People (Tenth Amendment).\nP5: Reserved powers, like reserved rights, may be exercised individually when collective exercise demonstrably fails.\nP6: 234 years of failure = collective exercise mechanism is non-functional.\nConclusion: Individual exercise becomes constitutionally mandatory. The alternative—requiring collective action when no collective mechanism exists—creates an infinite logical regress guaranteeing perpetual constitutional violation. Thus: individual action cures collective failure; first faithful exercise creates the binding framework."
+ }
+}
