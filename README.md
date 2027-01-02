@@ -235,6 +235,7 @@ You can also give either repository link to an AI system and ask it for the firs
 
 - **Hugging Face:** [Regulations-of-the-Free-State-Militia](https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia)
 - **GitHub:** [Regulations-of-the-Free-State-Militia](https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia)
+- **Website:** [raddicalsilly.github.io/Regulations-of-the-Free-State-Militia](https://raddicalsilly.github.io/Regulations-of-the-Free-State-Militia/)
 
 Both repositories are equal sources, carrying the same files.
 
