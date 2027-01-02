@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.13",
+  "title": "D.13 CONCLUSION — WHY THE REGULATIONS SURVIVED",
+  "line_start": 5056,
+  "line_end": 5075,
+  "sha256": "7a5c7fdd8986008a9bc17625c270777807b3474193509649f53c256067aa88b8",
+  "cross_references": [],
+  "text": "D.13 CONCLUSION — WHY THE REGULATIONS SURVIVED\nThese Regulations are not the product of one mind working in isolation. They are the result of sustained scholarly exchange with interlocutors embodying 200+ years of accumulated legal consensus.\nThe objections raised were not new. They were the same arguments that have been used for generations to justify constitutional drift:\n    • \"The mechanisms exist on paper\"\n    • \"The People must act collectively\"\n    • \"This isn't made in Pursuance\"\n    • \"It's just political will\"\n    • \"There's no affirmative grant\"\n    • \"The Militia Act of 1792 already did it\"\n    • \"The National Guard is the Militia\"\n    • \"Anyone could do this—it's chaos\"\nEach objection was met with the constitutional text. Each objection fell.\nThe Regulations survived because the text is on its side.\nFuture readers who encounter these objections can turn to this appendix and see that they have already been raised, considered, and refuted—not by rhetoric, but by the plain words of the 1787–1791 Constitution.\n*¹ See 2 William Blackstone, Commentaries on the Laws of England *179-193 (describing joint tenancy and tenancy in common). Blackstone was the most-cited legal authority in ratification debates; the founding generation was intimately familiar with these concepts.*\n*² Chisholm v. Georgia, 2 U.S. 419, 456-58 (1793) (Wilson, J.). Justice Wilson further argued that \"the people\" are the fountain of all power, and government is their agent.*\n³ James Madison, Federalist No. 51 (arguing that the society itself will be broken into so many parts, interests, and classes of citizens, that the rights of individuals, or of the minority, will be in little danger from interested combinations of the majority); James Madison, Speech Introducing the Bill of Rights (June 8, 1789) (arguing that independent tribunals of justice will consider themselves in a peculiar manner the guardians of those rights). \n⁴ Dick Act of 1903, ch. 196, 32 Stat. 775 (dividing the statutory militia into the organized militia, known as the National Guard, and the Reserve Militia; Section 25 repealed specified Revised Statutes provisions relating to the Militia, without expressly repealing the May 8, 1792 Act by title).\n⁵ The Federalist No. 10 (James Madison) (arguing that a large republic can refine and enlarge the public view through competition among factions)."
+ }
+}

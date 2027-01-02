@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.31",
+  "title": "D.31 THE ANTI-FEDERALIST NON-EXCLUSIVITY OBJECTION — ANSWERED.",
+  "line_start": 5133,
+  "line_end": 5134,
+  "sha256": "cf2e37fc853ce851f0155e45440f87f906eeecf8b52436ae5604a1b56dd1668b",
+  "cross_references": [],
+  "text": "D.31 THE ANTI-FEDERALIST NON-EXCLUSIVITY OBJECTION — ANSWERED. \n\"Anti-Federalists \"sought assurances that the power to call forth the militia was not exclusive in Congress and that states could still use their militia forces for domestic law enforcement or to suppress insurrections\" (Heritage Guide, Clause 15). Answered: the non-exclusivity sought was vertical (Congress vs. states sharing the militia power), not horizontal (militia vs. non-militia federal executors). The exclusivity of the Clause 15 designation concerns the latter: that no non-militia federal entity may substitute for the Clause 15 designation. State concurrent use of the militia is consistent with — indeed presupposed by — the Clause 15 designation itself."
+ }
+}

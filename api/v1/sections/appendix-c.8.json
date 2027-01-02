@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-c.8",
+  "title": "Appendix C.8: The Ten Constitutional Truths",
+  "line_start": 4627,
+  "line_end": 4638,
+  "sha256": "4f73ca402b81110986a31489cf3cf7737a944ec9a31c66a35337e0c536e6f7d0",
+  "cross_references": [],
+  "text": "Appendix C.8: The Ten Constitutional Truths\nThe following ten principles emerge from a complete analysis of the constitutional text and structure. Each is essential to understanding the relationship between the People, the Militia, and the delegated powers of government.\n    1. The Vesting Clauses Don't Reach Reserved Powers — The phrase \"herein granted\" in Article I, Section 1 limits the vesting of legislative power to delegated powers. The Vesting Clauses create a channel for delegated powers; they do not extinguish undelegated powers reserved to the People.\n    2. The Ninth and Tenth Amendments Raise a Deep Question — The Ninth and Tenth were ratified together, use the same sovereign language, and refer to the same People. The Ninth protects retained rights that are individually exercisable without specified procedure. The Tenth reserves undelegated powers to the same People. Neither Amendment specifies a prior collective procedure or numerical threshold for an individual member's initiation of a retained right or reserved power. The Tenth identifies the holders of nondelegated powers; the Ninth prohibits constructions that deny or disparage retained rights. The argument for individual initiation rests on their combined application, not on treating the two Amendments as interchangeable. \n    3. Individual Exercise of Collective Sovereign Power Has Precedent — A single juror's dissent defeats conviction. That juror exercises a portion of the People's collective judicial power without requiring consent from anyone else.\n    4. The Rights Gap vs. Enforcement Gap Distinction Is Crucial — A rights gap occurs when a right does not exist. Under the Ninth Amendment, a rights gap cannot occur. An enforcement gap occurs when a right that fully exists is not yet universally secured. Conflating the two is a construction that denies retained rights.\n    5. \"Necessary\" Means Now — The Second Amendment's \"being necessary\" is a present participial construction ('being' the present participle), stating a condition that obtains continuously, operative at every moment from ratification forward.\n    6. The Recognition Regress Terminates at Sovereignty — The Constitution itself became binding through ratification — a sovereign act. That precedent authorizes analogous sovereign acts today.\n    7. Existence Is Binary — A framework exists or it does not. Numbers affect capability, not existence.\n    8. The Co-Tenancy Model Answers One Objection — When property is held by \"the people\" as common owners, each person holds an undivided interest in the whole. Any co-tenant may use the common property for its intended purpose.\n    9. The Infinite Loop Is Real — The People cannot organize without regulations. Regulations cannot exist without the People organizing. This is a genuine circular dependency requiring individual entry.\n    10. The Burden of Alternatives Remains — Abstract references to \"collective action,\" \"state conventions,\" or \"Article V amendments\" that do not provide a concrete mechanism for breaking the infinite loop are not alternatives unless they actually work. Two hundred thirty-four years of failure proves they don't work."
+ }
+}

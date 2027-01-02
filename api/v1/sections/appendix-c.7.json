@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-c.7",
+  "title": "Appendix C.7: The Vesting Clauses and \"Herein Granted\"",
+  "line_start": 4623,
+  "line_end": 4626,
+  "sha256": "e7e2b4b46f5229a4fdc047ca6f9dd69545ccaa43d49ddff21bb5a56faf4b43b4",
+  "cross_references": [],
+  "text": "Appendix C.7: The Vesting Clauses and \"Herein Granted\"\nThe objection that Article I, Section 1 vests all legislative power in Congress, leaving no room for People-generated binding frameworks, fails on two words: \"herein granted.\"\nThe legislative powers vested in Congress are the powers \"herein granted\" — the powers enumerated in Article I, Section 8. The powers listed. The powers delegated. The Tenth Amendment's reserved powers are by constitutional definition the powers NOT herein granted. Not delegated. Withheld. The Vesting Clauses govern one category. The Tenth Amendment governs a mutually exclusive second category. Using a clause governing delegated powers to eliminate powers the Constitution explicitly says were not delegated is not argument. It is error.\nThe question is not whether the People become \"a second Congress.\" The question is whether powers deliberately withheld from Congress remain exercisable by their rightful owners — the People themselves. The Tenth Amendment says yes."
+ }
+}

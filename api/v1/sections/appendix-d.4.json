@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.4",
+  "title": "D.4 OBJECTION CATEGORY TWO: THE COLLECTIVE-ONLY INVENTION",
+  "line_start": 4888,
+  "line_end": 4912,
+  "sha256": "6b1ec51d3d6a97d7033505bc463350ec8725f65058717f914f50860ee4f4183f",
+  "cross_references": [],
+  "text": "D.4 OBJECTION CATEGORY TWO: THE COLLECTIVE-ONLY INVENTION\nThe Objection\n\"The Tenth Amendment reserves powers to 'the people' collectively. One individual cannot exercise a power reserved to the collective sovereign. The Regulations therefore exceed constitutional authority.\"\nWhy It Fails — The Textual Consistency Test\nThe phrase \"the people\" appears identically throughout the Bill of Rights. If the objector's reading were consistent, none of these rights could be exercised individually:\nAmendment\tText\tObjector's Reading Would Require\nFirst\t\"right of the people peaceably to assemble\"\tMajority vote before assembling\nSecond\t\"right of the people to keep and bear arms\"\tCollective referendum before gun ownership\nFourth\t\"right of the people to be secure\"\tPopular vote before refusing search\nNinth\t\"retained by the people\"\tCollective action to assert unenumerated rights\nTenth\t\"reserved to the people\"\t??? (Only here does the objector claim collective exclusivity)\n\nThe Question That Cannot Be Answered:\nWhat textual basis justifies treating the Tenth Amendment differently from every other use of the same phrase in the same document, ratified at the same time, by the same People?\nThe Answer: None. The collective-only reading is invented to preserve institutional power. It has no foundation in the 1787–1791 text.\nThe Co-Tenancy Model (from Section 1.3.11)\nWhen property is held by \"the people\" as common owners, each person holds an undivided interest in the whole. Any co-tenant may use the common property for its intended purpose, provided they do not exclude others from their equal right.\nThis is not innovation. It is the standard common law understanding of jointly held rights, applied to constitutional interpretation by the same method the Framers themselves used. As Blackstone's Commentaries—the most-cited legal authority in ratification debates—explained, joint tenants each hold the entirety and may use the common property for its intended purposes.¹\nThe exercise of a reserved power by one co-tenant does not negate the ownership of all. It uses the common asset to fulfill a duty that benefits all. The other co-tenants retain full authority to participate, amend, or supersede through collective action (Section 11).\nThe Founding Pattern\nThe Constitution itself was ordained and established by individuals acting in convention—delegates exercising the People's sovereignty, not the entire populace voting directly. Individual action initiating collective structures is not innovation; it is the founding pattern.\n\n\nThe withholder’s default \nAn evaluator may decline to affirm the collective-only construction, yet still shelve the individual exercise as “indeterminate” or “not established by express text.” That is not a third position. It is the collective-only construction worn as a default — “the people” presumptively excluding individual exercise unless the individual reading proves its way out, with no equivalent proof demanded of the presumption itself. But the presumption is the construction. The text supplies no qualifier: the Constitution repeatedly uses “the people” to identify holders of rights that are individually exercisable, and the Tenth Amendment supplies no textual qualifier converting its reservation to collective-only exercise. A default with no textual grounding is not neutrality; it is the refuted reading going unexamined. The standard is symmetric: whatever expressness the individual reading must show, the collective-only default must show too — and the words are not there. "
+ }
+}

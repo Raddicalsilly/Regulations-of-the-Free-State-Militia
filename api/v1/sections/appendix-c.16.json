@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-c.16",
+  "title": "Appendix C.16: What These Regulations Are and Are Not",
+  "line_start": 4724,
+  "line_end": 4735,
+  "sha256": "3942121a2b2f1427f656e496c872cfa66e252c5831b597d17c969f8ee5241960",
+  "cross_references": [],
+  "text": "Appendix C.16: What These Regulations Are and Are Not\nEvery critic of these Regulations will eventually retreat to framing them as a \"parallel government\" or \"constitutional revolution.\" This framing is inaccurate and should be preempted by explicit statement.\nThese Regulations are NOT:\n    • Claiming to exercise powers delegated to Congress, the courts, or the executive\n    • Claiming to be a court, legislature, or executive agency\nThese Regulations ARE:\n    • Fulfilling an existing constitutional command that pre-dates these Regulations by 234 years\n    • Exercising a reserved power that the People never surrendered through the constitutional compact\n    • Providing the regulatory predicate that enables the constitutional structure to function as designed\n    • Binding on all those bound to Constitutional law\n    • A restoration of constitutional order, not a departure from it\nThe distinction between restoration and revolution is critical. Fulfilling the supreme Law is not revolution. Ignoring the supreme Law for 234 years while building an administrative state on undelegated power is the departure from constitutional order. These Regulations are not the disruption — they are the correction."
+ }
+}

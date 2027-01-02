@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "12.4",
+  "title": "12.4 Subverting the Constitutional Amendment Process",
+  "line_start": 3970,
+  "line_end": 3973,
+  "sha256": "b3b77a7df2e3349214fd4bc0f5cd1aa9c3da1565c3792ee9c8c6d48de36bd8f9",
+  "cross_references": [],
+  "text": "12.4 Subverting the Constitutional Amendment Process\n\nArticle V provides the sole legitimate method for adapting the Constitution: proposal by two-thirds of Congress or the states, followed by ratification by three-fourths of the states. Article V confers no power to deny or disparage a retained right; a purported amendment denying or disparaging a retained right is void ab initio, and no supermajority ratification cures it. This process ensures that changes reflect the People’s will, not the whims of courts or legislatures. The \"living constitution\" theory circumvents this, allowing reinterpretations—like those in McCulloch v. Maryland (1819) or the Legal Tender Cases (1871-1884)—to effectively amend the Constitution without consent. This end-run around Article V undermines the People’s sovereignty, a core pillar of the free state, and replaces constitutional governance with unchecked reinterpretation."
+ }
+}

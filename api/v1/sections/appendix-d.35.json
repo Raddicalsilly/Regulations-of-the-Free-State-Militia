@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.35",
+  "title": "D.35 THE ARTICLES CARRY-FORWARD OBJECTION — ANSWERED.",
+  "line_start": 5141,
+  "line_end": 5142,
+  "sha256": "9dc0059352e7c06f42d0992685d1c32fb2f44154e180506441910f4753e9e7e9",
+  "cross_references": [],
+  "text": "D.35 THE ARTICLES CARRY-FORWARD OBJECTION — ANSWERED. \nArticles of Confederation, Article VI (historical antecedent; carry-forward not documented). The Articles paired the prohibition — \"nor shall any body of forces be kept up by any State in time of peace\" — with the affirmative duty: \"every State shall always keep up a well-regulated and disciplined militia, sufficiently armed and accoutered,\" with public stores of field pieces, arms, ammunition, and camp equipage. The Constitution reproduces no equivalent affirmative state duty — a textual shift, verified. No Convention proposal carrying the duty forward has been located (targeted Farrand search for \"always keep up,\" \"public stores,\" \"field pieces\": silence). The duty did survive at state constitutional level: New York 1777, Art. XL required the militia \"armed and disciplined, and in readiness for service\" at all times, with \"a proper magazine of warlike stores... at the expense of this State... in every county.\" What this establishes: the founding generation lived under — and in New York continued under — a framework pairing militia-mandatory with alternatives-prohibited. The reading that the Constitution continues that structure is an inference from the pattern, marked as such; it is not a documented Convention decision, and no claim about deliberation over the omission is drawn from silence. "
+ }
+}

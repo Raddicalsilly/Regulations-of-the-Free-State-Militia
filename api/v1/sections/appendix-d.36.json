@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.36",
+  "title": "D.36 THE CLAUSE-16-RESERVATION OBJECTION — ANSWERED.",
+  "line_start": 5143,
+  "line_end": 5144,
+  "sha256": "24c96adf34f354416ab22119da2d158bfd3921c797f1a55bc7535261a738d032",
+  "cross_references": [],
+  "text": "D.36 THE CLAUSE-16-RESERVATION OBJECTION — ANSWERED. \nClause 16 \"reserving to the States respectively\": the organ question is genuinely open, and these Regulations do not need it closed. The drafting record contains no statement selecting which state organ the reservation empowers. Founding practice varied by state constitution: Pennsylvania 1776 preserved \"to the people the right of choosing their colonels and all commissioned officers under that rank\"; Massachusetts 1780 had company and field officers elected, all commissioned by the governor; Virginia 1776 supplied vacancies \"by appointment of the Governour, with the advice of the Privy Council\"; New York 1777 vested appointment in the Council of Appointment. George Read noted the variation on the Convention floor (August 18, 1787): \"In some States [militia officers] are elected by the legislatures; in others by the people themselves.\" Hamilton calls appointment the states' \"SOLE AND EXCLUSIVE\" power and Story calls it \"exclusively in the states\" — both institutional, neither naming an organ. Rawle assigns the well-regulating duty to \"the state government\": evidence for reservation-to-the states against federal exclusivity, not for people-versus-government. The Tenth Amendment's later \"the States respectively, or to the people\" is a textual data point against collapsing \"States\" into \"people.\" The claim the text establishes: the reservation denies the power to the national government, and appointment \"by the state\" was compatible with popular election under a state constitution. The prior draft's stronger claim — that \"State\" meant the people rather than the government — is not retained: the record does not support it, and the Regulations do not require it. Story's conditional is the honest formulation for the appointment question: where a state constitution invests the appointment power in a state organ, it belongs to that organ; where it does not, the power is retained by the People. It does not govern the comprehensive regulatory power. The Regulations' Tenth Amendment position rests on the Tenth Amendment, not on an overreading of Clause 16. The comprehensive regulatory power was never ceded to any government. It is reserved to the People alone: the Second Amendment places the command for regulations in the Bill of Rights, the People's charter, and the States' express Clause 16 functions — appointment of officers and training according to the discipline prescribed by Congress — do not establish a general grant of comprehensive regulatory authority. The People cannot delegate this retained right to the States. The Second Amendment reserves the power to the People, and a right the Constitution reserves to the People is not theirs to hand to a government. The States hold only the specified Clause 16 functions, not comprehensive regulatory power, so the comprehensive power remains with the People as part of their residuary sovereignty. (Verification: the Story conditional is verified — Joseph Story, Commentaries on the Constitution, vol. 3, §1900 (1833), on Amendment X: “Being an instrument of limited and enumerated powers, it follows irresistibly, that what is not conferred, is withheld, and belongs to the state authorities, if invested by their constitutions of government respectively in them; and if not so invested, it is retained BY THE PEOPLE, as a part of their residuary sovereignty.” The earlier find returned no match because it searched ch. 22; the passage stands in the Tenth Amendment discussion, §§1900–1901.) "
+ }
+}

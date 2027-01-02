@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "13.3",
+  "title": "13.3 Scope of Removal Authority",
+  "line_start": 4069,
+  "line_end": 4074,
+  "sha256": "8841f8f8f944608d2d1e485c53877754d0327110aff727779c9d60b787df4fe4",
+  "cross_references": [],
+  "text": "13.3 Scope of Removal Authority\n\nThe Free State Militia shall pursue the removal of Federal and State oath-breakers—whether elected or appointed—whose constitutional violations have infringed the free state and forfeited their claimed authority, using Constitutional mechanisms available to the People. This includes:\n    • Judicial Officers: Justices and judges (Article III, Section 1) whose rulings violate the Constitution’s original meaning, failing to maintain good Behaviour.\n    • Legislative Officers: Members of Congress (Article I, Sections 2 and 3) who enact unconstitutional legislation. Speech that denies or disparages retained rights is prohibited under the Ninth Amendment, and the Speech or Debate Clause does not protect it. Members remain bound by their Article VI oath and by the Supremacy Clause during speech and debate as well. The clause does not create an exemption to oaths and does not permit undermining supremacy. Detention of a Member of Congress under this section is executed as a breach of the peace, in accordance with Article I, Section 6. \n    • Executive Officers: The President, Vice President, and appointees (Article II) who enforce unconstitutional policies."
+ }
+}

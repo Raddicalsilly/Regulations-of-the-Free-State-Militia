@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "13.4",
+  "title": "13.4 Role of the Militia in Defense Against Constitutional Misconduct",
+  "line_start": 4075,
+  "line_end": 4082,
+  "sha256": "380e3298405705ff08e4d1d0f9c37c5148dfc7e288a8a682fb652a43f1aae83d",
+  "cross_references": [],
+  "text": "13.4 Role of the Militia in Defense Against Constitutional Misconduct\n\nThe Free State Militia shall act as the constitutional defender of the free state, resisting oath-breaking misconduct through:\n    • Legal Action: Pursuing or supporting lawsuits to challenge unconstitutional acts, ensuring judicial accountability to the Constitution’s original meaning (Article III), where courts remain uncompromised.\n    • Nullification: Nullifying unconstitutional acts within the militia’s jurisdiction, including laws, rulings, or orders violating Article I, Section 10, the Bill of Rights, or reserved powers (Tenth Amendment), as part of executing the Laws of the Union (Article I, Section 8, Clause 15).\n    • Detention: Detaining oath-breakers or their agents in exigent circumstances where their actions pose an immediate threat to the free state, subject to strict due process as a trigger for defense (Fifth Amendment).\n    • Armed Defense: Exercising the Second Amendment right to keep and bear arms to protect the free state, as a direct response against immediate and insurmountable threats to constitutional order, consistent with suppressing insurrections (Article I, Section 8, Clause 15).\nAll actions shall provoke a defensive act to protect the free state, where due process against free state infringements means immediate resistance, potentially including lethal force against usurpers presenting an immediate lethal threat that cannot be neutralized through detention or other non-lethal means, consistent with Sections 13.5.6 and 13.9.1, while respecting the rights of the accused (Sixth Amendment) when applicable. "
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.15",
+  "title": "D.15 THE CO-TENANCY OBJECTION — ANSWERED.",
+  "line_start": 5088,
+  "line_end": 5095,
+  "sha256": "1fad9ad59e302fd406715db13626766e08043fa69865f72e6fab06ee87af6547",
+  "cross_references": [],
+  "text": "D.15 THE CO-TENANCY OBJECTION — ANSWERED.\nThe objection, raised during scholarly debate, states: \"The co-tenancy model imports property law concepts into constitutional interpretation. The Constitution is not a deed. Reserved powers are different from property interests.\"\nThis objection misunderstands both the co-tenancy model and the Framers' own legal vocabulary.\nThe People hold the \"radical title\" to all governmental authority. Governments hold only delegated powers as tenants. Reserved powers remain with the People as the reversionary interest. This is not an analogy to property law. Property vocabulary is used here because it is the most precise vocabulary available to describe the structure of popular sovereignty. When the Framers wanted to explain what \"reserved to the people\" meant, they reached for exactly the common law concepts the objection claims are inapplicable.\nBlackstone's Commentaries on the Laws of England — the single most cited legal authority in the ratification debates — treated fundamental rights through common law frameworks throughout. The founding generation did not regard constitutional law and common law as separate domains. They drew on common law vocabulary constantly to explain constitutional relationships. This was not occasional analogy. It was their standard interpretive method, practiced by the men who wrote the document.\nThe co-tenancy model is not an importation of foreign concepts into constitutional law. It is a recovery of the vocabulary the Framers themselves chose. When the Tenth Amendment reserves a power to \"the people,\" the radical title tells us what that means: an undivided interest held by each member in the whole, exercisable by any member for its constitutionally intended purpose, without excluding the co-holders from their equal share. That exercise does not privatize the power. It fulfills it. When the People collectively organize and exercise the reserved power through greater collective action, their exercise supersedes the individual's prior exercise in all respects. This is the mechanism operating correctly, in the vocabulary the Framers chose to describe it.\nThe repugnancy doctrine supplies the final piece. If Congress had fulfilled its Clause 16 obligations — supplying arms, providing genuine organization, producing an operative governing framework — the People's reserved regulatory power might have remained dormant indefinitely. But Congress did not merely neglect its duties. It enacted laws that were void ab initio because they contradicted the constitutional commands they purported to fulfill. It then formally substituted an unconstitutional alternative for the constitutional Militia. When an agent repudiates its commission through affirmative violation, the principal's authority over what was never delegated is not merely restored — it was never absent. The People's exercise of their reserved power is not a response to congressional neglect. It is a response to congressional subversion confirmed across 234 years of repugnant statutes. The Ninth Amendment prohibits construing any of those statutes as legitimate fulfillment of the constitutional command. The Tenth Amendment confirms that the reserved power remained with the People throughout. The co-tenancy model describes the structure of that enduring ownership. The repugnancy doctrine confirms that nothing Congress did ever legitimately displaced it.\nThe objection fails not because property law and constitutional law are the same, but because it assumes a categorical separation the Framers themselves rejected. The radical title is constitutional orthodoxy recovered. The co-tenancy model applies it. The repugnancy doctrine confirms it."
+ }
+}

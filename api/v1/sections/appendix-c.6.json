@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-c.6",
+  "title": "Appendix C.6: The Jury Analogy — Individual Exercise of Collective Sovereign Power",
+  "line_start": 4616,
+  "line_end": 4622,
+  "sha256": "6f81b42583126ddf558a0e99b8236de4ad2d49510633065b37f3749cc903f2d8",
+  "cross_references": [],
+  "text": "Appendix C.6: The Jury Analogy — Individual Exercise of Collective Sovereign Power\nA single juror's not-guilty vote defeats conviction. That juror exercises a portion of the People's collective judicial power without requiring consent from anyone else.\nThe constitutional framework is identical for the Militia.\nThe Sixth and Seventh Amendments create the constitutional framework within which individual jurors exercise governmental power. The constitutional text creates the institution. Individual members of the People exercise governmental power within that textually created institution.\nThe Second Amendment creates the constitutional necessity for a well regulated Militia. The Tenth Amendment creates the constitutional reservation of regulatory power to the People. The constitutional text creates the institution — the People as the holder of reserved militia regulatory power. Individual members of the People exercise governmental power within that textually created institution.\nIn the jury case, the Sixth Amendment creates the framework. In the Militia case, the Second and Tenth create the framework.\nThe objection that juries operate inside existing Article III courts while the Militia framework posits an institution being called into existence by the act of regulation itself misses the point. All institutions were called into existence by some act. The Constitution itself was called into existence by the act of ratification — before the institutions it created existed. The seed precedes the forest. The framework precedes the full organization. That is not a defect. That is how creation works."
+ }
+}
