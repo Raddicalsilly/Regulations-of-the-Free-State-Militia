@@ -118,7 +118,7 @@ HOW TO USE
 STATUS
 ------
 Version: v1. Initial release 2026-11-14. The records below are the author's faithful statement of the plain-reading method, each checkable against the source it cites.
-Source text: The Regulations of the Free State Militia, 01-01-2027 copy (SHA-256 b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc).
+Source text: The Regulations of the Free State Militia, 01-02-2027 copy (SHA-256 c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee).
 
 RECORDS
 -------
