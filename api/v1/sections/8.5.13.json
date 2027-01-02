@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "8.5.13",
+  "title": "8.5.13 Enforcement Prioritization and Definitions",
+  "line_start": 3449,
+  "line_end": 3467,
+  "sha256": "a7efc5c7ee477956dbbe59ee5d2bf1647464b1ead60c042be3898c6ba7ee3532",
+  "cross_references": [],
+  "text": "8.5.13 Enforcement Prioritization and Definitions\nThe Militia possesses finite resources and bears the duty to secure the free state with minimum necessary force. In the exercise of its lawful discretion, the Militia shall prioritize enforcement against constitutional violators in the following order:\nTier 1 Primary Violators Immediate enforcement:\nThe Federal Reserve System and its officers, directors, and employees.\nThe United States Department of the Treasury and its officers and employees acting in their official capacity to create, issue, or emit void tender.\nThe United States Mint, with respect to the production of non gold, non silver coinage.\nFederal Reserve banks and their member banks, with respect to the primary distribution of newly created void tender.\nTier 1.5 Bank Owners and Shareholders – Priority Enforcement:\nAll persons who held ownership interests in banks operating under the Federal Reserve System or using Federal Reserve notes, and whose personal assets are traceable to dividends, distributions, or proceeds from such ownership, shall be subject to enforcement immediately following Tier 1 primary violators \nFor such persons, the corporate veil is pierced, all personal assets acquired during or after their association with the bank are presumed derived from unconstitutional profits, the burden shifts to the owner to prove legitimate origin (pre-1913, inheritance, or entirely separate legitimate business), and assets not proven legitimate are subject to seizure and restitution.\nThis priority reflects that bank owners are not mere participants in the unconstitutional system but its primary beneficiaries and enablers.\nTier 2 Institutional Violators Prompt enforcement:\nCommercial banks, credit unions, savings and loan associations, and other depository institutions that receive and emit void tender as part of their regular business.\nCorporations, partnerships, and other business entities that pay wages, dividends, or commercial obligations in void tender.\nGovernment agencies federal, state, or local that demand or emit void tender in their official operations.\nPersons who publicly advocate for or actively promote the continued use of void tender after receiving notice of these Regulations.\nTier 3 Individual Violators Graduated enforcement:\nIndividuals who, after receiving actual notice of these Regulations and being afforded a reasonable opportunity to convert their holdings and conform their conduct, nevertheless knowingly and willfully emit Federal Reserve notes in payment of debt.\nFor purposes of these Regulations, primary violators means Tier 1 entities and their officers, directors, and employees. Institutional violators means Tier 2 entities and their officers, directors, and employees acting within the scope of their authority."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "11.2.1",
+  "title": "11.2.1 Interim Implementation and Automatic Handover of Clarification Authority",
+  "line_start": 3754,
+  "line_end": 3763,
+  "sha256": "edcb7e6e12497d3a0e112a746baebeb2c96a74ae26e78c4c0af313908ea15446",
+  "cross_references": [],
+  "text": "11.2.1 Interim Implementation and Automatic Handover of Clarification Authority\nDuring initial organizational development, Rachel Seeley serves as Interim Drafting Coordinator solely by virtue of being the first person to fulfill the 234-year constitutional duty. This role is temporary, custodial, and carries no personal agenda or permanent authority. It exists only to facilitate the writing, presentation, and initial organization of the Militia regulatory body so that the collective People may take ownership as soon as possible.\nWith respect to clarification and refinement of these Regulations, the Interim Drafting Coordinator's authority is limited to:\n(i) Defending the constitutional integrity of these Regulations against dilution or corruption;\n(ii) Proposing clarifying amendments to the greater body of the Militia;\n(iii) Facilitating the establishment of the Committee on Constitutional Clarity;\n(iv) Exercising the People's reserved power to maintain this regulatory framework ONLY until the People are organized to exercise it collectively.\nThis role terminates automatically and without further action the moment the People organize, ratify, and begin exercising collective regulatory authority under these Regulations. From the moment of promulgation, these Regulations belong to the People of the United States, not to any individual. The People may amend, replace, or supersede any provision through the collective process described herein.\nThe interim coordinator holds no enforcement, command, retention, or unilateral amendment power beyond that required to hand the framework to the People and step aside from this role. This paragraph is self-executing and binding upon the drafter herself. This provision does not prohibit their further service in the militia after promulgation. \nThe role of Interim Drafting Coordinator is best understood as that of a constitutional mechanic — someone who finally repaired what had been broken for 234 years by writing down what the Constitution always required. The mechanic does not own the machine. The People own the machine. The mechanic merely hands over the repair manual and steps aside. The repair manual is authoritative because it accurately describes how the machine is supposed to work under the Constitution — not because of who wrote it. Where the manual is inaccurate, the People correct it. Where it is accurate, the Constitution's command makes it binding. This role carries no authority except to say: here is what the Constitution has required since 1791. The People now own it. Amend it, improve it as you see fit. My work is done the moment yours begins — and that moment is now."
+ }
+}

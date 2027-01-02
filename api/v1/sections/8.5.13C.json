@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "8.5.13C",
+  "title": "Section 8.5.13C: Legal Voidness Distinguished from Enforcement Phasing",
+  "line_start": 3479,
+  "line_end": 3494,
+  "sha256": "9ee92a75f9d3196ba07b21b4192542b35c482ae36eaacbe200fd0cc024769dc5",
+  "cross_references": [],
+  "text": "Section 8.5.13C: Legal Voidness Distinguished from Enforcement Phasing\nA recurring question about constitutional monetary restoration requires a definitive answer: can the transition to constitutional currency be phased, and if so, how does phasing coexist with the declaration that Federal Reserve notes are void ab initio?\nThe answer requires distinguishing three separate categories that are frequently conflated.\n(a) Legal Status — Void Since 1913, Not Since Promulgation\nFederal Reserve notes are void ab initio — invalid from their inception in 1913, not from the moment of promulgation of these Regulations. The promulgation does not create the voidness. It recognizes a constitutional reality that has existed since 1913. Article I, Section 10 did not change in 1913. The Federal Reserve Act violated it the moment it was enacted. These Regulations are the first public recognition of that preexisting constitutional fact.\nThis distinction matters for the transition question. The voidness is not a new legal condition being imposed on an existing valid system. It is the acknowledgment that the existing system was never constitutionally valid to begin with. Citizens transacting in FRNs since 1913 did so under compulsion — there was no constitutional alternative available. That compulsion created no constitutional endorsement of FRNs and creates no liability for the citizens who used them.\n(b) Enforcement Status — Phased by Capability, Not by Permission\nThe Militia's enforcement of constitutional tender requirements is phased per Section 4.8.1 and Appendix B. During the education phase, individual citizens who continue transacting in FRNs in good faith are not targeted for enforcement per Section 8.5.13 Tier 3. This is prosecutorial discretion, not a declaration that FRNs have value during the transition period.\nThe phasing addresses the Militia's organizational capacity and the practical reality that 330 million people cannot simultaneously switch monetary systems overnight. It does not address the legal status of FRNs, which is void regardless of when enforcement reaches any particular actor.\nA law prohibiting an unconstitutional act is in force from the moment of promulgation even before a single officer exists to enforce it. The law's status and the enforcement's reach are separate questions. The same principle applies here. Legal voidness is immediate. Enforcement capacity is phased. No deferral of enforcement makes a void instrument function as lawful tender, and no period of deferral is permission to emit, tender, accept, or demand acceptance of anything but gold and silver coin in payment of debts.\n(c) The Coin Denomination Question\nPractical monetary transition requires a denomination structure for constitutional currency. Denomination frameworks — including denomination of small, medium, and large silver coins at 25-cent increments for everyday retail transactions, and small, medium, and large gold coins at dollar increments for larger transactions — are legitimate Tier 2 implementation details. They belong to collective deliberation under Section 11 and the agenda of the Committee on Constitutional Clarity established therein. See Section 11.4 item 10. \nThe Constitution requires gold and silver coin. It does not specify denominations, weights, or sizing. The People will determine the denomination structure that best serves daily commerce through the collective processes of Phase 2. Determination here means the People’s deliberative settlement of the framework; coinage — the enactment of denominations as law — remains Congress’s delegated power under Clause 5, exercised on the People’s recommendations (Section 11.4 item 10). Any denomination framework put forward for that deliberation is a starting point for settlement of a Tier 2 detail, not a constitutional command.\n(d) What Does and Does Not Break in a Properly Structured Phased Timeline\nNothing breaks in a phased timeline that avoids legal tender language and maintains the constitutional voidness declaration throughout. The Regulations' Appendix B already describes such a timeline.\nThe one element that cannot be phased is public acknowledgment of the constitutional truth. Knowledge cannot be unlearned. Once citizens understand that FRNs are constitutionally void, they cannot be told to act as though FRNs have value. They can be told that organized enforcement against individual actors proceeds as Militia enforcement capacity is organized, and that refusal stands at all times. Those are different communications, and the distinction must be maintained consistently throughout all transition documents, public statements, and Militia communications. See Section 8.8.3 for the Committee's mandate to maintain this distinction in all revised public documents."
+ }
+}

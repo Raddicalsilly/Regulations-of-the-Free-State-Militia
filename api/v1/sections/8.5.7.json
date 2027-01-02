@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "8.5.7",
+  "title": "8.5.7 Seizure Authorized: Active Instrumentalities of the Monetary Usurpation and Non-Militia Federal Enforcement",
+  "line_start": 3366,
+  "line_end": 3382,
+  "sha256": "2e7f6ddd09770e9c1fb6dbc3928bbdf666ac48757eae7d13b05902365510a3cf",
+  "cross_references": [
+   "8.5.7"
+  ],
+  "text": "8.5.7 Seizure Authorized: Active Instrumentalities of the Monetary Usurpation and Non-Militia Federal Enforcement\nThe Militia shall seize the following assets, which constitute active instrumentalities of ongoing constitutional violations:\n(a) All printing presses, plates, dies, and related machinery currently producing Federal Reserve notes.\n(b) All electronic money creation systems, computers, servers, software, and network infrastructure actively generating entries denominated in void tender.\n(c) All Federal Reserve accounts, ledgers, databases, and electronic record systems utilized to create, record, or transmit entries denominated in void tender, including but not limited to the Fedwire system, Treasury Account and Symbol systems, Automated Clearing House systems, and all associated data processing infrastructure. Such systems shall be secured and preserved as evidence but shall not be operated to create new void tender.\n(d) All equipment currently producing coinage that is not gold or silver at the United States Mint, and all inventory of such non compliant coinage held for distribution.\n(e) Weapons, vehicles, communications equipment, and facilities of federal agencies operating without Article I, Section 8, Clause 15 authority shall be addressed as follows:\n(i) Transferred, Not Seized: Upon lawful dissolution of such agencies or upon formal transition to constitutional enforcement mechanisms, equipment and facilities shall be transferred, not seized, to State-appointed Militia command. The term \"transfer\" denotes orderly, documented change of custody, not forcible taking. Any non-complicit agency employee who personally purchased equipment with private funds shall receive just compensation from the United States Treasury, not from Militia assets. The Militia shall maintain a public registry of all transferred assets.\n(ii) Instrumentalities Exception: Equipment and facilities directly and primarily used as instrumentalities of ongoing constitutional violations (including but not limited to: warrantless surveillance devices operating in violation of the Fourth Amendment, civil asset forfeiture processing systems, databases maintained without statutory authorization, and equipment specifically designed to suppress constitutional rights) may be seized without compensation as instruments of ongoing crime. This exception shall be narrowly construed, applied only upon probable cause supported by oath or affirmation, and reviewed by a Constitutional Review Panel within 72 hours.\n(iii) Federal Property Transition: Weapons, vehicles, equipment, and facilities purchased with federal funds shall be transferred to Militia custody under the following terms:\n(a) The United States retains legal title pending restoration of constitutional governance. This transfer does not purport to divest the United States of ownership but recognizes that the United States has ceased to operate as a constitutional government with respect to these assets.\n(b) The Militia holds possessory title and full operational authority during the transition period, exercising custody as trustee for the People, to whom all government property ultimately belongs.\n(c) Final disposition (whether permanent transfer to Militia arsenals, sale to recoup value, retention as public museums or memorials, or return to a constitutionally reconstituted government) shall be determined exclusively by a Constitution-compliant Congress upon restoration of constitutional order.\n(d) No compensation is owed for this transfer because no private property is taken. This is an intergovernmental transfer of assets from an unconstitutional agency to the constitutional entity that should have held and operated them since the ratification of the Constitution in 1787-1791. The People have already paid for these assets through taxes; this transfer merely changes custodian from unconstitutional agencies to the constitutional Militia.\n(e) Any agency employee who personally purchased equipment with private funds shall receive just compensation from the United States Treasury, not from Militia assets, if non-complicit within the meaning of §8.5.7(e)(i). The Militia shall provide such employees with certified documentation of the transfer to support their claims for Treasury compensation upon restoration of constitutional government.\n(iv) Prohibition on Personal Gain: No Militia member, officer, or affiliate shall acquire personal ownership of any asset transferred or seized under this section. All assets shall be held in trust for the common defense and general welfare of the People.\n(f) All facilities housing the assets described in subsections (a) through (e), to the extent necessary to effectuate seizure."
+ }
+}

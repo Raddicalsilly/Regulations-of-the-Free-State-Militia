@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "8.5.9.1",
+  "title": "8.5.9.1 — Why This Is Restoration, Not Disruption",
+  "line_start": 3422,
+  "line_end": 3426,
+  "sha256": "af4f890235216c38f300d50ece7d07264e1a33108597f1e694a4b1b9d151cf34",
+  "cross_references": [
+   "8.7.4"
+  ],
+  "text": "8.5.9.1 — Why This Is Restoration, Not Disruption\nCitizens accepted Federal Reserve notes because they had no legal alternative. But those notes were void ab initio—invalid from their inception under Article I, Section 10's command that only gold and silver coin may serve as tender. The system that forced them on the People owes restitution, not the other way around.\nThe obligation to make citizens whole flows from the institutional instrumentalities of the violation—the Federal Reserve System, the Treasury's fiat issuance apparatus, the financial entities that accumulated benefit from the unconstitutional system—not from the citizens who held void paper in good faith. Their good faith creates no liability for them. It creates maximum restitution obligation against the system that gave them no other choice.\nFurthermore, the right to continuous access to one's own property during a constitutional transition is itself a retained right under the Ninth Amendment. The transition sequence is therefore constitutionally required to proceed as follows: citizen property is protected with no gap in access (sole exception as stated in §8.7.4); institutional seizure proceeds in parallel; seized assets are converted and distributed; void fiat instruments are retired as constitutional money fully circulates. Step four never precedes step one.\nThese Regulations do not harm the People. They end the harm the People have been suffering for their entire lives. The restitution flows toward them. The liability runs against the system that extracted from them. This is not a disruption. It is the end of the disruption that has been running for over a century."
+ }
+}

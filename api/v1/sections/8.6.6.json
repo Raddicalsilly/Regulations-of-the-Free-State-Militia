@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "8.6.6",
+  "title": "8.6.6 No Oath-Breaker Restitution",
+  "line_start": 3553,
+  "line_end": 3554,
+  "sha256": "9a73b4edae0c702f32672705ce249acd57cc9aa6b43f7ef0cddce20d3f893e53",
+  "cross_references": [],
+  "text": "8.6.6 No Oath-Breaker Restitution\nThe restitution provisions of this Section 8.6 shall apply only to victims of unconstitutional takings who are not themselves oath-breakers as defined in Section 8.5.20. Any person who participated in, enforced, or perpetuated the very system of unconstitutional takings from which assets were derived shall have no claim to restitution of those assets or their proceeds."
+ }
+}
