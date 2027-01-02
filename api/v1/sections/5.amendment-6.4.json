@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-6.4",
+  "title": "6.4 Specific Rights and Militia Duties",
+  "line_start": 2594,
+  "line_end": 2602,
+  "sha256": "398c3f6dd6d4d0f70a5433efda4b135eb70303b532e0979e5ca4aa8f5825bb57",
+  "cross_references": [],
+  "text": "6.4 Specific Rights and Militia Duties\n\nThe militia enforces the following Sixth Amendment rights:\n    • Speedy and Public Trial: Ensures trials are prompt and open, intervening against delays or secrecy.\n    • Impartial Jury: Secures unbiased jurors from the crime’s district, correcting selection irregularities.\n    • Informed of Accusation: Guarantees the accused knows the charges, acting if denied.\n    • Confrontation of Witnesses: Upholds cross-examination rights, preventing obstruction.\n    • Compulsory Process: Enforces access to favorable witnesses via subpoena.\n    • Assistance of Counsel: Provides counsel directly, ensuring competent defense."
+ }
+}

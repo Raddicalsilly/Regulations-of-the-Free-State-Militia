@@ -1,0 +1,34 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-2.2",
+  "title": "2.2 Definition of the Free State",
+  "line_start": 2398,
+  "line_end": 2404,
+  "sha256": "87ce9b0104b01f92fa406a10da509b0d6f92bf9c89d95f5fcdea0274fb47a384",
+  "cross_references": [
+   "1.1",
+   "2.2"
+  ],
+  "text": "2.2 Definition of the Free State\n\nThe free state is a condition --- the condition stated at §1.1: the Constitution governs supreme, individual liberties are inviolate, government is confined to delegated powers, the republican form is guaranteed, and security is maintained against force. The term \"a free State\" (with the indefinite article) denotes a political society in that condition --- the United States, or an individual State thereof, so long as it satisfies the condition. The condition is the definition; the entity is the society that meets it. Where the Constitution says \"a free State,\" it names a polity in the condition, not a separate entity.  In this free state, individual liberties and the People’s enumerated and unenumerated rights remain inviolate and safeguarded against infringement, tyranny, despotism, or any exercise of power that denies or disparages them, while the government operates solely within its enumerated powers as delegated by the People. The free state is secured by a well-regulated Militia, which executes all Laws of the Union as mandated by Article I, Section 8, Clause 15 and the Second Amendment, which stands as the vigilant guardian of this order, defending against all threats—foreign, domestic, public, private, or technological, including artificial intelligence, autonomous systems, or any entities not explicitly authorized by the Constitution—that would undermine the Constitutional order. Free from Federal infringement on State powers reserved under the Tenth Amendment, which reserves powers not delegated to the United States nor prohibited to the States to the States or the People, the free state embodies a condition of liberty of, by, and for the People, where governance remains exclusively in their hands, ensuring their sovereignty, as the ultimate source of power, remains unyielding and supreme.\n\nThe Framers’ own vocabulary. The generation that wrote and ratified the Amendment used “free state” to mean a nondespotic country — a polity, large or small, whose government is not despotic. James Madison, four years before drafting the Second Amendment, wrote in the Memorial and Remonstrance (June 1785) that Virginians “are bound as faithful members of a free State to remonstrate” — the free Commonwealth of Virginia, a free country, not a federal subunit. Madison’s original draft of the Amendment read “a well armed and well regulated militia being the best security of a free country”; the enacted text reads “necessary to the security of a free State.” The committee’s change drew no recorded debate on the prefatory wording (the recorded House debate focused on the religiously-scrupulous clause): “State” was “country” in the ordinary vocabulary of the ratifying generation. A survey of eighteenth century usage — Blackstone, Montesquieu, Cato’s Letters, the Framers’ writings — finds the same meaning throughout: “free state,” a country free of despotism. (Documented in Eugene Volokh, “Necessary to the Security of a Free State,” 83 Notre Dame L. Rev. 1 (2007) — an opinion piece used here as building material, cited for the usage evidence it collects, not as authority.) \nWhat the history confirms. “Free State” names the condition of a polity that remains nondespotic — the United States or its individual States, each so long as it adheres to the Constitution as supreme authority. The enemy of the free State, in the generation’s own vocabulary, was despotism; the “security” the Amendment names is security against devolving into it. The definition in §2.2 stands on the constitutional text; the history shows the text meant what it said. "
+ }
+}

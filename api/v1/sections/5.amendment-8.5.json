@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-8.5",
+  "title": "8.5 Exceptional Bail Considerations for Threats to the Free State",
+  "line_start": 2690,
+  "line_end": 2693,
+  "sha256": "00dad8118a2327b347e57b31a552a69e949bf1346370e3006da06fb1c6b9fcee",
+  "cross_references": [],
+  "text": "8.5 Exceptional Bail Considerations for Threats to the Free State\n\nIn exceptional cases where an individual poses a clear and ongoing threat to the security of the free state, the Militia may recommend or enforce the denial of bail. Such actions must be supported by verifiable evidence and align with the Fifth Amendment’s provisions for public danger, ensuring Constitutional compliance while safeguarding the free state. This exception does not negate the prohibition on excessive bail but allows for its denial in circumstances where the threat to public safety outweighs the presumption of release."
+ }
+}

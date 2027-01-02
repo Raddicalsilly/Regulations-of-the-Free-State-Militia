@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-8.2B",
+  "title": "8.2B — The Tenth Amendment's Two-Part Test: Why Prohibited Powers Do Not Flow to Individuals",
+  "line_start": 2672,
+  "line_end": 2677,
+  "sha256": "d88330b42d5de554be0c3521d38239b37479d861e4ec7162d39e7d7631b3ee4a",
+  "cross_references": [],
+  "text": "8.2B — The Tenth Amendment's Two-Part Test: Why Prohibited Powers Do Not Flow to Individuals\nA persistent misreading of the Tenth Amendment treats it as a general catch-all: whatever the federal government cannot do, the People can. This misreading would be dangerous if left unaddressed, because it could be used to argue that individuals retain the power to create private tender simply because the Constitution limits governmental monetary authority. That argument fails, and the Tenth Amendment's own text explains why.\nThe Tenth Amendment reserves undelegated powers to the States and the People only when two conditions are both satisfied. First, the power must not have been delegated to the United States. Second, the power must not have been prohibited to the States. Only powers that pass both tests enter the reservation. Powers that fail either test do not reach the People — they simply do not exist as exercisable constitutional authority for anyone below the level of a specifically constitutionally appointed office.\nTender-creation fails the second test. Article I, Section 10 explicitly prohibits the States from making anything but gold and silver coin a tender in payment of debts. That prohibition is not a gap the People fill — it is an elimination. The Framers were not moving the power from the States to individuals. They were removing it from the constitutional structure below the level of the constitutionally designated coinage function. No individual, no assembly of individuals, no institution, and no privately organized body has the constitutional power to designate any instrument as legal tender. The power was prohibited to the States. It therefore never entered the Tenth Amendment's reservation. It belongs to no one outside the specifically defined coinage power granted to Congress in Clause 5 — and that power, as established in section 8.2A, extends only to gold and silver coin, not to paper instruments.\nThis principle has a corollary that protects individual citizens from a different kind of argument. Just as no individual can create lawful tender by claiming reserved powers, no individual can be held liable for refusing to accept an instrument that was never lawfully designated as tender to begin with. The People did not create the fiat system. They were given no constitutional alternative. Their use of Federal Reserve notes was compelled by the absence of lawful money in circulation, not by voluntary agreement to treat void instruments as valid. Good faith possession and use of void paper under compelled circumstances creates no constitutional endorsement of that paper's validity.\nThis section must be read alongside the Militia regulatory power claimed throughout these Regulations. That claim rests on the same Tenth Amendment framework and passes both tests where tender-creation fails only the second test. The power to regulate the Militia was not delegated to Congress — the deliberate textual omission of the word \"regulate\" from Clause 16 establishes this. And the power to regulate the Militia was not prohibited to the States or the People anywhere in the constitutional text. Therefore it flows to the People under the Tenth Amendment's reservation. The two-test framework that disqualifies fiat tender authority is the identical framework that confirms the People's Militia regulatory authority. The logic is the same. The outcomes differ because the textual conditions differ. That consistency is not a weakness — it is proof that the analysis is following the document rather than reaching for a desired result."
+ }
+}

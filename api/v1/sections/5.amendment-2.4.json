@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-2.4",
+  "title": "2.4 Oversight and Refusal Powers",
+  "line_start": 2409,
+  "line_end": 2415,
+  "sha256": "2df6fd226c72fa30a67bb55b60cf2e1fd9e9b62d3de95360286f35229e03d1a5",
+  "cross_references": [],
+  "text": "2.4 Oversight and Refusal Powers\n\nThe Militia reviews all activities and information of the United States to ensure compliance with the free state’s security, a right derived from the Tenth Amendment’s reservation of unlisted powers to the People. The Militia retains the right to refuse execution of laws or war declarations that would deny or disparage the free state’s security or Constitutional rights, exercising its authority to maintain Constitutional order."
+ }
+}

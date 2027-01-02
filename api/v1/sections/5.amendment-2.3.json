@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-2.3",
+  "title": "2.3 Self-Regulation and Enforcement Authority",
+  "line_start": 2405,
+  "line_end": 2408,
+  "sha256": "70b30297dd59d245cd5dae5461125092c26da9a98870d9e9d1a097397dc2b082",
+  "cross_references": [],
+  "text": "2.3 Self-Regulation and Enforcement Authority\n\nThe Free State Militia regulates itself under the Second Amendment and the broader laws of the Constitution as written, enabling the People to unite as a regulated force to execute Union laws and secure the free state. Article I, Section 8, Clause 15 obligates Congress to call forth the Militia “to execute the Laws of the Union, suppress Insurrections and repel Invasions,” granting it sole authority over such Clause 15 call-forth enforcement. The militia possesses the power to act against any government, corporation, power, or Person infringing upon the free state or denying enumerated rights, as mandated by its Constitutional role."
+ }
+}

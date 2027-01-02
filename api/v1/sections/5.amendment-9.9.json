@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-9.9",
+  "title": "9.9 Violations by Non-Militia Entities",
+  "line_start": 2760,
+  "line_end": 2770,
+  "sha256": "52a6fab3937b607b1a457cd982b957d056c613377855686d832725b53e584cfc",
+  "cross_references": [],
+  "text": "9.9 Violations by Non-Militia Entities\n\n    • Twisting Rights: If a court interprets free speech to suppress gun ownership, it violates the Ninth Amendment protection of certain rights from other enumerated rights, and the Militia corrects it.\n    • Necessary and Proper Clause: Article I, Section 8, Clause 18, the clause authorizing Congress to make laws necessary and proper for carrying into execution the foregoing powers, and all other powers vested by the Constitution in the Government of the United States, or in any department or officer thereof; it grants no substantive power beyond that execution, and powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people, under the Tenth Amendment Congress cannot deny or disparage any certain rights with this clause, as the Ninth Amendment explicitly forbids it. For example, Congress cannot use 'necessary and proper' to justify laws eroding privacy, gun rights, or usurping powers reserved to the States and People—it’s unconstitutional, and the Militia resists such overreach.\n\nTenth Amendment\n\nThe powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people. \nReservation of Powers and Militia Enforcement"
+ }
+}

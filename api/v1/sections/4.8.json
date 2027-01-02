@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "4.8",
+  "title": "4.8: Community Engagement and Constitutional Education",
+  "line_start": 2296,
+  "line_end": 2305,
+  "sha256": "d604dbfbb320be991ee979a7f9743ce22d005a8b59cbcc417a6100f47f905c9b",
+  "cross_references": [],
+  "text": "4.8: Community Engagement and Constitutional Education\n\nThe Free State Militia shall undertake deliberate efforts to engage the community and promote constitutional literacy among the People, recognizing that an informed citizenry is indispensable to the maintenance of a free state. \nTo fulfill this duty, the militia shall:\n    • Provide education on the U.S. Constitution, the Bill of Rights, and the militia’s role as a constitutional entity, ensuring citizens understand their rights and responsibilities.\n    • Recruit from among all lawful U.S. citizens, encouraging broad participation in the defense of the constitutional order.\n    • Disseminate information regarding the Militia’s operations and its authority to enforce Union laws, as delineated in Article I, Section 8, Clause 15 and 16 of the Constitution.\nThese activities shall be conducted in strict adherence to the First Amendment, upholding the rights of speech, assembly, and the press, to ensure the People remain vigilant and capable of sustaining the republic.\n    • The Militia educates the People on Article VI, Clause 2, which establishes the Constitution as the supreme Law of the Land, empowering citizens to uphold Constitutional governance and resist usurpations."
+ }
+}

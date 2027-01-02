@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-3.7",
+  "title": "3.7 Examples of Violations",
+  "line_start": 2482,
+  "line_end": 2488,
+  "sha256": "daccaed382b2c487249ff19ac320c3add92804b2894243daac6545fd67fe9818",
+  "cross_references": [],
+  "text": "3.7 Examples of Violations\n\nSpecific technologies violating this right include:\n    • Stingray Devices: These transform personal phones into quartered soldiers by collecting data from within homes, using microphones and cameras as soldiers' tools in another's service, without consent given after the soldier identifies itself as a soldier seeking quartering and asks for that specific consent.\n    • Data-Collecting Software/Hardware: Programs or devices in homes that transmit personal data, audio, or video to another in whose service they operate, or collect it in another's service act as quartered soldiers, breaching the Third Amendment’s protection.\n    • Soldier Implants: Technological implants in or on a person's body performing a soldier's functions in another's service — surveilling, collecting, enforcing, or compelling — without consent given after the soldier identifies itself as a soldier seeking quartering and asks for that specific consent, are quartered soldiers in that body.\n    • Remote Brain-Reading Technology: Technology that reads a person's brain at a distance — sensing, intercepting, or reconstructing neural or brain signals, or thoughts from them — performing a soldier's functions in another's service without consent given after the soldier identifies itself as a soldier seeking quartering and asks for that specific consent, is a quartered soldier in that person's body, whether or not anything was implanted and whether or not the person is in a home."
+ }
+}

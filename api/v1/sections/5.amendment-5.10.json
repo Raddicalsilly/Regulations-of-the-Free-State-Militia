@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-5.10",
+  "title": "5.10 Protection Against Taxation and Shelter Takings",
+  "line_start": 2566,
+  "line_end": 2571,
+  "sha256": "add81eec4410b9e4e43ac68f342b346510597d59bce617f5a367640c2a8cab23",
+  "cross_references": [
+   "1.9.10.1"
+  ],
+  "text": "5.10 Protection Against Taxation and Shelter Takings\n\nThe Fifth Amendment’s clause, “nor shall private property be taken for public use, without just compensation,” extends to wealth and shelter as private property. Takings that deprive a person of shelter or degrade their quality of life—such as loss of a home without equivalent replacement—violate this right, as compensation must maintain or exceed the prior standard of living to be just. The Militia enforces this protection, ensuring no governing body deprives the People of their shelter without due process and just compensation. Taxation is not a taking. The power to lay and collect taxes is expressly granted to Congress by Article I, Section 8, Clause 1, and a tax laid within that grant does not require just compensation under the Fifth Amendment. The taxing power is instead bounded by its own textual limits: (a) Direct taxes must be apportioned. Article I, Section 9, Clause 4 provides: “No Capitation, or other direct, Tax shall be laid, unless in Proportion to the Census or Enumeration herein before directed to be taken.” An unapportioned direct tax is unconstitutional. The Sixteenth Amendment purports to remove the apportionment requirement for income taxes; it does not validly do so. Under §1.9.10.1 the removal is not in pursuance of the Constitution and the Amendment is void ab initio, so the structural rule remains in force for all direct taxes, income taxes included. (b) Duties, imposts, and excises must be uniform throughout the United States. Article I, Section 8, Clause 1. (c) No tax may be enforced in a manner that compels self-incrimination. The Fifth Amendment provides: “nor shall any person be compelled in any criminal case to be a witness against himself.” A tax system that compels individuals to file detailed financial returns, under penalty of criminal prosecution for failure to file or for false statements, compels the individual to assemble, authenticate, and disclose evidence that can be used against him in a criminal case. That compelled production is self-incrimination, prohibited by the Fifth Amendment. The judicial record on compelled tax disclosure, collection entry, agency rulemaking, and access to review — victories, limits, and adverse holdings, with material limits stated — is collected in Appendix H, Part 6. That record is evidence; the rule stated here stands on the constitutional text."
+ }
+}

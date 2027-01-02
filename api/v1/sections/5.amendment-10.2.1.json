@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-10.2.1",
+  "title": "10.2.1: Powers Denied to Individuals, States and Office Holders",
+  "line_start": 2788,
+  "line_end": 2797,
+  "sha256": "f6bd7a66a0f06c1576b49ea88f07c94635d2024b24b33f17808cd5b05a4299a2",
+  "cross_references": [],
+  "text": "10.2.1: Powers Denied to Individuals, States and Office Holders\nState Prohibited Powers: The powers listed in Article I, Section 10—such as entering treaties, coining money, emitting bills of credit, or granting titles of nobility—are denied to individuals as legally effective acts unless the Constitution explicitly delegates it to them while serving a specific office (e.g., Congress under Article I, Section 8, or the President under Article II). Private citizens cannot exercise these powers with enforceable authority because the Tenth Amendment reserves to the people only those powers not delegated to the United States or prohibited to the States, and these acts fall outside that scope. If a State or Federal entity gains one of these powers not reserved to them it violates the Tenth Amendment and is an infringement against the free state. Everything listed in Article I, Section 10 is recognized as powers identified by the founders, if they are not specifically delegated (as they are to the congress and president) they are absolutely prohibited, especially the power to make anything other than gold and silver coin a tender in payment of debts — a power delegated to no office and reserved to no individual person. To deny this truth is to argue that the individual has these powers reserved to them in the Tenth and can as an individual grant legally binding titles of nobility, since this power is only prohibited to the government. The government has no power reserved to them to refuse these titles either unless we make the connection that these powers are not reserved to the people, unless they are holding the office with an exception granted to it. No power listed in Article I, Section 10 is reserved to any person or office unless explicitly delegated by the Constitution; all such acts are void absent specific authority. Congress’s power to ‘coin Money’ under Article I, Section 8, Clause 5, is limited to gold and silver coin, consistent with Article I, Section 10’s prohibition on states; \n    • no authority exists to impose paper or other tender.\n    • Entering into any Treaty, Alliance, or Confederation: Treaty-making, including alliance by treaty, delegated to the President with Senate advice and consent (Article II, Section 2); confederation delegated to no office.\n    • Granting Letters of Marque and Reprisal: Delegated to Congress (Article I, Section 8, Clause 11). \n    • Coining Money: Delegated to Congress (Article I, Section 8, Clause 5), limited to gold and silver coin.\n    • Emitting Bills of Credit: Not delegated to any entity; prohibited to the States by Article I, Section 10; not reserved to individuals. The power exists nowhere.\n    • Making Any Thing but Gold and Silver Coin a Tender: Prohibited to the States under Article I, Section 10, and delegated to no office or individual — Congress's power to 'coin Money' (Article I, Section 8, Clause 5) is limited to gold and silver coin, and no authority exists to impose paper or other tender. Any act purporting to declare otherwise is void. The phrase 'federal tender defined by Congress' describes the usurping regime's assertion, not a constitutional category. \n    • Passing Bills of Attainder, Ex Post Facto Laws, or Laws Impairing Contracts: Legislative powers not granted to individuals.\n    • Granting Titles of Nobility: Barred to all government entities and ineffective for individuals. Private citizens, lacking constitutional authority, cannot perform these acts with binding force, as the Tenth Amendment reserves only unprohibited, undelegated powers to the people or States."
+ }
+}

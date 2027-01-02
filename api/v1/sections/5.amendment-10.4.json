@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "5.amendment-10.4",
+  "title": "10.4 Specific Powers and Limitations",
+  "line_start": 2804,
+  "line_end": 2819,
+  "sha256": "765c355cc913787814cd6c98191b92088e71d876020e6f459a5192bd2e32253f",
+  "cross_references": [],
+  "text": "10.4 Specific Powers and Limitations\n\nThe Tenth Amendment delineates the scope of powers reserved and prohibited:\n    • Reserved Powers:\n        ◦ To the States: Powers listed and directly ceded by the People to them, such as education, transportation, and local law enforcement, insofar as those powers are neither delegated to the Federal government nor prohibited to the States. Coercive local law enforcement is executed by the State's Militia.\n        ◦ To the People: All non-prohibited powers, including the right to act and exert authority (e.g., travel, grow food, self-determination), provided they do not deny or disparage other rights retained by the People.\n    • Prohibited Powers: The Tenth Amendment reserves powers to the People or States only if they are not delegated to the United States or prohibited to the States. The powers denied to the States by Article I, Section 10—such as entering treaties, coining money, emitting bills of credit, or granting titles of nobility—are not reserved to private citizens as enforceable acts. No individual, including private citizens, members of Congress, or the President acting outside their Constitutional roles, can wield these powers with legal authority unless the Constitution explicitly grants them that right. This restriction is absolute: without delegated power, these actions lack force and effect beyond personal declaration:\n        ◦ Entering Treaties or Alliances: Individuals may not negotiate or enter into treaties or alliances with foreign entities (e.g., a private citizen signing an agreement with another nation), a power delegated to the President with Senate advice and consent under Article II, Section 2. Practically, individuals lack the legal capacity or recognition to engage in such acts, and attempting so would be unconstitutional and unenforceable.\n        ◦ Granting Titles of Nobility: No individual, including members of Congress or the President, may grant or assume titles of nobility (e.g., proclaiming oneself a \"King\" or \"Noble\"), a power prohibited to the United States under Article I, Section 9, Clause 8, and to the States under Article I, Section 10. This restriction applies universally to prevent aristocratic privileges incompatible with Constitutional equality.\n        ◦ Issuing Bills of Credit or Coining Money: Individuals cannot create their own tender in any form or issue bills of credit (e.g., printing personal notes or tokens as legal tender), the power to coin delegated to Congress under Article I, Section 8, Clause 5 and denied to States and, by extension, individuals under Article I, Section 10. Practical application bars individuals from such acts due to lack of authority and enforceability.\n        ◦ Making Legal Tender, Gold and Silver Exclusively: Nothing may declare anything other than gold and silver coin as legal tender for debts (e.g., mandating acceptance of a personal IOU or alternative tender), a recognised and listed power denied to States under Article I, Section 10 and not delegated for use to any individual or office holder. This restriction ensures a uniform monetary system and prevents individual overreach.\n        ◦ Congress and the President as Individuals: Members of Congress and the President, as individual persons, are subject to these same prohibitions unless granted an exception by the Constitution. For example:\n            ▪ A member of Congress cannot independently issue tender in any form or declare a title of nobility outside their legislative role, nor can Congress collectively, as these actions exceed their personal capacity and delegated powers.\n            ▪ The President cannot personally make treaties or coin money without Constitutional processes (e.g., Senate approval for treaties under Article II, Section 2).\n            ▪ Neither Congress nor the President, as individuals, may make anything but gold and silver coin a legal tender, lacking personal authority to do so beyond their specific Constitutional roles.\n        ◦ Practical Prevention: The Constitution’s design prevents individuals from exercising these powers by withholding legal mechanisms, recognition, or enforcement capacity, rendering such attempts void and subject to militia correction."
+ }
+}
