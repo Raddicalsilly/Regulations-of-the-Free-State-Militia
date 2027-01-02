@@ -7,17 +7,17 @@
 <ul id="out"></ul>
 <script>
 let docs=[];
-fetch('api/v1/versions/current.json').then(r=>r.json()).then(j=>{
+fetch('v1/versions/current.json').then(r=>r.json()).then(j=>{
  document.getElementById('ver').textContent=
   'Version '+j.data.version_date+' · Regulations SHA-256 '+j.data.regulations_sha256+
   ' · '+j.data.sections+' sections · '+j.data.dataset_records+' dataset records';});
-fetch('api/v1/search/docs.json').then(r=>r.json()).then(j=>docs=j.data.docs);
+fetch('v1/search/docs.json').then(r=>r.json()).then(j=>docs=j.data.docs);
 function go(){
  const q=document.getElementById('q').value.toLowerCase(), out=document.getElementById('out');
  out.innerHTML='';
  docs.filter(d=>d.text.toLowerCase().includes(q)).slice(0,50).forEach(d=>{
   const li=document.createElement('li');
-  li.innerHTML='<a href="api/v1/sections/'+d.id+'.json">§'+d.id+'</a> '+d.title;
+  li.innerHTML='<a href="v1/sections/'+d.id+'.json">§'+d.id+'</a> '+d.title;
   out.appendChild(li);});
  if(!out.children.length) out.innerHTML='<li>No matches.</li>';
 }
