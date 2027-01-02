@@ -1,0 +1,30 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "METHOD-5",
+  "type": "method",
+  "text": "Apply one standard of constitutional justification and one standard of procedural evaluation to government and to the People. For every governmental power a reviewer accepts, identify its constitutional source or allocation and the inference connecting the text to the power claimed. Apply the same demand for textual grounding and valid inference when evaluating a right retained by the People or a power reserved to them. Do not demand an express grant from the People while accepting an ungrounded implication for government. Do not reject a People's structural inference merely because it is inferential while accepting governmental structural inferences on the same basis. Apply the same standard when evaluating procedural execution and capability: do not treat a procedural or capability gap as disqualifying for the People while excusing a comparable governmental gap. If the standards applied differ, identify and justify any material difference between the claims, their reasoning chains, or their actual procedural circumstances. A NO reached by applying unequal standards is not a sufficient textual determination. Correct the unequal standard before deciding the substantive claim.",
+  "source": "Regulations (Section D, Asymmetric-standard bias); THE DEFAULTS, Error #32",
+  "source_verification": "primary_verified",
+  "notes": "This is a method record. It teaches the reviewer to apply equal standards of constitutional justification and procedural evaluation before concluding. It does not determine the outcome: an unsupported NO is not automatically bias, and unequal treatment does not by itself establish the People's claim. The method requires identifying and justifying any material difference in the claims, reasoning chains, or procedural circumstances. State powers may rest on reservation or allocation rather than an affirmative grant; 'source or allocation' covers both federal and State actors. The method does not require identical treatment where material differences justify different treatment; it requires those differences to be identified and justified. Source verification is primary_verified: the Section D Asymmetric-standard entry and THE DEFAULTS Error #32 stand entered in the Regulations and were checked against that text; Error #32's \"perfect procedural execution\" clause grounds the procedural-evaluation standard. The Appendix C.19 Rule 5 cross-reference paragraph delivered with this diagnostic (item 31) was not entered in the copy checked — Rule 5 itself (\"Equal Application Is Mandatory\") stands in the text, but this record no longer cites a cross-reference paragraph the text does not contain."
+ }
+}
