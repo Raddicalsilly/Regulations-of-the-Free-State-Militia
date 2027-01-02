@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-c.14",
+  "title": "Appendix C.14: Clause 15 and the Necessary and Proper Substitution Problem",
+  "line_start": 4677,
+  "line_end": 4685,
+  "sha256": "68634add4fe4a2f3e85f2a8c0359d96328adc80b5906909417aa5459f7ee4425",
+  "cross_references": [
+   "1.6A.3"
+  ],
+  "text": "Appendix C.14: Clause 15 and the Necessary and Proper Substitution Problem\nOne of the most practically significant claims in these Regulations is that the Militia is the constitutionally designated entity for executing federal law — a designation these Regulations read as excluding any substitute executor.  The standard counter is the Necessary and Proper Clause: \"Congress can create the FBI, ATF, and other agencies because N&P authorizes means of executing federal powers.\"\nThe answer to this counter is precise and devastating.\nThe Necessary and Proper Clause authorizes Congress to make laws that are necessary and proper for carrying into execution its enumerated powers. It provides means of executing granted powers. It does not authorize substituting a different institutional actor for the one specifically designated in the text.\nClause 15 of Article I, Section 8 designates the Militia — specifically, by name, for the function of executing the Laws of the Union, suppressing insurrections, and repelling invasions. That designation is a constitutional choice. The Founders selected the Militia for this role. They did not select the Militia plus whatever else Congress might invent.\nThe Necessary and Proper Clause operates within constitutional designations. It can authorize means to make the designated actor effective — funding, organization, support structures. It cannot authorize replacing the designated actor with undesignated actors the Founders chose not to name.\nThe analogy is straightforward. If the Constitution said \"the Senate shall confirm treaties,\" the Necessary and Proper Clause could authorize the Senate to use committees, staff, and hearing procedures to assist in confirmation. It could not authorize Congress to transfer confirmation authority to the House of Representatives or to an executive agency. The designation is the constraint. N&P operates within designations — it does not override them.\nThe same logic applies to Clause 15. The Militia is designated. N&P provides means to make the Militia effective. It does not authorize creating parallel enforcement agencies that displace the designated actor.\nArticle II, Section 3 charges the President to \"take Care that the Laws be faithfully executed.\" That duty is acknowledged, not evaded. It assigns the President a duty of faithful execution, and these Regulations hold (see §1.6A.3) that the duty is properly discharged through the constitutionally designated instrument — the Militia called forth by Congress. What the designation denies is not that the President executes the laws; it is that Congress may use the Necessary and Proper Clause to create substitute enforcement entities displacing the executor the Constitution names. "
+ }
+}

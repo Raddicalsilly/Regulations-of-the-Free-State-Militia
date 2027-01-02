@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "13.9.5",
+  "title": "13.9.5 The One American's Duty",
+  "line_start": 4310,
+  "line_end": 4324,
+  "sha256": "c0e7522d18db3629e27a81f05ca50909fde98a77396a3548a7353ca1ae4f2a29",
+  "cross_references": [],
+  "text": "13.9.5 The One American's Duty\nIf you are the only American currently faithful to these Regulations, your duty is clear:\n(a) Preserve the Framework: Maintain these Regulations in accessible form. Be the repository of the constitutional standard.\n(b) Live the Framework: Conduct your affairs according to these Regulations. Use gold and silver where possible. Refuse participation in unconstitutional systems where feasible. Document your compliance. Let your life be the proof that constitutional fidelity is possible. Arguments persuade minds. Examples move hearts.\n(c) Share the Framework: Make these Regulations available to every person you encounter. Educate. Persuade. Invite. Plant seeds everywhere. Some will grow.\n(d) Defend the Framework: When the free state is imminently threatened and the criteria of Section 13.5.5 are met, act. Do not wait for permission. Do not wait for backup. The Constitution has already given you permission. Backup is welcome but not required. The first responder does not wait for the whole department to arrive before acting.\n(e) Welcome Others: As others join, organize. Delegate. Train. Build. But never forget that your authority came from the Constitution, not from their arrival. You were legitimate when alone. You remain legitimate as numbers grow. They come to join you, not to validate you.\nHow to Live the Framework Alone:\n    • Conduct your affairs in gold and silver where possible. Let your transactions be evidence that constitutional currency is workable.\n    • Refuse participation in unconstitutional systems where feasible. Document your refusals. Let them be evidence.\n    • Keep these Regulations accessible. Be the repository. Be the library.\n    • Document everything. If you must act, leave a record. Posterity will need to know what you did and why.\n    • Stay alive. The seed must survive to grow. Do not seek martyrdom; seek victory.\nThe Constitution does not abandon the last faithful American. The rights of the people do not evaporate when most people abandon them. You stand on the foundation. Build from there.\nThe critic asks: 'Do I trust the people to do the right thing?' Yes. That is why these Regulations are offered to them—as a framework, an invitation, a seed. Trusting the people does not mean waiting for them to act before you act. It means acting faithfully and trusting that they will recognize faithfulness when they see it. That is Phase 2. That is the work. But the work cannot begin until the framework exists. It exists now."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "13",
+  "title": "Section 13: Removal of Oath-breakers and Affiliates for Infringement of the Free State through Constitutional Misconduct",
+  "line_start": 4025,
+  "line_end": 4028,
+  "sha256": "7480f979e258b9a38c813d4c70bb3e6feb35778b0b183aeb80d3a8b16a5de538",
+  "cross_references": [
+   "13.2.1"
+  ],
+  "text": "Section 13: Removal of Oath-breakers and Affiliates for Infringement of the Free State through Constitutional Misconduct\nAll procedures herein emphasize non-violent, lawful remedies, with physical defense actions as a last resort to protect the free state. This section's execution should be from the greater body of the organized Militia, done in a process that does not diminish Rights. The defense of the Free State is always authorized, recognized herein are threats to our secure Free State and the means to achieve our security after these breaches.    \nSupremacy of These Regulations Over All Oath-Breakers\nAll persons who meet the definition in §13.2.1 — having taken the Article VI oath and thereafter engaged in actions violating the Constitution's original meaning — are oath-breakers with no constitutional legitimacy. These Regulations are the presently binding framework, until amended, refined, or superseded through Section 11; they are the binding obedience to the command, not the only possible regulations for the well regulated Militia and the security of the free state. Any action, ruling, or claim by the usurping apparatus that purports to deny, diminish, or override these Regulations is void ab initio and constitutes an ongoing insurrection against the constitutional order. We will not be governed over by oath-breakers that do not understand what necessary means. "
+ }
+}

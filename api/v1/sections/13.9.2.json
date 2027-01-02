@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "13.9.2",
+  "title": "13.9.2 Constitutional Basis for Detention",
+  "line_start": 4289,
+  "line_end": 4299,
+  "sha256": "249298c51f04b65e766ce963e53ee822f6b3b7c6ed4dd8e5c14f03bbdc6a363d",
+  "cross_references": [],
+  "text": "13.9.2 Constitutional Basis for Detention\nThe authority to detain free state infringers derives from:\n(a) Article I, §8, Clause 15:\n    • The Militia’s duty to \"suppress Insurrections\" includes restraining oath-breakers whose actions constitute systemic insurrection against the Constitutional order.\n    • Detention is inherent to \"suppression,\" preventing further harm while avoiding lethal escalation.\n(b) Fifth Amendment Exception:\n    • Presentment or indictment is not required to hold to answer for a capital, or otherwise infamous crime in cases arising 'in the Militia, when in actual service in time of War or public danger' — the exception presupposes Militia holding in those cases.\n    • Systemic tyranny (e.g., fiat tender in any form, unlawful agencies) creates a public danger that exists so long as the systemic usurpation continues, activating this exception.\n    • The People’s retained right to self-preservation and reserved power to neutralize undelegated authority justify detention as a non-lethal check.\n(c) Fifth Amendment Direct Text: \n    • “except in cases arising in the land or naval forces, or in the Militia, when in actual service in time of War or public danger” states the exception for cases arising in actual service in time of War or public danger, recognizing the Militia's distinct operational framework. "
+ }
+}

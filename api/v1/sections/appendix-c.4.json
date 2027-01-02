@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-c.4",
+  "title": "Appendix C.4: Historical Note — The Constitutional Convention's Self-Authorization",
+  "line_start": 4603,
+  "line_end": 4606,
+  "sha256": "fe611fdf7a835d0cd857e76790ba67610969cecf0325d3234556bcdd534b6a42",
+  "cross_references": [
+   "11.12"
+  ],
+  "text": "Appendix C.4: Historical Note — The Constitutional Convention's Self-Authorization\nThe Constitutional Convention of 1787 wrote its own ratification mechanism, the nine-state threshold of Article VII, without authorization from the Articles of Confederation, which required unanimity for amendment. The ratification conventions derived their authority not from any prior institutional structure but from popular sovereignty asserted directly. The mechanism was self-authored sovereign authority.\nWho authorized the ratification conventions? No one. The People asserted sovereignty directly and wrote the rule into the document itself. Did the Articles of Confederation permit this? No. The Articles required unanimity. The Convention wrote a nine-state threshold without authorization. Was the Constitution established before ratification? No. Article VII made establishment depend on ratification by conventions of nine States, and until that act the Constitution awaited the sovereign act its own text specified. Its validity as the People's ordained text did not depend on prior institutional permission, but its establishment did depend on ratification.\nThe parallel holds at the source and stops at the mechanism. These Regulations derive authority from the constitutional command and the reserved power, and they specify their own terms of operation, as the Constitution specified its. No provision of the 1787–1791 text makes these Regulations await a ratification event: validity attached at promulgation, existence at first adoption by the promulgator as first adopter, and collective correction proceeds provision by provision under Section 11 (§11.12). Adoption by further members grows reach; it ratifies nothing, because nothing here awaits ratification. Neither the Constitution's ratification nor these Regulations required prior institutional permission, because both derive from the same sovereign source: the People themselves."
+ }
+}

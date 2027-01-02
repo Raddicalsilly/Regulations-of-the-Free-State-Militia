@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "13.2",
+  "title": "13.2 Definition of Constitutional Misconduct",
+  "line_start": 4040,
+  "line_end": 4047,
+  "sha256": "d0186a57a661bd48dc4e6a4f1de79f20d82f3b4c9a4326db3372f6c1de6b657d",
+  "cross_references": [],
+  "text": "13.2 Definition of Constitutional Misconduct\n\nConstitutional misconduct constitutes actions by oath-breakers occupying government offices and/or their affiliates that threaten the security of a free state, where the Constitution’s original meaning governs. Such misconduct, constituting free state infringements and usurpations, includes, but is not limited to:\n    • Authorizing, enforcing, or upholding legal tender other than gold and silver coin, in violation of Article I, Section 10, constituting a high Crime or Misdemeanor (Article II, Section 4).\n    • Supporting Federal agencies not expressly delegated by the Constitution, usurping the Militia’s authority to execute the Laws of the Union under Article I, Section 8, Clause 15, constituting a high Crime or Misdemeanor.\n    • Enacting, executing, or affirming laws, policies, or rulings that infringe enumerated rights (Bill of Rights) or unenumerated rights (Ninth Amendment), or powers reserved to the states or the People (Tenth Amendment), constituting a high Crime or Misdemeanor.\n    • Violating the oath of office (Article VI, Clause 3) by subverting the Constitution’s text and original intent, constituting Treason, Bribery, or other high Crimes and Misdemeanors (Article II, Section 4).\nSuch actions, especially when entrenched (e.g., fiat tender in any form since 1913), are unlawful usurpations, never legitimate, and necessitate immediate Militia defense to suppress insurrections against the constitutional order (Article I, Section 8, Clause 15) and secure the free state (Second Amendment)."
+ }
+}

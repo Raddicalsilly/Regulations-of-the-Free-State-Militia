@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "12.7",
+  "title": "12.7 Practical Strategies to Counter Threats",
+  "line_start": 3994,
+  "line_end": 4002,
+  "sha256": "7a558bf90a9fa12f3b596ca3af270795e58f6daf1de99c0caa63b1fcfae9c208",
+  "cross_references": [],
+  "text": "12.7 Practical Strategies to Counter Threats\nAs a defense group dedicated to non-violent Constitutional restoration, the Militia shall prioritize peaceful advocacy and education where possible in all of our strategies.\n\nTo protect the free state, the militia shall:\n    • Maintain Clarity: Reject evolving interpretations, adhering to the 1787–1791 meaning, per Section 1.9.\n    • Enforce Limits: Declare unconstitutional laws or rulings void within Militia jurisdiction (Section 1.9.6), using Clause 15 authority to resist overreach.\n    • Educate the Public: Conduct campaigns to inform citizens about their retained rights and reserved powers, countering reinterpretative erosion. \n    • Pursue Legal Challenges: Support lawsuits against Federal overreach, including administrative state abuses (e.g., unelected agencies issuing binding rules) and potential central bank digital currencies (CBDCs) threatening economic sovereignty. Issue cease and desist orders to entities infringing the free state, such as Federal agencies (e.g., ATF, FBI) or private corporations enforcing unconstitutional mandates, pursuant to Clause 15 authority and Section 1.8, with public notification to ensure transparency.\n    • Coordinate with States: Partner with state legislatures to draft model nullification laws, upholding the Tenth Amendment against federal encroachment."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "13.5.8",
+  "title": "13.5.8 Direct Action for Entrenched Usurpations",
+  "line_start": 4245,
+  "line_end": 4263,
+  "sha256": "a19c427fe60fe61c19c584d87d12a364f759c71db3699379f4276cfecd4d6e37",
+  "cross_references": [],
+  "text": "13.5.8 Direct Action for Entrenched Usurpations\n\nLongstanding usurpations (e.g., fiat tender in any form, unauthorized agencies) are immediate, unlawful free state infringements, constituting a systemic threat and never legitimate authority.\n\nThe authority to act against entrenched usurpations exists from the moment these Regulations are promulgated and adopted by at least one member of the People. Waiting for larger numbers may be prudent for capability reasons but is not required for constitutional authority. The one faithful American retains full authority to act when the criteria are met. Numbers increase capability, not legitimacy.\nThe minutemen of 1775 did not wait for the Continental Army to form before acting at Lexington and Concord. They acted because they were the militia-in-being—the seed from which the army would grow. They did not ask permission from those who had not yet arrived. They did not wait for numbers they did not have. They acted because the moment required action, and they were the ones present. That is the model. That is the precedent. That is the duty.\nThe critic's proposed path would have told the minutemen: 'Wait for the Continental Congress to authorize you. Wait for General Washington to arrive. Wait for more volunteers.' But the British were coming. Necessary was now. They acted. The nation was born.\nDetention under this section proceeds under the criteria of Section 13.5.5. “Immediately” fixes the response once the criteria are met; it does not displace them. Detention of systemic offenders is Tier 2 action and carries Tier 2's conditions entirely — the STRICTLY AND ONLY criteria, verified documented notice, the ninety-day opportunity to cease or resign, and the tribunal — and Tier 1 governs only imminent tactical threats. Nothing in this section authorizes detention outside those criteria. \n\nThe Militia shall decisively stop these usurpers:\n    • Detention of Systemic Offenders: Immediately detain oath-breakers or agents enforcing entrenched usurpations (e.g., fiat tender policies), as their actions are insurrections against the Constitution (Article I, Section 8, Clause 15). Due process provokes defense, adhering to:\n        ◦ Probable cause, supported by oath or affirmation (Fourth Amendment).\n        ◦ Transfer to state courts or grand juries not complicit in usurpations, if federal systems are compromised (Tenth Amendment, Fifth Amendment).\n        ◦ Speedy, public trial (Sixth Amendment), where applicable, recognizing potential lethality if resisted.\n    • Armed Defense Against Systemic Usurpations: When entrenched usurpations directly threaten the free state, the militia shall exercise its Second Amendment right to keep and bear arms immediately, in reactive defensive action only, within the limits of Section 13.5.6, to: \n        ◦ Suppress insurrectionary acts (e.g., enforcement of fiat tender in any form), per Article I, Section 8, Clause 15, never as a first response to constitutional violations, per Section 13.5.6(b).\n        ◦ Target only those oath-breakers or agents enforcing unlawful systems who are actively using or directing violence, using lethal force only if necessary to stop an immediate lethal threat that cannot be neutralized by detention, ensuring proportionality consistent with Sections 13.5.6 and 13.9.1.\n        ◦ Coordinate only with State authorities not complicit in usurpations to dismantle unconstitutional systems, restoring constitutional order (Tenth Amendment, Article I, Section 8, Clause 16).\n        ◦ Direct action, within the limits of Sections 13.5.6 and 13.9.1, shall be unrelenting, stopping usurpers without deference to complicit institutions, securing the free state. "
+ }
+}

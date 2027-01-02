@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "11.11",
+  "title": "11.11 — Division of Constitutional Labor: The Architect and the Builders",
+  "line_start": 3918,
+  "line_end": 3924,
+  "sha256": "5000cb2a7d80261289738fe5738782d5f99c1794cdba20719a48e21920112abf",
+  "cross_references": [
+   "11.14"
+  ],
+  "text": "11.11 — Division of Constitutional Labor: The Architect and the Builders\n(a) Clarification of Roles: These Regulations establish the constitutional foundation for a well regulated Militia. They are the framework—the skeleton—upon which the People will build. They are not, and were never intended to be, an exhaustive operational manual for every contingency the Militia may face.\n(b) Architect and Builders Distinguished: The role of the first mover (the drafter of these Regulations) is that of constitutional architect: to provide the foundational structure that enables collective action to begin. The role of the People, once organized, is that of builders: to determine, through collective deliberation and the processes established herein, how to operationalize, refine, and apply this framework to specific circumstances.\n(c) Operational Questions Deferred to Phase 2: Any question regarding the detailed execution of these Regulations during Phase 2 (Collective Organization) and Phase 3 (Full Operational Capability)—including but not limited to social adoption strategies, state coordination protocols, asset seizure logistics, tribunal staffing, and response to future constitutional challenges—is hereby delegated to the collective judgment of the organized Militia, acting through the Committee on Constitutional Clarity and the collective deliberation processes established in Section 11\n(d) Sufficiency of the Framework: The absence of detailed answers to every potential Phase 2 operational question does not constitute a gap or flaw in these Regulations. It reflects the constitutional reality that the People, once organized, possess both the authority and the duty to govern themselves and to determine the best means of executing their shared constitutional mission. The framework is sufficient because it provides the structure within which those determinations can be made.\n(e) Preemption of Misplaced Criticism: Any critique that demands these Regulations provide answers to questions properly reserved to the collective judgment of the organized Militia rests on a misunderstanding of the division of constitutional labor established herein. Such critiques are hereby answered: the framework provides the foundation; the People will provide the rest.\nSee §11.14: the nature of the retained power, consolidated — who adopts, how many, what happens in disagreement, and why no pre-approved procedure is required. The panels, review, and correction of this section govern what follows exercise; exercise itself needs no authorization. "
+ }
+}

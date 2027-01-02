@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "12.6",
+  "title": "12.6 Defending the Militia’s Constitutional Role and Relevance",
+  "line_start": 3982,
+  "line_end": 3993,
+  "sha256": "bb49f22e95055b9c5f91c08ca78036a99e096a7a6297d7815970b91f05ad3da8",
+  "cross_references": [],
+  "text": "12.6 Defending the Militia’s Constitutional Role and Relevance\n\nCritics often challenge the Militia’s authority, claiming its role under Article I, Section 8, Clause 15 is outdated in a world of modern military and police forces, or asserting that federal agencies like the FBI or ATF are justified under Clause 18 (the Necessary and Proper Clause). Both criticisms falter when examined through Constitutional text, the framers’ intent, and practical necessity. The Militia’s role is neither obsolete nor replaceable—it is a timeless safeguard of liberty, uniquely mandated as necessary, and rooted in the People, while Federal agencies lack the Constitutional grounding to supplant it.\nFirst, consider the claim that the Militia is an 18th-century relic irrelevant today. This view misreads the Constitution’s design and underestimates the Militia’s enduring purpose:\n    • Explicit Constitutional Mandate: Clause 15 assigns the Militia the critical tasks of executing Union laws, suppressing insurrections, and repelling invasions. Far from a historical footnote, this is a mandate for a citizen-led force to enforce constitutional order—a role no modern military or police, detached from the People, can replicate.\n    • Framers’ Vision of Liberty: The founders harbored deep distrust of standing armies and centralized power. In Federalist No. 29, Hamilton emphasized the Militia’s role as a citizen force, and in No. 46, Madison celebrated the Militia—an armed citizenry—as the ultimate bulwark against federal tyranny. With today’s concerns over government overreach, this check remains as vital as ever.\n    • Modern Relevance: The Militia confronts contemporary threats—federal encroachment, corporate influence, or foreign interference—ensuring the People retain direct control over their free state. Its necessity transcends time, adapting to protect liberty in any era.\nSecond, the assertion that federal agencies are “necessary and proper” under Clause 18 to execute federal powers crumbles under closer scrutiny:\n    • Textual Priority of Clause 15: The Constitution explicitly delegates law enforcement to the Militia in Clause 15. While Clause 18 permits Congress to enact laws “necessary and proper” for enumerated powers, it cannot override Clause 15’s clear assignment. Federal agencies, lacking any direct constitutional mandate, stand on shaky ground compared to the Militia’s firm footing.\n    • Framers’ Caution Against Implied Powers: In Federalist No. 41, Madison cautioned against stretching implied powers into unchecked Federal authority. Agencies like the FBI or ATF, often unaccountable and opaque, embody this danger. By contrast, the Militia—accountable to the People—aligns with the framers’ intent upon ratification.\n    • Protection of Retained Rights: The Ninth Amendment protects unenumerated rights retained by the People; the power to enforce the laws through their Militia is retained by the People under the Tenth Amendment and designated by Clause 15. Federal agencies, operating without direct citizen oversight, conflict with this principle, while the Militia upholds it through transparency and community roots.\n    • Practical Risks of Agencies: Agencies can erode rights though warrantless surveillance or civil asset forfeiture—while the Militia is Constitutionally bound to defend them. The 1997 Printz v. United States ruling (521 U.S. 898) bolsters this: the Federal government cannot compel State executive officers to administer a federal regulatory program. Displacement of the Militia’s Clause 15 role is undelegated. In sum, the Free State Militia’s authority under Clause 15 is neither outdated nor duplicative. It is a deliberate, citizen-driven mechanism to keep power with the People, a role federal agencies cannot claim without violating the Constitution’s text and spirit. The Militia stands as the sole legitimate enforcer of Union laws—its relevance undiminished since 1787."
+ }
+}

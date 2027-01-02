@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-c.10",
+  "title": "Appendix C.10: The McCulloch Category Error — Why \"Necessary\" in the Second Amendment Is Not the Same \"Necessary\" in the Necessary and Proper Clause",
+  "line_start": 4642,
+  "line_end": 4649,
+  "sha256": "edd473577ef90360d3fd2337cf1b2269b548fe2af0d945440674d9a0c134013d",
+  "cross_references": [],
+  "text": "Appendix C.10: The McCulloch Category Error — Why \"Necessary\" in the Second Amendment Is Not the Same \"Necessary\" in the Necessary and Proper Clause\nEvery law-trained reader will encounter these Regulations and reflexively reach for Chief Justice Marshall's definition of \"necessary\" in McCulloch v. Maryland (1819). There, Marshall interpreted \"necessary\" in the Necessary and Proper Clause to mean \"useful\" or \"conducive to\" — a flexible grant of congressional discretion in choosing means to execute enumerated powers.\nThis definition does not apply to the Second Amendment's use of \"necessary.\" The two clauses perform categorically different constitutional functions.\nThe Necessary and Proper Clause is a grant of power to Congress. It answers the question: how much latitude does Congress have in selecting means to execute its delegated functions? Marshall's interpretation addresses that question. It defines the scope of congressional discretion.\nThe Second Amendment's prefatory clause is a declaratory necessity statement. It answers a different question entirely: what condition is indispensably requisite for the security of a free State? It establishes a binary condition of political existence — either the condition is satisfied, or it is not.\nThe difference is captured by a simple test. Consider the statement: \"Oxygen is necessary for human life.\" Does this mean \"oxygen is occasionally useful for human life\"? Does it mean \"oxygen is conducive to human life\"? No. It means human life cannot exist without oxygen. It is binary. It is indispensably requisite. It is now, not eventually.\nDeclaratory necessity statements operate in binary logic. The Second Amendment is a declaratory necessity statement. Applying McCulloch's \"useful or conducive\" definition to the Second Amendment is like using a recipe to diagnose an engine — the same words, but a completely different operation.\nThis distinction was examined through successive objections. No interlocutor could answer it, because the text does not support conflating two constitutionally distinct uses of the same word. "
+ }
+}

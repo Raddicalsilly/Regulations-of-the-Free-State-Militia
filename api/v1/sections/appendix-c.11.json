@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-c.11",
+  "title": "Appendix C.11: The Twenty-Seventh Amendment Principle — Dormancy, Extinction, and Recognition",
+  "line_start": 4650,
+  "line_end": 4656,
+  "sha256": "fc2f78d77b8f55c9bce1cb91666542bf14f29e5dbcf1c8a34237eed016a3aa31",
+  "cross_references": [],
+  "text": "Appendix C.11: The Twenty-Seventh Amendment Principle — Dormancy, Extinction, and Recognition\nThe Twenty-Seventh Amendment was proposed by the First Congress on September 25, 1789. It remained dormant and unratified for 202 years — nearly as long as the entire history of the United States at the time of its eventual ratification. On May 7, 1992, Michigan ratified it as the 38th state, and at that moment it sprang into full operative force as the law of the land.\nThis single historical example proves three principles essential to understanding these Regulations:\nFirst, dormancy is not extinction. A constitutional provision does not expire from lack of fulfillment. The Twenty-Seventh Amendment was no less a valid proposal on day 201 than it was on day one. The Constitution recognizes no statute of limitations on its own commands.\nSecond, constitutional commands can remain dormant for centuries and then spring into force upon fulfillment. What can be dormant for 202 years can be dormant for 234 years and do the same. Duration alone does not transform a command into an aspiration.\nThird, fulfillment does not require prior governmental recognition as a precondition. The Twenty-Seventh Amendment did not become law because the Supreme Court validated it, because Congress acknowledged it, or because the executive certified it. It became law automatically upon the 38th ratification. Recognition followed fulfillment; it did not precede or condition it.\nThese principles answer two objections simultaneously. To the objection that 234 years without a well regulated Militia proves the requirement was never intended to be binding, the Twenty-Seventh Amendment answers: dormancy is not extinction. To the objection that these Regulations cannot be binding until recognized by existing institutions, the Twenty-Seventh Amendment answers: recognition follows fulfillment; it does not precede it. A related objection holds that \"the People judge\" supplies no counting procedure — no threshold, no vote-counting, no answer for split opinion. The 234-year record answers the count. There is one framework and zero competitors. A counting procedure is needed to choose among claimants; where no competing framework exists, there is nothing to count. You do not count between one and zero. "
+ }
+}

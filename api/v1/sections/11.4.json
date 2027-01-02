@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "11.4",
+  "title": "11.4 MATTERS REQUIRING FURTHER COLLECTIVE DELIBERATION",
+  "line_start": 3767,
+  "line_end": 3778,
+  "sha256": "8f4f67f86a7f4dafa52480795c1ff5b025d469ac32769ab1de86338c45647687",
+  "cross_references": [],
+  "text": "11.4 MATTERS REQUIRING FURTHER COLLECTIVE DELIBERATION\nThe following matters require further development and consensus from the body of the Free State Militia, as well as input from State and Federal authorities. They shall be addressed through collective deliberation and ratified by the Militia's members in accordance with the principles of self-governance and constitutional fidelity:\n    1. Detailed Organizational Framework: Refinement of ranks, unit structures, and promotion criteria, including militia-led federal roles.\n    2. Scenario-Specific Activation Protocols: Activation procedures for emergencies (e.g., disasters, insurrections), with lethal force limits.\n    3. Framework for Resolving Conflicts of Rights and Authorities: Guidelines for balancing competing constitutional rights and resolving disputes between federal and state powers.\n    4. Advanced Transparency and Oversight Mechanisms: Specific methods for government monitoring, public reporting, and civilian oversight.\n    5. Operational Details for Federal Service and Wartime: Integration with regular land forces, chain of command during federalization, and wartime responsibilities.\n    6. Comprehensive Recruitment and Training Programs: Detailed recruitment criteria, training curricula, and community engagement strategies.\n    7. Arms Procurement, Storage, and Regulation: Policies for arms classification, secure storage, maintenance, and usage. \n    8. Emergency Procedures and Accountability Standards: Specific limits on emergency powers, due process safeguards, and post-action review processes.\n    9. Regulation of Unforeseen Matters: Address matters not explicitly covered in these regulations, provided such actions are necessary for the security of the free state and consistent with the U.S. Constitution.\n    10. Congressional Provision of Constitutional Currency: Determination of specific denominations for gold and silver coin under Article I, Section 8, Clause 5, including sizing, weight standards, denomination values, and the increment structure for retail transactions. The Constitution requires gold and silver coin but does not specify denominations. This is a power delegated to Congress, not reserved to the People. The People, through the organized Militia in Phase 2, shall deliberate on the denomination framework that best serves daily commerce under constitutional currency and present their recommendations to a constitutionally-reconstituted Congress for exercise of its delegated coinage power. See Section 8.5.13C(c)."
+ }
+}
