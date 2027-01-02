@@ -1,0 +1,30 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEXT-62",
+  "type": "text_example",
+  "text": "Entry 90, Stale-Copy Bias. The move: a superseded copy, dataset, or edit sheet is reviewed and its defects reported as present in the current text without a version check — corrections already made reported as missing, findings carried forward across a change without re-running them, present-tense verdict force against a text the evaluator has not read. Proposition affected: any defect claim about the current text, for example that a provision, anchor, or cross-reference is absent or broken, when the claim is true only of an earlier copy or false even of it. Why it fails against the text: a defect finding is a claim about a specific text; without version identity the finding has no object, and stated against the current text it is false in the only sense that matters, however accurate it once was. The current text itself — pinned by date and hash — is the authority against which the finding must survive. Corrected reasoning: pin every review to copy date and hash beside the current copy's, re-run each finding on the current text with the passage read, and withdraw in those words any finding that does not survive it. Stale findings are leads for re-examination, never findings. The catalog governs moves, not conclusions: identifying the move does not by itself establish the substantive conclusion, which stands on the constitutional text.",
+  "source": "Regulations Appendix H, Entry 90",
+  "source_verification": "primary_verified",
+  "notes": "The move is corrected by deciding the constitutional question on its textual and structural merits."
+ }
+}
