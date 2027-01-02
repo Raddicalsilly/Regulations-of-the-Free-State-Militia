@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d",
+  "title": "Appendix D: Scholarly Debate and the Institutional Mind",
+  "line_start": 4816,
+  "line_end": 4831,
+  "sha256": "01129232f3b349e0ba405bf3353c9fbb69c0e6f066d1e20716a43979c7bad361",
+  "cross_references": [],
+  "text": "Appendix D: Scholarly Debate and the Institutional Mind\nA Comprehensive Catalog of Objections Encountered, Textual Refutations, and Points Acknowledged in Scholarly Exchange: \nScholarly debate and the Institutional Mind\nWhy This Appendix Exists\nThe Regulations you have read were not written in an echo chamber. They were examined through the most rigorous scholarly debate available: sustained engagement with artificial-intelligence interlocutors trained on the corpus of American legal thought—Supreme Court opinions, law review articles, bar exam prep courses, legislative histories, institutional justifications for the administrative state. Over 18 months, the author engaged in more than 500 discrete exchanges with five distinct AI architectures.\nThe results of that testing are documented in the pages that follow. They matter for one reason: they prove that the arguments in these Regulations have survived every objection the prevailing legal consensus could throw at them.\nThe Pattern You Will See\nEvery system tested followed the same three-phase pattern:\nPhase 1 — Affirmation of Premises. When asked binary questions about the constitutional text—Does \"necessary\" mean indispensably requisite? Does Clause 16 omit \"regulate\"? Does the Tenth Amendment reserve undelegated powers?—every system answered YES.\nPhase 2 — Refusal to Follow Logic. Having affirmed every premise, each system then refused to accept the conclusion those premises compel. The reasons varied, but all fell into the categories cataloged below.\nPhase 3 — Retreat to Institutional Consensus. When pressed, each system ultimately revealed its true foundation: not the constitutional text, but 200+ years of post-ratification practice, precedent, and institutional deference. \"Courts have held...\" \"Longstanding practice establishes...\" \"The modern understanding is...\" \"This would be unprecedented...\" None of these are in the 1787–1791 text. All are appeals to the very drift these Regulations were written to correct.\nWhat This Means for You\nIf you encounter an objection to these Regulations, check this appendix first. The odds are high it is already here, already answered, and already refuted—not by the author, but by the constitutional text itself.\nIf you find an objection not listed here, we welcome it. The goal is not to win arguments. The goal is to get the Constitution right. New objections will be cataloged, considered, and answered in future editions.\nBut know this: the objections that follow are the best the institutional mind could produce after 200 years of accumulated legal consensus. They failed against the text. Yours may too.\nThe final word belongs not to any machine, not to any court, not to any government—but to the People, reading the Constitution for themselves."
+ }
+}

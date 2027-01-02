@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.47",
+  "title": "D.47 THE CONCURRENT-POWER QUESTION — ANSWERED.",
+  "line_start": 5166,
+  "line_end": 5173,
+  "sha256": "f5d8105c0b4beae2a78dcfc61cb765761f8ee95329a8e32d4fa08a73852c0068",
+  "cross_references": [
+   "1.4.1"
+  ],
+  "text": "D.47 THE CONCURRENT-POWER QUESTION — ANSWERED. \nIs the People's regulatory power concurrent with Congress's enumerated functions, or triggered only by congressional default? Concurrent. Retained powers are not contingent — the Tenth Amendment reserves what was never delegated, without a trigger condition. Congressional performance of its enumerated organizing, arming, and disciplining functions does not extinguish the People's regulatory power, because that power was never Congress's to preempt. Mason's state-fallback remedy (D.43) addressed the enumerated powers' neglect; the People's regulatory power needs no neglect to exist. The boundary: the People's regulation cannot contradict Congress's faithful exercise of its enumerated verbs — what is made in Pursuance governs — but those verbs are bounded to their terms (D.42), and beyond them the field is the People's. \nArticle I, Section 8, Clause 16 grants Congress power ‘To provide for organizing, arming, and disciplining, the Militia.’ Granted — not denied, not evaded. The question is what a granted power, exercised, does to a retained power unexercised. The answer is nothing. \nPreemption runs against competing grants, not against reservations the grant never touched. The Tenth Amendment reserves what was never delegated, without a trigger condition and without a sunset clause. The regulatory power over the Militia was never ceded to Congress or to the States; it is retained by the People. Congress’s exercise of its Clause 16 functions — the Militia Act of 1792, the Dick Act, Title 32 — governs the select and organized forces those statutes created. It does not preempt the People’s retained regulatory power over the whole body, because that power was never Congress’s to preempt. A delegated power exercised within its terms displaces nothing that was never delegated. \nThe continuous exercise since 1792 proves the distinction rather than defeating it. What Clause 16’s exercise produced, at every step, is a select force: the 1792 Act’s enrolled subset, the Dick Act’s National Guard, Title 32’s organized militia. The constitutional command addresses the whole body — ‘A well regulated Militia, being necessary to the security of a free State.’ The gap between the select force Congress built and the whole-body discipline the command requires is the default, measured in the text’s own terms: the whole body was never organized, never armed, never disciplined as the command requires. Two hundred thirty-four years of select-force legislation is two hundred thirty-four years of the whole-body command unfulfilled — and the 1792 Act proves the breach began at the beginning, Congress in violation of its own arming duty from the first statute (see §1.4.1 for the full textual analysis). \nThe People’s regulatory power is concurrent, not contingent. It needs no default to exist — retained powers are not triggered, they are held. But the default determines the necessity of its exercise now: ‘necessary’ does not wait for the delegated branches to complete what they have not completed in two centuries. Individual initiation cures institutional default. These Regulations supply, under the reserved power itself, the content the command requires and the statutes never supplied. "
+ }
+}

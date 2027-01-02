@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.70",
+  "title": "D.70 — THE COURTS-MARTIAL READING DOES NOT EXHAUST THE EXCEPTION.",
+  "line_start": 5261,
+  "line_end": 5262,
+  "sha256": "cc7bc4405e85cb6d8053ab83f8b9c22ff93375b9d735b03e757efa40a881cae3",
+  "cross_references": [
+   "5.4"
+  ],
+  "text": "D.70 — THE COURTS-MARTIAL READING DOES NOT EXHAUST THE EXCEPTION. \nThe objection, in its strongest form: \"cases arising in\" the forces or the Militia means members' cases under military justice; the war and public-danger condition marks when the Militia's cases leave the grand-jury rule, and the exception governs no field detention; the ordinary route for holding persons is the warrant process, and field detention requires it. Answer, in three parts. First, the temporal point is granted, and with it the member cases: \"in time of War or public danger\" marks time, and members' cases arising during a danger-period — desertion, disobedience, mutiny in a call-out such as 1794 — fall under the exception. The condition does work on that reading, and the member cases are included. Second, that work does not exhaust the exception. The exception states who may hold persons without presentment or indictment (D.56) — it identifies the holders by the cases it names. The question is what cases arise in that service. The Militia's actual service is, under Clause 15, field service — to execute the laws, suppress insurrections, and repel invasions. The cases arising in that service include not only cases concerning the members themselves but also cases arising from the dangers the service confronts. \"Arising in\" is read by its locus, the course of the service, not by the body's membership alone. A reading confining it to members' offenses would make the exception state nothing about the holding the Militia effects in the field it was called forth to meet — as in 1794, where the call-out's principal work was suppressing the rebellion. The naval limb presents the same question in structural form. Naval service produces cases beyond the discipline of its members, including pirates taken on the high seas, held in the course of naval service, and turned over for prosecution under the Piracies Clause. Whether such a holding falls within \"cases arising in the naval forces\" is the same question posed for the Militia. With the answer: It is examined under the same ordinary-reading principle: the service's cases are not confined to cases concerning its members merely because the force has an internal disciplinary system. \"Arising in\" is not membership-confined, and the Militia's limb shares the phrase. The source and limits of the holding authority are established by the broader constitutional argument (§5.4); the Fifth Amendment presupposes holding without presentment or indictment for cases within its exception. Third, the parity holds, within its scope. §5.4 states the three bodies as the exclusive holders for executive holding — detention under the body's own authority in the cases the exception names. Holding under judicial warrant is execution by the Militia, the force called forth to execute the Laws of the Union: the court issues the warrant, and the Militia serves it and holds custody, which §5.4 states. What the exception never authorizes, for any of the three, is holding outside its cases. Included, never exhaustive — for the member cases, and for the field detentions alike. "
+ }
+}

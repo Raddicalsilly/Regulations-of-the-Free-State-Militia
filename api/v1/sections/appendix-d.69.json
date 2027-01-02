@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.69",
+  "title": "D.69 — THORNTON READS ‘THE PEOPLE’ COLLECTIVELY; IT DOES NOT DECIDE THE RESERVED POWER.",
+  "line_start": 5259,
+  "line_end": 5260,
+  "sha256": "2aeef3d2d2d9c72677d857c9b8a264704118c984d2f80a00aede9ccf1d82173d",
+  "cross_references": [
+   "11.14"
+  ],
+  "text": "D.69 — THORNTON READS ‘THE PEOPLE’ COLLECTIVELY; IT DOES NOT DECIDE THE RESERVED POWER. \nThe objection, as verified against the opinions: in U.S. Term Limits v. Thornton, both majority and dissent read ‘the people’ collectively, split on which collective — the majority the national people for choosing representatives, the dissent the people of each State — and neither addresses individual exercise of a reserved power. Answered: Thornton concerned added qualifications for federal office — the structure of the federal compact — not the exercise of a power the Tenth Amendment reserves. A 1995 precedent does not confer or withhold a power the 1787–1791 text reserves; the standard is the text. The collective readings in Thornton concern which collective holds a power in a federal-office dispute; they do not address the Regulations' derived model of individual initiation, under which a retained power ‘is exercised by members of the People, beginning with one,’ with ‘no threshold, no quorum, no panel, no permission.’ Those readings may inform the broader interpretive discussion of ‘the People,’ but they do not decide whether a power reserved to the People may be initiated in its exercise by an individual member. The Regulations' answer rests on their combined reading of the Second and Tenth Amendments: the declared necessity identifies the required condition, the reservation identifies the holder of nondelegated authority, and §11.14 states how the People may initiate its exercise through a member before collective review. Honest note: Thornton is not addressed elsewhere in these Regulations; this entry is the answer."
+ }
+}

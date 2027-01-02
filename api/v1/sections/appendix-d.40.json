@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.40",
+  "title": "D.40 THE 1792 SECOND-CONGRESS OBJECTION — ANSWERED.",
+  "line_start": 5151,
+  "line_end": 5152,
+  "sha256": "cfe5cdabea8c9a90be6d2304cd093f01fc80b21c43186d745c8a503b51c1db4f",
+  "cross_references": [],
+  "text": "D.40 THE 1792 SECOND-CONGRESS OBJECTION — ANSWERED. \nSecond Congress federalism debate, 1792 (Annals — compiled 1834–56 from newspaper accounts; speeches are paraphrase, not verbatim): Murray — \"To create and organize a militia, was one thing — to provide for calling it forth... was another and separate object\"; \"It was a Government of definition, and not of trust and discretion.\" Gerry called the call-out proposal \"vesting a dangerous power in the Supreme Executive.\" Page: \"It is not necessary to make laws merely because the Constitution authorizes a dangerous power.\" Madison confined delegated call-out authority to congressional recess; the division into two acts (Calling Forth, May 2; Uniform Militia, May 8) tracked the Constitution's organization/call-out distinction. The founding generation cabined federal militia power with structural limits — the Regulations restates that cabin. "
+ }
+}

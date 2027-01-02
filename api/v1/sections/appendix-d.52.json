@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.52",
+  "title": "D.52 THE STATES' BOUNDARY — STATED.",
+  "line_start": 5182,
+  "line_end": 5183,
+  "sha256": "cfcc997de36e566e0726ed16e2574368e4bdb4f6f7bee0b3fc1e53fbd8d9492a",
+  "cross_references": [],
+  "text": "D.52 THE STATES' BOUNDARY — STATED. \nIf the states do not hold the general regulatory power, what exactly may they do? Exactly what the text assigns: the appointment of officers and the training of the Militia \"according to the discipline prescribed by Congress\" (Clause 16) — the appointment-and-training division — plus whatever their own constitutions assign within the federal bounds. What they may not do: disarm the militia (the right is the People's, and the Amendment forbids its infringement); refuse the textual role in a manner that defeats the declared-necessary end; or forbid the People's own regulatory exercise — no state can prohibit what the federal Constitution's reservation protects. The object is singular and national; the administration is shared exactly as the text provides; the regulatory power over the whole was never the states' to claim. "
+ }
+}

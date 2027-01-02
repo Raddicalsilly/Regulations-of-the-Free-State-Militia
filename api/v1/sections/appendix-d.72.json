@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.72",
+  "title": "D.72 — DECLARING RECOGNIZES; IT DOES NOT CREATE.",
+  "line_start": 5266,
+  "line_end": 5267,
+  "sha256": "1c143657f5953b92dc884dbd35e4891b9ffcaa1fe3814887cf8a71ea187a83ab",
+  "cross_references": [],
+  "text": "D.72 — DECLARING RECOGNIZES; IT DOES NOT CREATE. \nThe objection: a declaration of authority manufactures the authority it claims, so a fulfillment declared by its own drafter binds no one. The founding generation answered this objection in its own debate. In the Continental Congress, 8-10 June 1776, the argument that carried was that the question was not whether, by a declaration of independence, we should make ourselves what we are not, but whether we should declare a fact which already exists; and that no delegates can be denied, or ever want, a power of declaring an existent truth. Richard Henry Lee's resolution took the same form: these United Colonies are, and of right ought to be, free and independent States — present fact and right in one clause, declaring a status grounded in right, not petitioning for one. John Adams, 3 July 1776, located the act's authority in the people's adoption: the whole People had adopted it, as their own Act. The structure is the structure of these Regulations: the command pre-exists in the constitutional text; the Regulations declare and fulfill what already binds; adoption by the People completes the act as theirs. A declaration that states an existent truth creates nothing and needs no creative power. The objection therefore fails at its premise: it treats declaring as making, where the founding act itself treats declaring as stating. The delay side of the June debate is carried honestly: Wilson and Dickinson demanded the people's voice and constituent mandate before the capital step, and Congress waited while instructions ripened. That record is answered by Section 11, not evaded: collective exercise by the People is the completing act, and the Regulations' binding in the first sense — validity as fulfillment — does not borrow its force from any individual's say-so. "
+ }
+}

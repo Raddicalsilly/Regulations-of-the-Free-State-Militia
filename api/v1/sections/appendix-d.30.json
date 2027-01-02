@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.30",
+  "title": "D.30 THE MADISON-CIVIL-OFFICERS OBJECTION — ANSWERED.",
+  "line_start": 5130,
+  "line_end": 5132,
+  "sha256": "803bc4a76160e6e2570fc28fb9c59a702e15da12e7b4dc5b34e32aea43524fff",
+  "cross_references": [
+   "1.11.4"
+  ],
+  "text": "D.30 THE MADISON-CIVIL-OFFICERS OBJECTION — ANSWERED. \nVirginia Ratifying Convention (June 1788): Madison, answering Patrick Henry's fear of the militia as routine federal law enforcement, states that \"in the ordinary course, the authority to use the militia did not displace civil officers as the principal means of law enforcement.\" Answered: Madison describes the ordinary course; description is not delegation. Madison's \"civil officers\" — sheriffs, constables, and marshals — execute law in the ordinary course, and the question the text answers is by what authority. Executing the Laws of the Union, including serving federal warrants and process, federal arrest, and federal custody, belongs to the designated executor; a marshal doing that work is the substitute §1.11.4 names as the first usurpation, and no ordinary-course observation ratifies it. Within the State sphere, coercive execution of State law belongs to the State's Militia; courts, legislatures, and civil administration are untouched. The distinction the text draws is between the constitutionally designated executor and every nondesignated executor, federal or otherwise. Madison's ordinary-course observation does not authorize a standing federal police. \nThe personnel objection — answered. The objection that the personnel of federal bureaus are themselves militia members as private persons — and therefore no bureau is \"non-militia\" — confuses the private status of the persons with the constitutional character of the institution. Clause 15 designates the body acting in that capacity; a federal bureau exercising general domestic police power does not act in that capacity, whatever the private citizenship of the persons staffing it. "
+ }
+}

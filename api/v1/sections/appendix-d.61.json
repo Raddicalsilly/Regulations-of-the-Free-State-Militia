@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "appendix-d.61",
+  "title": "D.61 — The Necessity Clause Requires What It Declares.",
+  "line_start": 5213,
+  "line_end": 5219,
+  "sha256": "62f06b9937e4f33f6825804615e9ea85f67e96be0109c08b1cc78c86535b61f0",
+  "cross_references": [
+   "1.3.7.5.2"
+  ],
+  "text": "D.61 — The Necessity Clause Requires What It Declares.\nThe Second Amendment's prefatory clause declares the Militia necessary to the security of a free State. To declare a thing necessary is to require it. The requirement is in the word, not in a verb.\nThe clause states a condition. \"A well regulated Militia, being necessary to the security of a free State\" is not a historical note, a rationale, or a motive. It is a constitutional finding about the order the People ordained: the free State cannot constitutionally exist without a well regulated Militia. The absence of the Militia is the absence of the condition — a defect in the free State, not the failure of an agent to perform a duty, but a structural incompleteness in the order itself.\n\"Being\" carries the tense. \"Being necessary\" is a present participial construction, continuous aspect. Not \"was necessary.\" Not \"will be necessary.\" Not \"should be necessary.\" Being necessary — operative at every moment from ratification forward, without pause and without expiration. The participle does the work of continuity. It makes the declaration present-tense and ongoing.\n\"Necessary\" carries the requirement. Johnson's Dictionary: \"Needful; indispensably requisite.\" \"Necessary to C\" means \"C cannot be without it.\" To declare the Militia necessary to the security of a free State is to declare that the free State cannot be secured without it. The requirement is analytic — carried by the meaning of the word. \"Necessary\" is not a descriptive adjective like \"useful\" or \"helpful.\" It is normative by its own meaning. To be indispensably requisite to a required condition is to be required. The clause does not describe the Militia. It declares the Militia necessary — and declaring a thing necessary requires it.\nThe clause requires what it declares. The declaration is in the supreme law — the instrument by which the People ordained the order: \"We the People of the United States... do ordain and establish this Constitution.\" A declaration in that instrument that the Militia is necessary to the security of a free State requires the Militia's existence. It is not a statute's recital of legislative motive. A statute's \"whereas\" clause operates within an existing order and recites why the legislature acts. The Constitution creates the order. The declaration states its conditions, and the conditions are required.\nThe binding. These Regulations are the supply of the declared condition. They exist. The condition is supplied. The supply is binding in the first sense of §1.3.7.5.2 — constitutional validity as the fulfillment of the constitutional command. Binding authority attaches at fulfillment, not at recognition."
+ }
+}
