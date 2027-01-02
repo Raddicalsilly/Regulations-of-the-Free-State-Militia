@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.3.7.14",
+  "title": "1.3.7.14: The Logical Imperative of Immediate Effect",
+  "line_start": 972,
+  "line_end": 980,
+  "sha256": "4cb4c3cd25fb59924a979c9a4ef4d22ca2bd358601ae0f99f7a0256c42fdbfdb",
+  "cross_references": [
+   "1.3.7.15"
+  ],
+  "text": "1.3.7.14: The Logical Imperative of Immediate Effect\nThe binding effect of these Regulations follows from inescapable logic:\n    1. The Constitution declares X necessary (X = ‘a well regulated Militia’) \n    2. X has been absent for time T (T = 234 years)\n    3. Power to create X resides with entity E (E = the People, via 10th Amendment)\n    4. If E doesn’t exercise power, X remains absent (perpetuating the constitutional defect) \n    5. Therefore, E must exercise power (logical necessity)\n    6. The first exercise of the power is the supply the declared condition requires; its binding force derives from the Constitution’s declaration, which establishes the defect now  — not from any determination that the exercise is faithful. A provision that departs from the constitutional text is not protected by the command's authority and may be identified and corrected by the People (§1.3.7.15); the existence of correction does not suspend the obedience. (Curing the violation.) \nThe temporal element is critical: each additional moment without X compounds the constitutional injury. Therefore, the exercise cannot await further process - the injury is happening now, so the cure must operate now. This isn't preference; it's logical inevitability given the premises."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.3.7.15",
+  "title": "1.3.7.15 Explicit Disclaimer of Personal Supremacy",
+  "line_start": 981,
+  "line_end": 985,
+  "sha256": "cfc418e5059daddab4f180d72f75141580569fb44e889ac2646220eea362f74b",
+  "cross_references": [],
+  "text": "1.3.7.15 Explicit Disclaimer of Personal Supremacy\nNo provision in these Regulations grants, nor has ever been intended to grant, any permanent, personal, or dictatorial authority to the drafter or any other individual. All authority flows from the Constitution to the collective People. The Regulations are a bridge, not a throne. When the organized People first exercise collective self-regulation under Section 11, every interim role ceases. This disclaimer is self-executing and overrides any contrary reading.\nThis disclaimer extends to all amendments, clarifications, and refinements of these Regulations. No individual, including the original drafter, possesses authority to unilaterally amend these Regulations or to resist lawful amendments adopted by the collective body of the People through their established processes.\nTo be absolutely clear: the authority flows from the Constitution's declaration that a well regulated Militia is \"necessary.\" That \"necessary\" is the source. These Regulations are the satisfaction of that necessity. The drafter is the instrument of satisfaction, not the source of authority. If any other member of the People had written these exact words, they would be equally binding. The command is the source; the scribe is merely the hand that finally writes. The scribe is irrelevant to the binding. The command is everything. Any provision that departs from the constitutional text is not protected by the command's authority — the People may identify and correct any such departure through the collective processes of Section 11, and the drafter has no power to resist that correction.\nThe Ninth Amendment reinforces this: the right belongs to the people, not to any individual. The drafter is merely the instrument through which the people's retained right is finally realized. The binding authority comes from the Constitution's command, not from the scribe's identity."
+ }
+}

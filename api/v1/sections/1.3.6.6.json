@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.3.6.6",
+  "title": "1.3.6.6  — The Affirmative Duty to Fulfill Unfulfilled Commands",
+  "line_start": 628,
+  "line_end": 633,
+  "sha256": "0c4aa6d34cc531651ab3b568d149b63c5d11c0aacf3d8935c37a24c6a751ffbc",
+  "cross_references": [],
+  "text": "1.3.6.6  — The Affirmative Duty to Fulfill Unfulfilled Commands\nArticle VI, Clause 2 declares the Constitution the supreme Law of the Land. Every person within its jurisdiction has a duty to obey it. The question not often asked is what that duty requires when the supreme law contains an unfulfilled command.\nJohnson's Dictionary (1755)  defines “support” — the word used in the Article VI oath — in senses 1 and 4: “To sustain; to prop; to bear up” and “To sustain; to keep from fainting.” Support is not a passive posture. If a structure is failing, to support it means to act — to prop it up, to shore it under, to keep it from collapsing. Standing beside a falling building and declining to push it is not support. It is witness to a failure.\nThe Second Amendment's command has been failing for 234 years. A purely negative duty — do not violate the Constitution — cannot address that failure. Under a purely negative duty, the right to a well regulated Militia could remain perpetually unfulfilled so long as no one actively destroyed it. But the right is not merely a right against interference. It is a right to have the thing exist. A negative duty cannot secure an affirmative right. The ordinary meaning of \"support\" will not permit that evasion.\nTherefore, the duty to support the Constitution includes — where one holds the reserved power and the capacity to act — the affirmative duty to fulfill unfulfilled commands when their fulfillment is necessary to secure the rights retained by the People. The power is held by every member of the People. The capacity to act is a factual question, not a legal one. Where capacity exists, the duty attaches. This duty is not discharged by waiting for others. It is not discharged by observing that others have not yet acted. It is discharged by acting when action is possible and when the constitutional command requires it.\nTwo hundred thirty-four years of inaction is proof that waiting does not fulfill commands. The duty required action. The first person to recognize this and act upon it was not assuming special authority — they were finally doing what the supreme law always required. The authority was in the Constitution. The act was obedience. The obedience was overdue."
+ }
+}

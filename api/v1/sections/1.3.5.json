@@ -1,0 +1,34 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.3.5",
+  "title": "1.3.5: The Exercise of Reserved Power: The People's Regulatory Mechanism",
+  "line_start": 351,
+  "line_end": 372,
+  "sha256": "f5d8c34c92eda633429c29d3389cc5f2c2364ae2e485c2ed8e4505afab00253f",
+  "cross_references": [
+   "1.3.4",
+   "1.3.4.5"
+  ],
+  "text": "1.3.5: The Exercise of Reserved Power: The People's Regulatory Mechanism\nPursuant to the Tenth Amendment's reservation of the Militia's comprehensive regulatory power to the People, and the Second Amendment’s declaration that such a regulated Militia is necessary, the People hereby establish the means for exercising this reserved power.\n(a) The Textual Vacuum and the Imperative of Action: The Constitution, while reserving this power, does not specify its procedural mechanism. This silence is not a prohibition, but a recognition of the People's sovereign discretion. To leave this power unexercised is to render the Second Amendment's necessity clause a nullity and to leave the Militia unregulated—a direct threat to the security of the free state.\n\n(b) The Regulatory Act Defined: The sovereign act of the People in exercising this reserved power consists of:\n(i) The drafting of a unifying regulatory framework based solely on the constitutional text of 1787-1791;          \n(ii) The presentation of this framework to the body of the People constituting the Militia;\n(iii) The People's ongoing collective exercise of that same reserved power over the framework — review, correction, refinement, and supersession through the processes of Section 11 — which governs the implementation going forward. This ongoing exercise is not a condition of the initiating act's operativeness. The command binds from the first moment; the initiating act supplies the content. The collective process refines and corrects the implementation. \n(c) Supremacy of the People's Regulation: This exercise of reserved power creates the supreme regulatory law for the Militia. It supplies the constitutional condition that the Militia be \"well regulated.\" No act of Congress or State made in pursuance of their lesser, delegated powers may contradict or displace this foundational exercise of the People's reserved authority.\n(d) Authority to Define Necessary Incident Powers: In establishing these Regulations, the People exercise their reserved power to define what constitutes \"well regulated,\" including the necessary structures and authorities required to fulfill the Militia's constitutional functions under Article I, Section 8, Clause 15.\nThis regulatory authority encompasses defining the necessary incident powers that make the Militia's expressly granted constitutional functions effective:\n    1. To execute the Laws of the Union requires defined enforcement protocols\n    2. To suppress Insurrections requires defined detention and adjudication mechanisms during active operations\n    3. To repel Invasions requires defined defensive response procedures\nThese are not \"implied powers\" in the Article I, Section 8, Clause 18 sense, but necessary incident powers—the essential means without which the expressly granted ends would be impossible to achieve.\nConstitutional Confirmation: The Fifth Amendment's explicit exception for \"cases arising in...the Militia, when in actual service in time of War or public danger\" textually recognizes the Militia's distinct operational framework; the People's authority to regulate it is reserved by the Tenth Amendment. \nThus, these Regulations:\n    • Define what \"well regulated\" means\n    • Establish the necessary incident powers for constitutional function\n    • Create the operational framework the Constitution requires but leaves undefined\n    • Do so under the People's reserved Tenth Amendment authority\nThe critic says: \"Private adoption of a regulatory code is a different kind of act from regulation of the Militia under the powers the text creates. No private adoption, by the fact of being an adoption by a reservee, becomes the provisional fulfillment of the necessity language. The text maintains this category distinction.\" The answer: name the converter. The objection assumes a further step — a conversion of faithful content into fulfillment — that the text must supply and that what the critic calls \"private adoption\" cannot perform. Describe the step: what act, by whom, under what textual authority, converts faithful regulatory content into fulfillment of the necessity language? The candidates, from the text, are exhausted. Not Congress: the comprehensive \"regulate\" was deliberately withheld from Clause 16 (§1.3.4). Not the States respectively: fifty standard-setting authorities destroy the singular \"a well regulated Militia\" the text declares necessary, and a State regulating the Militia governs the People as a third party (§1.3.4.5). Not the courts: the text grants them no Militia regulation-writing power. Not the people through their members: that is the very act the objection excludes. There is no textual actor left to perform the demanded conversion. A requirement that no textual actor can perform is not a textual requirement. It is a phantom — an undescribed standard wielded as if it were the text speaking, demanding the invisible and citing its absence as defect. The Tenth Amendment is itself a text power, reserving powers — not association rights — to the people directly. When the people exercise the reserved power by adopting regulations, that is not \"a different kind of act\" from regulation under the text’s powers. It is the text’s power, operating. The proffered category distinction is stipulated to exclude the conclusion, then cited as the reason the conclusion does not follow. The text states no such category. \"Reserved... to the people.\" Full stop.  "
+ }
+}

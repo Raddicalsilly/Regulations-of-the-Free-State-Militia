@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.3.14",
+  "title": "1.3.14: Refutation of Collective-Only Fallacy",
+  "line_start": 1199,
+  "line_end": 1200,
+  "sha256": "3579a2ccd087b983deb8b42d3c9cb661280e614094f17b13a18f69aade2ed38a",
+  "cross_references": [],
+  "text": "1.3.14: Refutation of Collective-Only Fallacy\nThe argument that \"only the People collectively can exercise reserved powers\" creates a constitutional suicide pact when applied to the militia regulation requirement: (1) The People must act collectively to create regulations; (2) To act collectively, they need regulations to organize; (3) To get regulations, they must act collectively—infinite loop. This guarantees perpetual violation of the Second Amendment's \"necessary\" requirement. Constitutional truth: when demanding prior collective action generates a regress — no organizing framework without collective action, and no collective action without the organizing framework — individual members of the sovereign may exercise reserved power to create the framework that enables collective action.  This is sequential necessity, not circular logic."
+ }
+}

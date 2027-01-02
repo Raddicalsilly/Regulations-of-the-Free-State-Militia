@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-02",
+  "regulations_sha256": "c3f7d3d490987e65e7b3c2c3ac19f970ab3ecdbe0af74404f54035f0522d81ee",
+  "dataset_sha256": "e682fbc155b38e839b8da485500de39fe1f2aa2314a4da809e13e0edd6a4dc97",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "1.3.16.7",
+  "title": "1.3.16.7 Constitutional Recognition Mandate",
+  "line_start": 1257,
+  "line_end": 1262,
+  "sha256": "2c6dff00f47fbb43139c6710ca5a759deb8d85468fab2edda7d17336f066e415",
+  "cross_references": [],
+  "text": "1.3.16.7 Constitutional Recognition Mandate\nTherefore, consistent with the obligation to support \"this Constitution\" under Article VI, Clause 3, all constitutional actors shall recognize:\n    1. Binary Evaluation Standard: The sole relevant question is: \"Does 'a well regulated Militia' now exist according to the constitutional definition?\" Historical answer: NO for 234 years. Present answer: YES via these Regulations.\n    2. Temporal Fallacy Rejection: Arguments for additional time, deliberation, or process after 234 years of default lack constitutional foundation when addressing immediate necessity.\n    3. First Fulfillment Principle: The first complete fulfillment of a long-neglected constitutional requirement satisfies that requirement. Existence of the required entity satisfies the command; the fidelity of any provision is corrected under Section 11 without suspending obedience. Perfection of process cannot supersede existence of the required entity.\n    4. Emergency Response Imperative: 85,550 days of continuous violation establishes constitutional emergency status. The appropriate response to emergency is immediate remedy, not extended deliberation."
+ }
+}
