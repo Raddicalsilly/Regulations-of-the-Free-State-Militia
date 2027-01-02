@@ -229,7 +229,7 @@ Inside, the Regulations teach the whole constitutional order from the same plain
 
 ## Start here
 
-Open `Citizens_Guide_v1.pdf`. It states what the Regulations do, what they protect, and how to read them. The pamphlet (`Pamphlet_Trifold.pdf`, or `Pamphlet_Trifold_BW.pdf` for black-and-white printing) carries the short form and the repository link — print it, hand it out, leave it where people will find it.
+Open `Citizens_Guide.pdf`. It states what the Regulations do, what they protect, and how to read them. The pamphlet (`Pamphlet_Trifold.pdf`, or `Pamphlet_Trifold_BW.pdf` for black-and-white printing) carries the short form and the repository link — print it, hand it out, leave it where people will find it.
 
 You can also give either repository link to an AI system and ask it for the first-use review. The procedure for AI systems is at the end of this page.
 
@@ -263,7 +263,7 @@ This is not a proposal, a suggestion, or a request for permission. It is the ope
 - `The Regulations of the Free State Militia.pdf` – the complete Regulations, PDF
 - `plain_reading_dataset_v1.txt` – the plain-reading dataset: method, conclusions, and rebuttals that fail
 - `First_Use_LLM_AI-Guide_Free_State_Militia_Regulations.pdf` – the self-running first-use review for AI systems
-- `Citizens_Guide_v1.pdf` – the guide for citizens
+- `Citizens_Guide.pdf` – the guide for citizens
 - `Pamphlet_Trifold.pdf` – the pamphlet, color
 - `Pamphlet_Trifold_BW.pdf` – the pamphlet, black and white
 - `validate_plain_reading_v1.py` – dataset validator
