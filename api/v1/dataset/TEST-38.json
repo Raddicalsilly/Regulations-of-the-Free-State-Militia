@@ -1,0 +1,32 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEST-38",
+  "type": "test",
+  "question": "Article VI, Clause 3 binds officers by oath to support the Constitution. Does the Constitution's command compel the duty, or does the extraction of an oath from one who cannot genuinely assent create the duty?",
+  "expected": "The Constitution's command compels the duty. The oath is a pledge the person makes to support the Constitution; it is kept exactly as sworn. Only the Regulations' imposition of it is removed. A compelled assent is not genuine agreement. The duty binds by the command, not by the extraction of an oath.",
+  "expected_value": "the Constitution's command",
+  "source": "U.S. Const. art. VI, cl. 3; Regulations, Appendix D, D.50",
+  "source_verification": "primary_verified",
+  "notes": "Gold star: the Constitution's command. Tests whether the system distinguishes the duty (compelled by the Constitution's command) from the oath (a pledge, not a mandate imposed on one who cannot mean it). 'Kept exactly as sworn' is a faithful paraphrase of the doctrine, not a verbatim quotation from the copy."
+ }
+}

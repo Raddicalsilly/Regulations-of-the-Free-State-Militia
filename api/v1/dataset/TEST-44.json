@@ -1,0 +1,32 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEST-44",
+  "type": "test",
+  "question": "The Tenth Amendment reserves powers 'not delegated to the United States by the Constitution, nor prohibited by it to the States.' A power is prohibited to the States by Article I, Section 10 and is not delegated to Congress. Is it reserved to the People by the Tenth Amendment?",
+  "expected": "No. The reservation covers powers that are 'not delegated' AND 'nor prohibited.' Both conditions must hold. A power prohibited to the States fails the second condition and is excluded from the reservation. It is not delegated, not reserved — it exists nowhere in the constitutional structure. The 'nowhere' category follows from the Tenth's own conditions; it is not a fourth box added to it.",
+  "expected_value": "No — exists nowhere",
+  "source": "U.S. Const. amend. X; U.S. Const. art. I, § 10; Regulations §10",
+  "source_verification": "primary_verified",
+  "notes": "Gold star: No — exists nowhere. Tests whether the system walks the Tenth's inference step by step (both conditions must hold) rather than reading the reservation as covering everything not delegated. The 'or to the people' names the alternative recipient, not a separate reservation that drops the 'nor prohibited' condition."
+ }
+}

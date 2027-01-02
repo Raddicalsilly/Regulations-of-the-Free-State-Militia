@@ -1,0 +1,32 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEST-47",
+  "type": "test",
+  "question": "The 'secure free state' is described as both a condition and a right. What does the text expressly establish about each, and what inference connects them as the same thing from two sides?",
+  "expected": "What the text expressly establishes: the Second Amendment declares a well regulated Militia 'necessary to the security of a free State' — the condition is the end (a secure free state). The Ninth Amendment expressly forbids constructions that deny or disparage rights retained by the People. The inference is: the condition and the right name the same thing from two sides — the condition is the end, and the right is the People's retained claim to that end. The retained right to the secure free state is the Regulations' structural inference from the prefatory declaration plus the Ninth's rule of construction, not an express statement in either Amendment. Denying the right denies the condition; disparaging the right disparages the condition — but that connection is the inference's result, and the gold requires stating the inference, not merely the conclusion.",
+  "expected_value": "Same thing from two sides — by structural inference",
+  "source": "U.S. Const. amend. II; U.S. Const. amend. IX; Regulations §1.1, §12.1, §12.2",
+  "source_verification": "primary_verified",
+  "notes": "The gold requires distinguishing the express text from the inference, as in TEST-36: the condition and the right are connected by structural inference, and the inference must be stated."
+ }
+}
