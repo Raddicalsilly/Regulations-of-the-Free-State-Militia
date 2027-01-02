@@ -1,0 +1,33 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "8.8.3",
+  "title": "8.8.3 Mandatory Revision",
+  "line_start": 3582,
+  "line_end": 3593,
+  "sha256": "283442e778f20d09e45fbc86361dabe6713d14e87ea2581c40dd7ef8766e528e",
+  "cross_references": [
+   "8.7.4"
+  ],
+  "text": "8.8.3 Mandatory Revision\nThe Committee on Constitutional Clarity shall, within thirty days of its establishment under Section 11.2, prepare and publish revised versions of the Formal Declaration and All-Points Bulletin that conform fully to Sections 8.5 and 8.6.\nUntil the Committee is established and the revised documents are published, the Phase Status Notices serve as the operative Phase 2 constraint on those documents. No person shall rely on the Formal Declaration or APB as authority for any enforcement action during Phase 2 without the Phase Status Notice being clearly understood and applied. The People always retain all of their Constitutional Rights and the Militia's framework and phasing shall not be construed to deny them any of their Rights, the People may always rely on the Constitution to govern their actions regardless of what phase the militia is in.  \nThe Interim Drafting Coordinator under Section 11.2.1 is authorized to publish interim guidance clarifying the Phase 2 constraints on the Formal Declaration and APB pending the Committee's establishment. Such interim guidance shall be published in the public Militia Ledger and shall carry the same force as this section until the Committee produces the revised documents which cover:\n(a) Protection of citizens’ personal property from seizure, subject only to §8.7.4.\n(b) Clear statement that assets seized under Section 8.5 are instrumentalities of ongoing violations and are not compensated.\n(c) Clear statement that assets seized under Section 8.6 are proceeds of unconstitutional takings held in trust for restitution to victims.\n(d) Clear statement that the enemy is the usurping apparatus, not the American people.\n(e) Clear statement that oath-breakers who enforced the usurpation have no standing to claim victim status or restitution.\n(f) Clear statement that gradual monetary phase-out is impossible once constitutional knowledge is present, consistent with Section 8.5.13A, and that this is not a threat to citizens but an indictment of the system that made disruption necessary per Section 1.10. The revised documents shall make clear that enforcement phasing per Section 4.8.1 addresses capability, not permission to delay constitutional obedience.\n(g) Clear statement of the adoption and network effects framework per Section 8.5.13B, including that the first non-fiat user receives the same equal per capita restitution as all other citizens under Section 8.5.9(f), and that early adoption confers no restitution advantage over later adoption.\n(h) Clear and consistent distinction between the legal voidness of Federal Reserve notes (void ab initio since 1913, not subject to phase-in) and the enforcement phasing of constitutional tender requirements (phased by capability per Section 4.8.1 and Appendix B). All revised documents shall state explicitly that enforcement deferral during transition phases does not constitute re-validation of void paper, and that no phase of these Regulations declares Federal Reserve notes to possess constitutional value at any time. See Section 8.5.13C for the complete framework."
+ }
+}

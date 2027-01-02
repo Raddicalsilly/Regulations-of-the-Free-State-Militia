@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "8.5.19",
+  "title": "8.5.19 Severability",
+  "line_start": 3510,
+  "line_end": 3529,
+  "sha256": "64f9e0be4cdfcec26ba66a11e6b50b6305b09645b778ca3f5911ebdf1ceebe2c",
+  "cross_references": [],
+  "text": "8.5.19 Severability\nIf any provision of this Section 8.5 or its application to any person or circumstance is held invalid by the collective judgment of the organized Militia or by a constitutionally compliant court operating under the 1787-1791 textual standard, the remainder of this section and these Regulations shall not be affected thereby.\nSection 8.5.20 - No Oath-Breaker Standing\n(a) Definition of Oath-Breaker for This Section:\nFor purposes of this section, \"oath-breaker\" means any person who meets ALL of the following criteria:\n    • Took the oath prescribed by Article VI, Clause 3 to support the Constitution\n    • Held or holds public office or senior appointed position at the GS-15 level or higher (or equivalent state level)\n    • Exercised substantial authority to direct, enforce, or perpetuate the unconstitutional systems identified in these Regulations\n    • Knowingly and willfully continued such enforcement after receiving actual notice of these Regulations and a reasonable opportunity to comply (ninety days from verified receipt, or documented refusal to comply as defined in Section 4.8.1(b)-(c), whichever comes first). \nThis definition does NOT include private citizens, low-level government employees lacking policy authority, or persons whose sole connection to the unconstitutional system was as victims thereof.\n(b) Forfeiture of Standing:\nNo oath-breaker as defined in subsection (a) shall have any standing to:\n(1) Challenge any seizure, detention, or enforcement action taken against them under these Regulations;\n(2) Claim victim status under Section 8.5.9 or any other protective provision of these Regulations;\n(3) Seek restitution under Section 8.6 for any asset acquired, maintained, or enhanced through their oath-breaking conduct;\n(4) Petition any Militia body, Constitutional Review Panel, or reconstituted court for relief from actions taken pursuant to these Regulations.\n(c) Dismissal Without Hearing:\nAny challenge, claim, or petition filed by an oath-breaker falling within the definition of subsection (a) shall be dismissed without hearing. The oath-breaker forfeited their right to complain the moment they chose allegiance to the usurpation over fidelity to the Constitution.\n(d) Preservation of Rights for All Others:\nNothing in this section shall be construed to deny standing, access to review, or due process to any person who does not meet the definition in subsection (a). All other persons retain full rights to challenge jurisdiction, factual basis, and application of these Regulations before Constitutional Review Panels and reconstituted courts."
+ }
+}

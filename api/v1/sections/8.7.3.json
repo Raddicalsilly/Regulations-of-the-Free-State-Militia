@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "8.7.3",
+  "title": "8.7.3 Priority Rule for Overlapping Assets",
+  "line_start": 3568,
+  "line_end": 3571,
+  "sha256": "2530e37c3bf80242803858d7b334ef5f17fe6ce5411173f701abec5b5decdee5",
+  "cross_references": [],
+  "text": "8.7.3 Priority Rule for Overlapping Assets\nWhere an asset is BOTH (i) an instrumentality of ongoing constitutional violation subject to seizure under Section 8.5, AND (ii) proceeds of an unconstitutional taking subject to restitution under Section 8.6, Section 8.5 shall govern as the more specific provision. Section 8.6 shall apply only to any residual proceeds or value not fully addressed by Section 8.5 seizure.\nEXAMPLE: The Federal Reserve building houses printing presses actively emitting Federal Reserve notes in violation of Article I, Section 10 (instrumentality under Section 8.5.7(a)) and was purchased with revenue derived from unconstitutional taxation (proceeds under Section 8.6.1(a)). RESULT: The building is seized under Section 8.5 without compensation as an active instrumentality of ongoing constitutional violation. No separate Section 8.6 restitution claim is required, as the Section 8.5 seizure addresses the asset. Any separate funds or accounts traceable to unconstitutional taxation but not consumed by the instrumentality seizure remain subject to Section 8.6 restitution procedures.\nThis rule prevents double-counting, eliminates conflicting legal claims to the same asset, and establishes that active, ongoing instrumentalities of constitutional violation take precedence over historical proceeds analysis. The goal is clarity, not maximization of seizures."
+ }
+}

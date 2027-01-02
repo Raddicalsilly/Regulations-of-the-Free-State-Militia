@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "8.6.1",
+  "title": "8.6.1 Constitutional Authority",
+  "line_start": 3531,
+  "line_end": 3536,
+  "sha256": "0f0fb7e3e5bf19a2101313e33f37f53bee6d88184937b698ac06110658513bb1",
+  "cross_references": [],
+  "text": "8.6.1 Constitutional Authority\nThe Free State Militia, pursuant to Article I, Section 8, Clause 15 and the Second Amendment, possesses the authority and duty to execute the Laws of the Union, suppress insurrections, and secure the free state. This authority includes the power to seize assets that are the proceeds, profits, or fruits of unconstitutional takings of private property without just compensation in violation of the Fifth Amendment, including but not limited to:\n(a) Unconstitutional taxation exacted under color of law but lacking constitutional authority.\n(b) Civil asset forfeiture proceeds obtained without due process or from persons never convicted of any crime.\n(c) Fines, penalties, or fees exacted under statutes repugnant to the Constitution.\n(d) Any other extraction of private property by any government entity without just compensation."
+ }
+}

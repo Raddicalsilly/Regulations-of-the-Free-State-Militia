@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "8.5.12",
+  "title": "8.5.12 Conversion and Assistance",
+  "line_start": 3440,
+  "line_end": 3448,
+  "sha256": "a439ecbc1f39600f3482af9a1f46babdb77c04cfbca06f7bd824776cc0bdd4d7",
+  "cross_references": [],
+  "text": "8.5.12 Conversion and Assistance\nThe Militia shall facilitate the conversion from unconstitutional void tender to constitutional gold and silver coin through: \n(a) Public Education: Comprehensive public information campaign explaining Article I, Section 10, the unconstitutionality of void tender, and the requirements of these Regulations. \n(b) Financial Institution Coordination: Identification and certification of State chartered, constitutionally compliant financial institutions willing to accept deposits denominated in void tender for surrender and retirement, and to distribute gold or silver coin only through restitution under Section 8.5.9(f). Public registry of certified institutions.\n(c) Transparent Exchange Rates: Daily publication of gold and silver exchange rates based on prevailing market values.\n(d) Consumer Protection: Monitoring of certified institutions for fraud, deception, or unfair practices.\n(e) Assistance for Vulnerable Populations: Special outreach to elderly, low income, rural, and other populations that may face barriers to conversion. Mobile conversion units. Extended assistance for demonstrated hardship cases.\n(f) Constitutional Framework: The conversion program established in this section operates within the constitutional framework of Section 8.5.13B. Citizens who convert are among the first non-fiat users described therein. Their conversion does not affect their equal per capita restitution entitlement under Section 8.5.9(f). The program exists to reduce practical barriers to constitutional compliance, not to create tiers of restitution eligibility. Early conversion confers no restitution advantage. Late conversion confers no restitution penalty. See Section 8.5.13C for the distinction between legal voidness and enforcement phasing \nConversion under this section is surrender and retirement of void instruments, not exchange of value: no fiat deposit purchases coin, and coin is distributed only through restitution of seized assets under Section 8.5.9(f). "
+ }
+}

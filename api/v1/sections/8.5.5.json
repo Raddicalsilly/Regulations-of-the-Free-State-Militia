@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "8.5.5",
+  "title": "8.5.5 The Act of Emission is the Violation",
+  "line_start": 3359,
+  "line_end": 3363,
+  "sha256": "87cc3ef52d4f1b7af02daf5433cef43ff176014d4ab67bc7e77257d444f29164",
+  "cross_references": [],
+  "text": "8.5.5 The Act of Emission is the Violation\nAny person who, after receiving actual notice of these Regulations, knowingly emits a Federal Reserve note or other non gold, non silver instrument in payment of debt thereby participates in the ongoing constitutional violation prohibited by Article I, Section 10.\nThere is no transition period during which emitting bills of credit becomes temporarily lawful. There is no ninety-day window to violate the Constitution without consequence.\nHowever, the Militia, in the exercise of its lawful discretion and in furtherance of its mission to restore the free state with minimum necessary force, shall prioritize enforcement against primary and institutional violators before individual citizens who have been subject to the usurpation.\nThis prioritization is an exercise of prosecutorial discretion, not a declaration that emission is lawful during any period. The Constitution admits no suspension of its commands."
+ }
+}

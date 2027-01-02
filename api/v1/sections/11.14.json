@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "11.14",
+  "title": "11.14 — Mechanics of Adoption.",
+  "line_start": 3946,
+  "line_end": 3952,
+  "sha256": "7ef78dc4d9b91bf31b28a9aa387cdf0946276f841e53039ff487d0bc464e6d86",
+  "cross_references": [],
+  "text": "11.14 — Mechanics of Adoption. \nThis section states the nature of the retained power, not a procedure for its exercise. The machinery of §11 — panels, review, correction — governs what follows exercise: refinement, clarification, supersession. It does not authorize exercise, because exercise needs no authorization.\nHow the People exercise a retained power: the question assumes the granted-power model, where procedure must be specified because the power is artificial — created by the grant, bounded by its terms. Retained powers work the other way. The procedure question answers itself once the category is right. \nWho adopts: every member of the People. No threshold, no quorum, no panel, no permission. The Bill of Rights model, not the Article V model. The Second Amendment specifies no majority for keeping arms; the Fourth specifies no convention for being secure against unreasonable search. Self-executing provisions are executed by those who hold them. The retained regulatory power is held by the People; it is exercised by members of the People, beginning with one. \nHow many: as many as act. ‘Necessary’ does not count heads before it operates. The signers of the Declaration were fifty-six individuals; they bound a continent. Every foundational act of popular sovereignty begins with individual conviction and action. The collective follows the initiation; it does not precede it. To demand a majority to initiate the cure for a default caused by majority inaction is the paradox that would guarantee the default’s permanence. \nWhat happens in disagreement: what always happens with exercised rights — adjudication follows exercise. Juries, courts, public judgment over time; §11’s later correction, which refines, corrects, or supersedes. These Regulations are the operative Regulations for the whole body of the People to read, carry into effect, and refine under Section 11. Disagreement is not a defect in the mechanism; it is the mechanism — the People’s ongoing authorship. \nWhy no pre-approved procedure: any defined procedure for exercising retained popular power must be authorized by someone. If that someone must be a currently-sitting institution, the power is permitted, not retained — the permission slip with the date field left blank. The text is the prior authorization. Granted powers come with procedures because grants are artificial. Retained powers come with the People. The absence of a specified collective procedure is not a gap in these Regulations. It is what a retained power looks like. "
+ }
+}

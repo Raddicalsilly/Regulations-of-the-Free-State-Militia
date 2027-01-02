@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "8.5.14",
+  "title": "8.5.14 Affirmative Defense of Necessity",
+  "line_start": 3495,
+  "line_end": 3501,
+  "sha256": "8fc0f54bb4aa0781cda36107275b57e5fa15bcf12e889eef45b1d6c0aaf27796",
+  "cross_references": [],
+  "text": "8.5.14 Affirmative Defense of Necessity\nIt shall be an affirmative defense to any enforcement action under this section that:\n(a) The person made reasonable, diligent efforts to convert their fiat holdings to gold or silver coin prior to the alleged emission, and\n(b) Such conversion was not reasonably possible due to circumstances beyond their control, including but not limited to unavailability of certified conversion facilities within a reasonable distance, demonstrated hardship preventing conversion, physical or mental incapacity, age minority or advanced age with diminished capacity, or fraud or unfair practices by financial institutions, and\n(c) The person ceased emitting void tender immediately upon becoming able to convert or upon receiving actual notice that continued emission would subject them to enforcement.\nThe affirmative defense provided in this section is not available to any person disqualified under Section 8.5.20.\nActual notice under this subsection marks knowledge and culpability; it is not a gate on the validity or authority of the constitutional requirement. Actual notice is the person's actual knowledge, however obtained; no particular delivery mechanism is required. The defense remains governed by the alternatives stated in subsection (c): the person's ability to convert and receipt of actual notice. "
+ }
+}

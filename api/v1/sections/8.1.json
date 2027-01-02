@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "8.1",
+  "title": "8.1 Historical and Legal Context",
+  "line_start": 3299,
+  "line_end": 3300,
+  "sha256": "9fb4321d23d6c7f4985c8fd79fc3703e34efb61f743238e069a8075ae6158ac2",
+  "cross_references": [],
+  "text": "8.1 Historical and Legal Context\nThe U.S. Constitution is written in plain language for ordinary citizens, as affirmed in United States v. Sprague (1931): \"Its words and phrases were used in their normal and ordinary… meaning.\" The Second Amendment's \"well-regulated Militia\" refers to a disciplined, trained citizenry essential to a free state's security, a view echoed by William Rawle (1825) and Alexander Hamilton in The Federalist No. 29. The Tenth Amendment reserves undelegated powers to the States and the People, and powers denied by the Constitution, such as those in Article I, Section 10, are withheld from both, unless the Constitution specifically reserves those powers to the person serving an office in which they are granted. "
+ }
+}

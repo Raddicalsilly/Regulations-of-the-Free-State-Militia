@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "8.5.4",
+  "title": "8.5.4 The Constitutional Status of Void Tender Holders",
+  "line_start": 3356,
+  "line_end": 3358,
+  "sha256": "c1315fce22ce2a69978977af5189e4559e0de52a1b53b08240a98173aa850822",
+  "cross_references": [],
+  "text": "8.5.4 The Constitutional Status of Void Tender Holders\nPersons who possess Federal Reserve notes are not constitutional violators by reason of mere possession. Article I, Section 10 prohibits emission, not possession. Such persons retain full property rights in their existing fiat holdings. The Fifth Amendment prohibits uncompensated takings.\nHowever, possession is not an emission. Every emission of a Federal Reserve note in payment of debt is a violation of Article I, Section 10. Ignorance of the law is not an excuse. The Constitution grants no amnesty, no grace period, and no transition period during which emitting bills of credit becomes temporarily lawful."
+ }
+}
