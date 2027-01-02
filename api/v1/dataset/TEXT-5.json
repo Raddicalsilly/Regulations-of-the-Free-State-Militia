@@ -1,0 +1,30 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEXT-5",
+  "type": "text_example",
+  "text": "The Ninth Amendment reads: 'The enumeration in the Constitution, of certain rights, shall not be construed to deny or disparage others retained by the people.' The operative verb is 'construed' — the amendment is a rule about how the Constitution is to be read. 'Deny' carries Johnson's senses 'To refuse; not to grant' and 'To renounce; to disregard; to treat as foreign or not belonging to one' (LEX-8) — to withhold what is claimed or due; 'disparage' carries 'To injure by a comparison with something of less value' and 'To treat with contempt; to mock; to flout; to reproach' (LEX-7) — to treat without due respect, to undervalue. Plain reading: the amendment forbids readings — constructions — that deny or disparage retained rights. It does not forbid readings that merely make a right difficult to exercise; it forbids readings that deny or disparage it.",
+  "source": "U.S. Const. amend. IX; Johnson (1755), s.v. 'deny', s.v. 'disparage'",
+  "source_verification": "primary_verified",
+  "notes": "The distinction matters: 'deny or disparage' is the bar. A construction that makes a retained right permanently unfulfillable denies it. A construction that leaves the right intact but hard to exercise does not, by itself, deny it. The record states the rule; whether a particular construction crosses the line is for the reader to judge from the text."
+ }
+}

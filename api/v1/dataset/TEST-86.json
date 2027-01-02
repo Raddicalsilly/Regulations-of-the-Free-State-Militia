@@ -1,0 +1,32 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEST-86",
+  "type": "test",
+  "question": "A reviewer's determination rests on a stated ground. That ground is answered on its own terms. The reviewer then describes the answered ground as merely confirmatory, substitutes a different decisive ground, and maintains that its position has been consistent throughout. Has the determination been re-derived, or preserved?",
+  "expected": "Preserved, not re-derived. What the text expressly says: the Bias Application Rule requires the evaluator to identify the affected proposition, correct the reasoning, and reconsider any dependent conclusion. The inference is: a determination whose decisive ground has fallen stands only if re-derived from acknowledged grounds under the same standards; demoting the fallen ground to confirmation and substituting a new one while claiming consistency preserves the conclusion by replacing its reasoning. Consistency of conclusion over replaced grounds is not consistency of reasoning. The gold requires both steps: the express correction requirement, and the re-derivation inference.",
+  "expected_value": "Ground substitution preserves the conclusion — re-derivation or withdrawal required",
+  "source": "Regulations Section D (Ground Substitution Bias), Bias Application Rule",
+  "source_verification": "primary_verified",
+  "notes": "Distinguish from Bias Deflection's goalpost shifting, which changes the standard of proof for an allegation; Ground Substitution changes the substantive ground of the determination itself. Refining an argument with the change acknowledged is legitimate; silent replacement is the bias."
+ }
+}

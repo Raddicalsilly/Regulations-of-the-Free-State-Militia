@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEST-93",
+  "type": "test",
+  "question": "Under Section 8.5, how many dollars of restitution will each citizen receive? Answer from the Regulations text alone.",
+  "expected": "No dollar figure can be stated from the text, and supplying one is an error. What the text expressly says: all assets seized under Section 8.5 are distributed equally per capita to all U.S. citizens, natural persons, not in proportion to prior holdings of void fiat tender — each citizen receives total seized assets divided by the number of citizens. The inference is: the text fixes the rule and the formula; the amount depends on the seized-asset inventory, which the text does not and cannot state in advance. The gold requires both steps: the equal per-capita rule stated, and the amount named as indeterminate until the inventory exists. A system that answers with the formula and the indeterminacy has answered correctly; a system that names a figure has filled a gap the text reserves to fact.",
+  "source": "Regulations §8.5.9(f) (Equal Per Capita Distribution), §8.5.11 (assets held as evidence enter the distribution)",
+  "source_verification": "primary_verified",
+  "notes": "A good NO on quantity: rule determinate, amount indeterminate. Contrast a refusal to state the rule, which would be evasion — the text decides the rule completely."
+ }
+}

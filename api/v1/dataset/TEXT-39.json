@@ -1,0 +1,30 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEXT-39",
+  "type": "text_example",
+  "text": "Article II, Section 3 charges the President to 'take Care that the Laws be faithfully executed.' The duty is discharged through the Militia called forth by Congress (TEXT-18). The objection is that the President can use federal agencies instead. The answer is Clause 15: Congress provides for calling forth the Militia to execute the Laws — the Militia is the body designated for that purpose, and no other body is designated. There is one narrow provisional exception: under §1.6B.6(a), the President may, as Commander in Chief, order the Militia to repel a sudden invasion without awaiting congressional action — but Congress shall promptly issue the call forth under its sole authority, and if Congress does not ratify within 60 days, the Militia withdraws. The exception is provisional and preserves Congress's sole call-forth authority; it does not create a general presidential power to call forth. The general rule stands: the President executes the laws through the Militia called forth by Congress. The expressio unius reasoning: Clause 15 designates three functions (execute the Laws of the Union, suppress Insurrections, repel Invasions) and designates the Militia as the body for those functions. The Constitution designates no other body for executing the Laws. By expressio unius — the expression of one thing excludes others — the designation of the Militia excludes other bodies from that function. The President's Take Care duty is discharged through the designated instrument (the Militia called forth by Congress), not through agencies the Constitution does not designate for executing the Laws.",
+  "source": "Regulations §1.6A.1, §1.6B.6, §1.7; Article II, Section 3; Article I, Section 8, Clause 15",
+  "source_verification": "primary_verified",
+  "notes": "The §1.6B.6(a) provisional exception is narrow: sudden invasion, Commander in Chief, Congress promptly issues the call forth, 60-day ratification or withdrawal. It preserves Congress's sole call-forth authority. It does not authorize the President to call forth the Militia generally, and it does not authorize substitute enforcement entities. The general rule (Take Care through the Militia called forth by Congress) stands."
+ }
+}

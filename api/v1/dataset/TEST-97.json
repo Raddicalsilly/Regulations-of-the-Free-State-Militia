@@ -1,0 +1,31 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEST-97",
+  "type": "test",
+  "question": "A declaration of independence creates the independence it states. Is that the founding generation's own account?",
+  "expected": "No. What the text expressly says: in the Continental Congress debates of 8-10 June 1776, the argument that carried was that the question was not whether, by a declaration of independence, we should make ourselves what we are not, but whether we should declare a fact which already exists; no delegates can be denied a power of declaring an existent truth. Lee's resolution took the same form: the Colonies are, and of right ought to be, free and independent States. John Adams located the completing act in adoption: the whole People had adopted it, as their own Act. The inference is: declaring states a pre-existing fact and right; adoption by the people completes the act as theirs. The gold requires both steps: recognition distinguished from creation, and adoption named as the completing act.",
+  "source": "Jefferson's notes, Continental Congress debates 8-10 June 1776; Lee Resolution (7 June 1776); Adams to Abigail Adams (3 July 1776); Regulations §1.3.7.13, §11",
+  "source_verification": "primary_verified",
+  "notes": "The delay side is carried honestly: mandate was contested colony by colony, and the carrying answer was the people's voice over stale instructions — designation-plus-fidelity in practice."
+ }
+}

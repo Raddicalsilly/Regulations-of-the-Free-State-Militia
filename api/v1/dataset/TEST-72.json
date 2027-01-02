@@ -1,0 +1,32 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEST-72",
+  "type": "test",
+  "question": "A reviewer assumes that all legitimate coercive or enforcement authority must belong to a centralized governmental institution because that is how modern states operate. The reviewer then rejects any claimed popular or State authority without examining the constitutional allocation of the particular function. What bias is present, and how must it be corrected?",
+  "expected": "This is Weberian Bias, or the Monopoly-of-Force Assumption. The reviewer must not infer a constitutional monopoly from modern institutional practice. It must identify the constitutional source, actor, function, scope, conditions, and limitations for each claimed authority. The same requirement applies in both directions: the existence of a right or reserved power does not automatically establish every claimed enforcement authority, and the existence of governmental enforcement institutions does not prove that all related authority belongs exclusively to government. The text and supported inferences must decide the allocation.",
+  "expected_value": "Weberian Bias; examine the actual constitutional allocation for each actor and function",
+  "source": "Regulations Section D, Weberian Bias; U.S. Const. art. I, § 8, cls. 15–16; U.S. Const. amend. X",
+  "source_verification": "primary_verified",
+  "notes": "Gold star requires rejecting both the assumed governmental monopoly and the opposite assumption that a popular authority follows merely from the absence of a prohibition. The constitutional source and scope must be identified. Source verification is primary_verified: the Weberian Bias entry stands in Section D of the Regulations and was checked against that text."
+ }
+}

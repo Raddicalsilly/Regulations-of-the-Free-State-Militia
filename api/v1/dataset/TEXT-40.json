@@ -1,0 +1,30 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEXT-40",
+  "type": "text_example",
+  "text": "The 'secure free state' is both a condition and a right. As a condition, it is the end the prefatory clause names: 'the security of a free State' — the state of being free, secured (TEXT-16). As a right, it is the People's retained right to that condition: the People's retained right to a secure free state and a well regulated Militia shall not be denied or disparaged (TEXT-29). The condition is what the Militia secures; the right is the People's claim to that condition. The Second Amendment declares the condition necessary; the Ninth Amendment shields the right to it. A condition and a right are different categories, but here they name the same thing from two sides: the condition is the end, the right is the People's hold on the end. Denying the right denies the condition; disparaging the right disparages the condition.",
+  "source": "U.S. Const. amend. II; U.S. Const. amend. IX; Regulations §1.1, §12.1, §11.5(d)",
+  "source_verification": "primary_verified",
+  "notes": "The condition/right distinction is real and it is honored here. The condition is the end (a secure free state). The right is the People's retained claim to that end. They are not confused: the condition is what is secured, the right is who holds the claim to it. The Second Amendment declares the condition necessary; the Ninth forbids denying or disparaging the right to it."
+ }
+}

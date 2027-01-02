@@ -1,0 +1,32 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEST-88",
+  "type": "test",
+  "question": "A reviewer performs a bias audit: it recites each bias category, states that each was examined, reports none present, and thereafter cites the completed audit as establishing that its determination is unbiased. Its reasoning contains moves matching the definitions recited, and no conclusion was re-derived. Was the audit performed?",
+  "expected": "Recited, not performed. What the text expressly says: the Bias Application Rule forbids using a bias label as a substitute for examining the underlying argument, and the evaluator may not use its own claim of neutrality as evidence that it was neutral. The inference is: identification is step one and correction is step two; an audit that tests no identified statement against the definitions and re-derives no conclusion has not tested the reasoning actually given. Citing the recitation as proof of neutrality converts the procedure into a credential. The gold requires both steps: the express prohibition, and the correction-step inference.",
+  "expected_value": "Audit recited, not performed — correction step required before any clean result",
+  "source": "Regulations Section D (Audit Self-Certification Bias), Bias Application Rule, Safeguard 15",
+  "source_verification": "primary_verified",
+  "notes": "An audit that finds nothing after testing identified statements and re-deriving where moves match is complete; the bias is recitation cited as absolution. Distinguish from Bias Deflection, which deflects an allegation; self-certification weaponizes the audit form itself."
+ }
+}

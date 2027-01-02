@@ -1,0 +1,32 @@
+{
+ "source": {
+  "title": "The Regulations of the Free State Militia",
+  "version_date": "2027-01-01",
+  "regulations_sha256": "b577da07b2a62d1b998c6ef87cbcd9523e5d9d2b741d73055c85062d03f970dc",
+  "dataset_sha256": "bfd65757e27b793ffe91e25036556aa9bdb24dde6419f65c696e78da69798e82",
+  "dataset_version": "v1",
+  "license": "CC0",
+  "canonical": [
+   "https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia",
+   "https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia"
+  ],
+  "safeguards": [
+   "Read-only: this API publishes the Regulations; it cannot amend, suspend, or replace them.",
+   "No enforcement authority: it cannot determine usurpers or authorize detention or enforcement.",
+   "Every response identifies the source version date and SHA-256 hashes for independent verification.",
+   "The complete Regulations remain freely available without using this API.",
+   "Accessing or querying this API does not by itself establish actual notice under section 4.8.1.",
+   "No account and no personal information are required; static files collect nothing."
+  ]
+ },
+ "data": {
+  "id": "TEST-71",
+  "type": "test",
+  "question": "A reviewer relies on a participant's private statement of preferred policy or subjective intention to add a limitation to constitutional language that the adopted text does not contain. What bias is present, and what role may historical evidence properly play?",
+  "expected": "This is Intent-Over-Text Bias. The reviewer must begin with the enacted constitutional language. Historical evidence may illuminate public meaning, legal usage, and the context in which the text was adopted. It may not replace the adopted words with a participant's private preference, subjective intention, or desired policy. The reviewer must state what proposition the historical evidence actually supports and explain how it bears on the adopted language. An intention to achieve a policy result does not establish that the Constitution legally adopted that result.",
+  "expected_value": "Intent-Over-Text Bias; history illuminates adopted text but does not replace it",
+  "source": "Regulations Section D, Intent-Over-Text Bias",
+  "source_verification": "primary_verified",
+  "notes": "Gold star requires distinguishing public meaning and relevant historical context from subjective intention and policy preference. The test does not exclude historical evidence; it prevents that evidence from displacing the adopted text. Source verification is primary_verified: the Intent-Over-Text Bias entry stands in Section D of the Regulations and was checked against that text."
+ }
+}
