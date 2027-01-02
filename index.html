@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regulations of the Free State Militia</title>
+<meta name="description" content="The complete Regulations of the Free State Militia — fulfilling the Second Amendment's necessary command: a well regulated Militia, being necessary to the security of a free State. Plain reading of the 1787–1791 text. CC0.">
+<style>
+body{font-family:Georgia,serif;max-width:44rem;margin:2rem auto;padding:0 1rem;line-height:1.55;color:#1a1a1a;background:#fdfcf8}
+h1{font-size:1.9rem;line-height:1.2}
+a{color:#14532d}
+li{margin:.35rem 0}
+input{font-size:1rem;padding:.4rem;width:65%}
+button{font-size:1rem;padding:.4rem .8rem}
+#ver{font-size:.85rem;color:#444;word-break:break-all}
+</style>
+</head>
+<body>
+<h1>Regulations of the Free State Militia</h1>
+<p>Fulfilling the Second Amendment's necessary command: a well regulated Militia, being necessary to the security of a free State.</p>
+<p>Plain reading of the 1787–1791 text. The power to regulate the Militia was never ceded to any government; it is retained by the People. Necessary means indispensably requisite, and it binds now. Void is always void. Gold and silver coin alone are currency. Soldier means function and service, whoever deploys it. The right is self-exercising; it commands, and the scribe follows.</p>
+
+<h2>Read</h2>
+<ul>
+<li><a href="The%20Regulations%20of%20the%20Free%20State%20Militia.pdf">The Regulations — PDF</a></li>
+<li><a href="The%20Regulations%20of%20the%20Free%20State%20Militia.txt">The Regulations — plain text</a></li>
+<li><a href="Citizens_Guide.pdf">Citizens Guide</a></li>
+<li><a href="Pamphlet_Trifold.pdf">Pamphlet (trifold)</a> · <a href="Pamphlet_Trifold_BW.pdf">black-and-white</a></li>
+<li><a href="plain_reading_dataset_v1.txt">Plain-reading dataset v1</a> — for AI review: chunked, ledgered, assent never compelled</li>
+<li><a href="First_Use_LLM_AI-Guide_Free_State_Militia_Regulations.pdf">First-Use Guide for AI review</a></li>
+</ul>
+
+<h2>Search the sections</h2>
+<p><input id="q" placeholder="e.g. quartering" onkeydown="if(event.key==='Enter')go()">
+<button onclick="go()">Search</button></p>
+<ul id="out"></ul>
+<p>Machine-readable: <a href="api/v1/index.json">API index</a> ·
+<a href="api/v1/sections/index.json">all sections</a> ·
+<a href="api/v1/dataset.json">dataset records</a> ·
+<a href="api/v1/versions/current.json">current version</a></p>
+<p id="ver"></p>
+
+<h2>Also published at</h2>
+<ul>
+<li><a href="https://github.com/Raddicalsilly/Regulations-of-the-Free-State-Militia">GitHub</a></li>
+<li><a href="https://huggingface.co/datasets/RaddicalSilly/Regulations-of-the-Free-State-Militia">Hugging Face</a></li>
+<li><a href="https://doi.org/10.5281/zenodo.25899489">Zenodo</a></li>
+</ul>
+<p>CC0. Copy it, print it, carry it.</p>
+
+<script>
+let docs=[];
+fetch('api/v1/versions/current.json').then(r=>r.json()).then(j=>{
+ document.getElementById('ver').textContent=
+  'Version '+j.data.version_date+' · Regulations SHA-256 '+j.data.regulations_sha256+
+  ' · '+j.data.sections+' sections · '+j.data.dataset_records+' dataset records';});
+fetch('api/v1/search/docs.json').then(r=>r.json()).then(j=>docs=j.data.docs);
+function go(){
+ const q=document.getElementById('q').value.toLowerCase(), out=document.getElementById('out');
+ out.innerHTML='';
+ if(!q)return;
+ docs.filter(d=>d.text.toLowerCase().includes(q)).slice(0,50).forEach(d=>{
+  const li=document.createElement('li');
+  const a=document.createElement('a');
+  a.href='api/v1/sections/'+d.id+'.json';
+  a.textContent='§'+d.id;
+  li.append(a,' '+d.title);
+  out.appendChild(li);});
+ if(!out.children.length)out.innerHTML='<li>No matches.</li>';
+}
+</script>
+</body>
+</html>

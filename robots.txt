@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://raddicalsilly.github.io/Regulations-of-the-Free-State-Militia/sitemap.xml
